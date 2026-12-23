@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_YiSunSinLongSword
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.sword.long
+  nameLocalizationKey: weapon.sword.long.name
+  descriptionLocalizationKey: weapon.sword.long.description
+  damage: 33.6
+  cooldown: 0.4642857
+  range: 2.43
+  arcDegrees: 90
+  maxLevel: 1
+  levelUpEffect: 0
+  levelUpEffectValue: 0
+  debugDisplayName: "\uC30D\uB8E1\uAC80"
+  debugLevelUpDescription: "\uAE30\uC874 Lv5 \uD658\uB3C4\uC758 \uD53C\uD574\xB7\uACF5\uACA9
+    \uC8FC\uAE30 \uACC4\uC2B9 \xB7 \uC0AC\uAC70\uB9AC +50% \xB7 2\uD68C \uC5F0\uC18D
+    \uBCA0\uAE30 \xB7 2\uC5F0\uACA9 \uCD5C\uC18C \uC8FC\uAE30 0.3\uCD08"
+  behaviour: 0
+  secondarySize: 0.65
+  projectileSpeed: 9
+  projectileLifetime: 2
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 3
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

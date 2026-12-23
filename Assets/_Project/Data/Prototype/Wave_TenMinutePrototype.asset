@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efe401a9f15237b48b9f6cec32cc505e, type: 3}
+  m_Name: Wave_TenMinutePrototype
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WaveData
+  durationSeconds: 600
+  initialEnemyCount: 12
+  minimumSpawnDistance: 9
+  maximumSpawnDistance: 12
+  segments:
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 1"
+    startSeconds: 0
+    spawnInterval: 1
+    maximumAliveEnemies: 20
+    healthMultiplier: 1
+    speedMultiplier: 0.9
+    damageMultiplier: 0.8
+    experienceMultiplier: 1
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 2"
+    startSeconds: 60
+    spawnInterval: 0.75
+    maximumAliveEnemies: 30
+    healthMultiplier: 1.15
+    speedMultiplier: 1
+    damageMultiplier: 1
+    experienceMultiplier: 1
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 3"
+    startSeconds: 120
+    spawnInterval: 0.55
+    maximumAliveEnemies: 40
+    healthMultiplier: 1.35
+    speedMultiplier: 1.08
+    damageMultiplier: 1.15
+    experienceMultiplier: 1.25
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 4"
+    startSeconds: 180
+    spawnInterval: 0.38
+    maximumAliveEnemies: 55
+    healthMultiplier: 1.55
+    speedMultiplier: 1.12
+    damageMultiplier: 1.25
+    experienceMultiplier: 1.5
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 5"
+    startSeconds: 240
+    spawnInterval: 0.27
+    maximumAliveEnemies: 70
+    healthMultiplier: 1.85
+    speedMultiplier: 1.18
+    damageMultiplier: 1.4
+    experienceMultiplier: 2
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 6"
+    startSeconds: 300
+    spawnInterval: 0.24
+    maximumAliveEnemies: 78
+    healthMultiplier: 2.05
+    speedMultiplier: 1.2
+    damageMultiplier: 1.5
+    experienceMultiplier: 2.1
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 7"
+    startSeconds: 360
+    spawnInterval: 0.21
+    maximumAliveEnemies: 86
+    healthMultiplier: 2.25
+    speedMultiplier: 1.23
+    damageMultiplier: 1.6
+    experienceMultiplier: 2.25
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 8"
+    startSeconds: 420
+    spawnInterval: 0.18
+    maximumAliveEnemies: 94
+    healthMultiplier: 2.5
+    speedMultiplier: 1.27
+    damageMultiplier: 1.72
+    experienceMultiplier: 2.4
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 9"
+    startSeconds: 480
+    spawnInterval: 0.16
+    maximumAliveEnemies: 102
+    healthMultiplier: 2.8
+    speedMultiplier: 1.3
+    damageMultiplier: 1.85
+    experienceMultiplier: 2.6
+  - debugName: "\uC784\uC2DC \uAD6C\uAC04 10"
+    startSeconds: 540
+    spawnInterval: 0.14
+    maximumAliveEnemies: 110
+    healthMultiplier: 3.15
+    speedMultiplier: 1.34
+    damageMultiplier: 2
+    experienceMultiplier: 3
+  miniBossEvent:
+    debugName: "\uC784\uC2DC \uC911\uAC04 \uBCF4\uC2A4"
+    triggerSeconds: 180
+    enemy: {fileID: 11400000, guid: 603c8e500575df6479b931a1825fa160, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.35, y: 1.35}
+    prototypeColor: {r: 0.62, g: 0.2, b: 0.85, a: 1}
+  secondMiniBossEvent:
+    debugName: "\uC784\uC2DC 2\uCC28 \uC911\uAC04 \uBCF4\uC2A4"
+    triggerSeconds: 360
+    enemy: {fileID: 11400000, guid: 603c8e500575df6479b931a1825fa160, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.35, y: 1.35}
+    prototypeColor: {r: 0.85, g: 0.25, b: 0.7, a: 1}
+  mainBossEvent:
+    debugName: "\uC784\uC2DC \uBA54\uC778 \uBCF4\uC2A4"
+    triggerSeconds: 600
+    enemy: {fileID: 11400000, guid: a56a8e1811a9f1440a3bb5287e4f0ef0, type: 2}
+    spawnDistance: 8
+    prototypeSize: {x: 1.9, y: 1.9}
+    prototypeColor: {r: 0.82, g: 0.12, b: 0.24, a: 1}

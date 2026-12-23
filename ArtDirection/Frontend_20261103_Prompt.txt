@@ -1,0 +1,7 @@
+Built-in image_gen; asset: Assets/_Project/Resources/Frontend/InkLandscape_v1.png
+Use case: stylized-concept.
+Asset type: production background for the main menu of an existing Korean Joseon historical pixel-art survival game. Create a wide 16:9 landscape, 2048x1152 or larger.
+Primary request: a restrained, elegant Korean ink-wash landscape translated into carefully placed pixel art. Dark ink navy and pine green mountain ridges, warm ivory mist, distant muted vermilion sun, very faint hanji paper grain. A windswept Korean pine grows from the rocky lower RIGHT edge, the middle distance has horizontal river mist, layered rocky ridges and pine silhouettes.
+Composition: LEFT 45 percent very quiet and dark with low contrast, suitable for large ivory title and menu buttons. RIGHT 55 percent holds the distant mountains, small sun, pine and river. Lower half dark enough for readable cream UI. Do NOT paint any user interface; this is only background art.
+Style: refined 2D pixel art, crisp deliberate pixel clusters, limited 24 color palette, painterly ink atmosphere but discrete pixels; no blur, no photographic textures, no 3D.
+Constraints: landscape only; no people, no costumes, no buildings, no pagodas, no temples, no gateways, no lanterns, no hanging tassels, no dragons, no phoenix, no ornaments, no Chinese motifs. No text, no lettering, no logo, no watermark, no frames, no HUD. Avoid saturated blue, excessive gold and fantasy structures. Keep this scene calm and dignified, with enough empty space for an actual game interface.

@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ef8d27617d42641b7cc3746f52a2ab, type: 3}
+  m_Name: Environment_06
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.StageEnvironmentData
+  id: environment.stage.chapter01.05
+  nameLocalizationKey: environment.stage.chapter01.05.name
+  descriptionLocalizationKey: environment.stage.chapter01.05.description
+  theme: 0
+  layout: 4
+  decorationSeed: 3107
+  worldMode: 0
+  obstaclePlacements:
+  - center: {x: -7, y: 14}
+    size: {x: 9, y: 3}
+    kind: 12
+    landmark: {fileID: 21300000, guid: 78fb9b468ed94ddaa527d5fe3b66b8d9, type: 3}
+  - center: {x: -14, y: 8}
+    size: {x: 7, y: 1.2}
+    kind: 9
+  - center: {x: 11, y: 12}
+    size: {x: 7, y: 1.2}
+    kind: 9
+  - center: {x: -13, y: -3}
+    size: {x: 4, y: 2.7}
+    kind: 10
+  - center: {x: 12, y: -4}
+    size: {x: 5.6, y: 2.5}
+    kind: 8
+  - center: {x: -8, y: -9}
+    size: {x: 2, y: 1}
+    kind: 6
+  - center: {x: 14, y: -12}
+    size: {x: 2.4, y: 1.4}
+    kind: 14
+  - center: {x: -13, y: 6}
+    size: {x: 2.4, y: 1.6}
+    kind: 16
+  - center: {x: -15, y: -13}
+    size: {x: 0.5, y: 0.45}
+    kind: 5
+  - center: {x: 10, y: 6}
+    size: {x: 2, y: 1.2}
+    kind: 14
+  mapIdentity: 개경 옹성 앞 돌길
+  groundPainting: Presentation/Field_Gaegyeong
+  surfacePlacements: []
+  sceneryPlacements:
+  - center: {x: -5, y: 10}
+    size: {x: 0.8, y: 2.4}
+    kind: 0
+    rotation: 0
+  - center: {x: 5, y: 10}
+    size: {x: 0.8, y: 2.4}
+    kind: 0
+    rotation: 0
+  - center: {x: -13, y: 5}
+    size: {x: 1.2, y: 0.8}
+    kind: 5
+    rotation: 0
+  - center: {x: 8, y: -8}
+    size: {x: 2, y: 0.8}
+    kind: 4
+    rotation: 0
+  groundColor: {r: 0.22, g: 0.27, b: 0.19, a: 1}
+  pathColor: {r: 0.4, g: 0.35, b: 0.25, a: 1}
+  architectureColor: {r: 0.22, g: 0.23, b: 0.19, a: 1}
+  accentColor: {r: 0.5, g: 0.17, b: 0.13, a: 1}

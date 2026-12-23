@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_SwordAttackPower
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.sword.attack_power
+  nameLocalizationKey: evolution.sword.attack_power.name
+  descriptionLocalizationKey: evolution.sword.attack_power.description
+  sourceWeapon: {fileID: 11400000, guid: ba13afa179c70f642aaa911877cd5713, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: 4793c9e635ff85b428ea3fc7963dd6bb, type: 2}
+  requiredPassiveLevel: 3
+  additionalRequiredPassive: {fileID: 11400000, guid: 3fd56c2151edabb4094e2ed4ebe03243, type: 2}
+  additionalRequiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: 68354d9226c0a4848b4722214f14a779, type: 2}
+  debugDisplayName: "\uC9C4\uD654 \uC0AC\uC778\uAC80"
+  debugDescription: "\uD658\uB3C4 Lv5 + \uACF5\uACA9\uB825 Lv3 + \uD589\uC6B4 Lv3
+    \xB7 2\uD68C \uACF5\uACA9\uB9C8\uB2E4 90\xB0 \uAC80\uAE30 / \uC21C\uCC28 \uB099\uB8B0
+    4\uBC1C \uAD50\uB300"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

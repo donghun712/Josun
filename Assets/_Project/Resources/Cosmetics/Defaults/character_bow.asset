@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9733e17fafd91b540a083a5ab43ca1e4, type: 3}
+  m_Name: character_bow
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Player.CosmeticSkinDefinition
+  id: skin.default.character.bow
+  displayName: "\uAD81\uC218 \uAE30\uBCF8"
+  groupId: character.bow
+  isDefault: 1
+  profiles:
+  - {fileID: 11400000, guid: d9d0e5f50ec91d7448f069792ee60654, type: 2}
+  - {fileID: 11400000, guid: b519fd89bf56e964587853ad927248a4, type: 2}

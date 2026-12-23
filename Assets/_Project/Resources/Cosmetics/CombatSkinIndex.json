@@ -1,0 +1,268 @@
+{
+    "entries": [
+        {
+            "group": "character.bow",
+            "id": "skin.default.character.bow",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "character.matchlock",
+            "id": "skin.default.character.matchlock",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "character.spear",
+            "id": "skin.default.character.spear",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "character.sword",
+            "id": "skin.default.character.sword",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "character.yiseonggye",
+            "id": "skin.default.character.yiseonggye",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "character.yisunsin",
+            "id": "skin.default.character.yisunsin",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.archer",
+            "id": "skin.default.enemy.archer",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.burstarcher",
+            "id": "skin.default.enemy.burstarcher",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.charger",
+            "id": "skin.default.enemy.charger",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.commander",
+            "id": "skin.default.enemy.commander",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.infantry",
+            "id": "skin.default.enemy.infantry",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.ship.atakebune",
+            "id": "skin.default.enemy.ship.atakebune",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.ship.sekibune",
+            "id": "skin.default.enemy.ship.sekibune",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.spearman",
+            "id": "skin.default.enemy.spearman",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.wihwado.blocker",
+            "id": "skin.default.enemy.wihwado.blocker",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "enemy.wihwado.pursuer",
+            "id": "skin.default.enemy.wihwado.pursuer",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.bow",
+            "id": "skin.default.weapon.bow",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.bow.evolved",
+            "id": "skin.default.weapon.bow.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.coins",
+            "id": "skin.default.weapon.coins",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.coins.evolved",
+            "id": "skin.default.weapon.coins.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.eobo",
+            "id": "skin.default.weapon.eobo",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.eobo.evolved",
+            "id": "skin.default.weapon.eobo.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.explosive",
+            "id": "skin.default.weapon.explosive",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.explosive.evolved",
+            "id": "skin.default.weapon.explosive.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.fire",
+            "id": "skin.default.weapon.fire",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.fire.evolved",
+            "id": "skin.default.weapon.fire.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.gonryongpo",
+            "id": "skin.default.weapon.gonryongpo",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.gonryongpo.evolved",
+            "id": "skin.default.weapon.gonryongpo.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.jujakung",
+            "id": "skin.default.weapon.jujakung",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.matchlock",
+            "id": "skin.default.weapon.matchlock",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.matchlock.evolved",
+            "id": "skin.default.weapon.matchlock.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.naval.archers",
+            "id": "skin.default.weapon.naval.archers",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.naval.cannon",
+            "id": "skin.default.weapon.naval.cannon",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.naval.flame",
+            "id": "skin.default.weapon.naval.flame",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.naval.scatter",
+            "id": "skin.default.weapon.naval.scatter",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.shield",
+            "id": "skin.default.weapon.shield",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.shield.evolved",
+            "id": "skin.default.weapon.shield.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.singijeon",
+            "id": "skin.default.weapon.singijeon",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.singijeon.evolved",
+            "id": "skin.default.weapon.singijeon.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.spear",
+            "id": "skin.default.weapon.spear",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.spear.evolved",
+            "id": "skin.default.weapon.spear.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.sword",
+            "id": "skin.default.weapon.sword",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.sword.evolved",
+            "id": "skin.default.weapon.sword.evolved",
+            "isDefault": true,
+            "hasChanges": false
+        },
+        {
+            "group": "weapon.sword.long",
+            "id": "skin.default.weapon.sword.long",
+            "isDefault": true,
+            "hasChanges": false
+        }
+    ]
+}

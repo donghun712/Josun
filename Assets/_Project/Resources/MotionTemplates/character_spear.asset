@@ -1,0 +1,774 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12335172b7a019044b0e28e8158180c5, type: 3}
+  m_Name: character_spear
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Player.MotionSkinTemplate
+  id: character.spear
+  displayName: "\uCC3D \uBCD1\uC0AC"
+  kind: 0
+  sharedMotionId: 
+  playbackDriver: PlayerSpriteFacingVisual
+  applicationNote: "\uC815\uBA74\uACFC \uD6C4\uBA74 \uAC77\uAE30 6\uD504\uB808\uC784,
+    \uCE21\uBA74 8\uD504\uB808\uC784, \uACF5\uACA9 \uAC01 \uBC29\uD5A5 6\uD504\uB808\uC784.
+    \uCE21\uBA74 \uC88C\uD5A5\uC740 \uBBF8\uB7EC\uB9C1. \uBAA8\uC158 \uBC0F \uD53C\uACA9
+    \uD310\uC815\uC740 \uAE30\uC874 \uCE90\uB9AD\uD130\uB97C \uC0AC\uC6A9\uD569\uB2C8\uB2E4."
+  clips:
+  - id: idle.front
+    state: 0
+    direction: front
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkfront_0
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 470
+        width: 308
+        height: 382
+      pivotPixels: {x: 150, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: walk.front
+    state: 1
+    direction: front
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 0.8
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkfront_0
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 470
+        width: 308
+        height: 382
+      pivotPixels: {x: 150, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkfront_1
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 470
+        width: 309
+        height: 382
+      pivotPixels: {x: 152, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.16666667
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkfront_2
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 470
+        width: 307
+        height: 382
+      pivotPixels: {x: 153, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.33333334
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkfront_3
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 470
+        width: 307
+        height: 382
+      pivotPixels: {x: 152, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.5
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkfront_4
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 470
+        width: 307
+        height: 382
+      pivotPixels: {x: 150.09998, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.6666667
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkfront_5
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 470
+        width: 286
+        height: 382
+      pivotPixels: {x: 151, y: 188.5}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.8333333
+      bodyHeightPixels: 371
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: attack.front
+    state: 2
+    direction: front
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackfront_0
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 700
+        width: 247
+        height: 248
+      pivotPixels: {x: 128, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_1
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 700
+        width: 236
+        height: 248
+      pivotPixels: {x: 92, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_2
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 700
+        width: 264
+        height: 248
+      pivotPixels: {x: 109, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_3
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 700
+        width: 115
+        height: 248
+      pivotPixels: {x: 61.499996, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_4
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 700
+        width: 222
+        height: 248
+      pivotPixels: {x: 155.5, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_5
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 700
+        width: 245
+        height: 248
+      pivotPixels: {x: 128.5, y: 123}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 240
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: idle.side
+    state: 0
+    direction: side
+    mirrorForLeft: 1
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkside_0
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 557
+        width: 378
+        height: 421
+      pivotPixels: {x: 182.5, y: 207.5}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0
+      bodyHeightPixels: 407
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: walk.side
+    state: 1
+    direction: side
+    mirrorForLeft: 1
+    loop: 1
+    previewSeconds: 0.8
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkside_0
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 557
+        width: 378
+        height: 421
+      pivotPixels: {x: 182.5, y: 207.5}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0
+      bodyHeightPixels: 407
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_1
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 557
+        width: 381
+        height: 421
+      pivotPixels: {x: 181.5, y: 207.5}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.125
+      bodyHeightPixels: 407
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_2
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 557
+        width: 383
+        height: 421
+      pivotPixels: {x: 190.5, y: 207.5}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.25
+      bodyHeightPixels: 407
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_3
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 557
+        width: 385
+        height: 421
+      pivotPixels: {x: 195.50002, y: 207.5}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.375
+      bodyHeightPixels: 407
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_4
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 58
+        width: 397
+        height: 415
+      pivotPixels: {x: 202.5, y: 203}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.5
+      bodyHeightPixels: 400
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_5
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 58
+        width: 396
+        height: 415
+      pivotPixels: {x: 205.5, y: 203}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.625
+      bodyHeightPixels: 400
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_6
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 58
+        width: 398
+        height: 415
+      pivotPixels: {x: 201.25, y: 203}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.75
+      bodyHeightPixels: 400
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkside_7
+      texture: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 58
+        width: 388
+        height: 415
+      pivotPixels: {x: 199, y: 203}
+      pixelsPerUnit: 353.91306
+      normalizedTime: 0.875
+      bodyHeightPixels: 400
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: attack.side
+    state: 2
+    direction: side
+    mirrorForLeft: 1
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackside_0
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 381
+        width: 233
+        height: 241
+      pivotPixels: {x: 100, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_1
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 381
+        width: 242
+        height: 241
+      pivotPixels: {x: 90, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_2
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 381
+        width: 234
+        height: 241
+      pivotPixels: {x: 98.5, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_3
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 381
+        width: 348
+        height: 241
+      pivotPixels: {x: 107.16669, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_4
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 381
+        width: 244
+        height: 241
+      pivotPixels: {x: 88.5, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_5
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 381
+        width: 238
+        height: 241
+      pivotPixels: {x: 103.5, y: 119.5}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 233
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: idle.back
+    state: 0
+    direction: back
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkback_0
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 59
+        width: 310
+        height: 374
+      pivotPixels: {x: 145, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: walk.back
+    state: 1
+    direction: back
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 0.8
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: walkback_0
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 59
+        width: 310
+        height: 374
+      pivotPixels: {x: 145, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkback_1
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 59
+        width: 313
+        height: 374
+      pivotPixels: {x: 146.5, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.16666667
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkback_2
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 59
+        width: 314
+        height: 374
+      pivotPixels: {x: 149, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.33333334
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkback_3
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 59
+        width: 312
+        height: 374
+      pivotPixels: {x: 146, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.5
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkback_4
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 59
+        width: 311
+        height: 374
+      pivotPixels: {x: 144.5, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.6666667
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: walkback_5
+      texture: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 59
+        width: 294
+        height: 374
+      pivotPixels: {x: 147, y: 186}
+      pixelsPerUnit: 322.6087
+      normalizedTime: 0.8333333
+      bodyHeightPixels: 364
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: attack.back
+    state: 2
+    direction: back
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackback_0
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 54
+        width: 234
+        height: 262
+      pivotPixels: {x: 121, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_1
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 54
+        width: 215
+        height: 262
+      pivotPixels: {x: 78, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_2
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 54
+        width: 269
+        height: 262
+      pivotPixels: {x: 91, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_3
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 54
+        width: 151
+        height: 262
+      pivotPixels: {x: 62.5, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_4
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 54
+        width: 213
+        height: 262
+      pivotPixels: {x: 78, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_5
+      texture: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 54
+        width: 249
+        height: 262
+      pivotPixels: {x: 131.5, y: 131}
+      pixelsPerUnit: 208.69566
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 252
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  textureSlots:
+  - source: {fileID: 2800000, guid: 1b6c7a51a62f3ab42a4c58af586fa48d, type: 3}
+    runtimeTextureName: Player_Spear_Walk_v5
+    role: motion.atlas
+  - source: {fileID: 2800000, guid: 39a9bfff6d8295f4f9582dd08494e148, type: 3}
+    runtimeTextureName: Attack_Spear_v5
+    role: motion.atlas
+  - source: {fileID: 2800000, guid: 9ca97cd9b7d45a34fb79de2a81d5f47b, type: 3}
+    runtimeTextureName: Player_Spear_SideWalk_v6
+    role: motion.atlas
+  tintRendererPrefixes:
+  - Player Motion Silhouette
+  - Player Moving Attack Legs
+  - Mounted rider
+  - Mounted continuous horse gait
+  - Ship hull
+  - Ship turn blend
+  - Enemy Motion Silhouette
+  effectTracks: []

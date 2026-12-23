@@ -1,0 +1,29 @@
+{
+  "objective": "사용자 승인 1~7번 품질 개선 전체 적용",
+  "status": "complete",
+  "validation": "Reports/QualityPass_20261103/Validation.json",
+  "visualReview": "Reports/QualityPass_20261103/VisualReview.json",
+  "styleContract": "ArtDirection/QualityStandards_20261103.json",
+  "scopeEvidence": {
+    "1": "Shared actor/scenery shaders, style profile, 38 unique icon bounds, baseline/after actor renders, 20 enemy sets and six land themes reviewed.",
+    "2": "Bounded foot contact/tween correction and one held-weapon offset; all nine foot/mounted/hero motion sheets, ship views, template/hitbox regression and exact pixel/UV coverage tests.",
+    "3": "71 authored CC0-derived clips, two material-cue variants, headroom/seam/import/pause/lifetime tests and native DSP/BGM scheduling; listening preview supplied. Subjective listening approval is not claimed.",
+    "4": "Decorative flame/particle limits, ground fields below actors, persistent hostile warning priority and visible player position cue. 24-overlap damage preservation test and real crowded land/sea captures.",
+    "5": "18 Korean/English card captures across 960/1280/1920, measured zero text overflow, cropped icon framing, concise numerical acquisition/upgrade text, larger HUD icons and evolution/rank state.",
+    "6": "Bounded reusable ground shadows, footsteps/scuffs/snow tracks/wakes, torch ground light, four environmental loops and continuous world shading. 24-map native rendering, repeat-chunk/collision and scene/pause cleanup tests.",
+    "7": "Final same-build land/sea baseline/after runs, 20s warmup + 60s samples at 1280x720, CPU/GPU/GC/memory/geometry/error reports. 60fps target met on the measured Core Ultra 7 155H / Intel Arc. Exact silhouette geometry reduced 25.17%; HUD and ship cell lookup allocations reduced."
+  },
+  "additionalFixes": ["Hostile warning sorting was being overwritten by depth sorting", "Repeated hit tint could persist as the base tint", "Imported shared audio clips must not be destroyed with a scene bus", "Pose contact cache now releases destroyed meshes", "Enemy contact shadows now use body height instead of transparent canvas height", "Player position cue stays visible under a dense crowd"],
+  "remaining": "Reports/QualityPass_20261103/RemainingWork.json",
+  "requirements": [
+    {"number":1,"scope":"전체 플레이어·적·구조물·아이콘의 공통 색감·명암·외곽선·그림자·도트 표시 기준","evidenceNeeded":"공통 프로필/셰이더/아이콘 표시 메트릭, 캐릭터·맵·UI 전후 렌더"},
+    {"number":2,"scope":"네 기본 캐릭터와 승마·공유 적 모션의 발 접지, 무기 손 연결, 급격한 전환 보정 및 템플릿 유지","evidenceNeeded":"모션 기준점 수치·접지 검사·방향별 연속 프레임 렌더·공격 타이밍 회귀"},
+    {"number":3,"scope":"검·창·활·조총·대포·폭발·피격·재질·보상 효과음과 피격 반응 개선","evidenceNeeded":"실제 수록 오디오 자산/출처·음량 분석·런타임 연결·청취 검수"},
+    {"number":4,"scope":"후반 공격·장판 중첩의 표시 예산, 적 탄환·공격 예고·플레이어의 가독성","evidenceNeeded":"겹침 재현 렌더·장판 피해 불변/시각 예산 검사·저감 옵션 검사"},
+    {"number":5,"scope":"선택창·HUD 크기·간격·아이콘·수치 표기 개선, 이름/수치/추천 구성 유지","evidenceNeeded":"한영 960/1280/1920 화면·잘림/선택/진화 검사"},
+    {"number":6,"scope":"전 테마 맵의 발밑 그림자·발자국/먼지/물결·온기 빛·환경음·반복 구역의 시각 변주","evidenceNeeded":"육상 6테마·해상 렌더, 청크 연속성과 충돌 불변·풀 재사용 검사"},
+    {"number":7,"scope":"후반 다수 적·장판·투사체 자동 재현, CPU/GPU/프레임·메모리 측정 및 병목 수정","evidenceNeeded":"독립 실행 빌드의 전후 스트레스 결과·실제 프레임 시간 분포·메모리/프레임 할당·60fps 목표 달성 범위"}
+  ],
+  "invariants": ["공격·피격 범위와 스킨 판정 유지","확정 무기 성장·진화 조건·도감 기록 유지","사용자 저장과 음악 자산 유지","한국 장비·복식·건축의 근거 없는 문화권 장식 혼합 금지","새 품질 기능은 일시정지/장면 종료/풀 재사용과 호환"],
+  "completionGate": "7개 항목마다 실제 적용 및 범위에 맞는 증거를 검토하고 최종 빌드 성공 후 완료 판단"
+}

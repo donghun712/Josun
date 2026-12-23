@@ -1,0 +1,19 @@
+{
+  "name": "Joseon.Gameplay",
+  "rootNamespace": "Joseon.Gameplay",
+  "references": [
+    "Joseon.Core",
+    "Unity.InputSystem",
+    "Unity.Localization"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

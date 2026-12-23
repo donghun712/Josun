@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ef8d27617d42641b7cc3746f52a2ab, type: 3}
+  m_Name: Environment_21
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.StageEnvironmentData
+  id: environment.stage.chapter04.05
+  nameLocalizationKey: environment.stage.chapter04.05.name
+  descriptionLocalizationKey: environment.stage.chapter04.05.description
+  theme: 6
+  layout: 4
+  decorationSeed: 4622
+  worldMode: 1
+  obstaclePlacements:
+  - center: {x: -11, y: -11}
+    size: {x: 6, y: 4}
+    kind: 19
+  - center: {x: -18, y: -6}
+    size: {x: 2.6, y: 2}
+    kind: 20
+  - center: {x: -7, y: -19}
+    size: {x: 3, y: 2.2}
+    kind: 20
+  - center: {x: -11, y: 11}
+    size: {x: 6, y: 4}
+    kind: 19
+    landmark: {fileID: 21300000, guid: 306b9bf5c40b4764b8912253c334b71d, type: 3}
+  - center: {x: -18, y: 6}
+    size: {x: 2.6, y: 2}
+    kind: 20
+  - center: {x: -7, y: 19}
+    size: {x: 3, y: 2.2}
+    kind: 20
+  - center: {x: 11, y: -11}
+    size: {x: 6, y: 4}
+    kind: 19
+  - center: {x: 18, y: -6}
+    size: {x: 2.6, y: 2}
+    kind: 20
+  - center: {x: 7, y: -19}
+    size: {x: 3, y: 2.2}
+    kind: 20
+  - center: {x: 11, y: 11}
+    size: {x: 6, y: 4}
+    kind: 19
+  - center: {x: 18, y: 6}
+    size: {x: 2.6, y: 2}
+    kind: 20
+  - center: {x: 7, y: 19}
+    size: {x: 3, y: 2.2}
+    kind: 20
+  mapIdentity: HansanOpenSea
+  surfacePlacements:
+  - center: {x: 0, y: 0}
+    size: {x: 48, y: 48}
+    kind: 7
+    rotation: 0
+    tint: {r: 0.68, g: 0.82, b: 0.91, a: 1}
+  sceneryPlacements: []
+  weather: 0
+  coldExposure:
+    accumulationPerSecond: 0
+    warmingPerSecond: 0
+    graceSeconds: 0
+    slowThreshold: 0
+    dangerThreshold: 0
+    maximumSlowdown: 0
+    damageIntervalSeconds: 0
+    damageHealthFraction: 0
+  warmthSources: []
+  groundColor: {r: 0.08, g: 0.28, b: 0.36, a: 1}
+  pathColor: {r: 0.1, g: 0.3, b: 0.38, a: 1}
+  architectureColor: {r: 0.26, g: 0.25, b: 0.2, a: 1}
+  accentColor: {r: 0.5, g: 0.17, b: 0.13, a: 1}

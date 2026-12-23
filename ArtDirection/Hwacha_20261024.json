@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-24",
+  "generator": "built-in imagegen",
+  "name": "화차",
+  "englishName": "Hwacha",
+  "stableId": "weapon.singijeon.evolved",
+  "savedAsset": "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2/Hwacha_v1.png",
+  "referenceImages": [
+    "C:/Users/nkehd/AppData/Local/Temp/codex-clipboard-992f95b8-5e3c-4ff9-a268-082fb9a7e74b.png",
+    "C:/Users/nkehd/AppData/Local/Temp/codex-clipboard-9b323698-9595-4123-a464-368eaaec12ed.png"
+  ],
+  "referenceUse": "User-provided structural references. No museum background or reference photo is included in the game asset.",
+  "generationPrompt": "Use case: stylized-concept. Asset type: ONE transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game, square canvas. Input images 1 and 2 are structural references of Korean hwacha rocket-arrow carts, not images to retain or collage. Create a new game icon faithfully based on these carts: a simple aged dark-brown wooden two-wheel cart, two large spoked wooden wheels, a rectangular upright slightly tilted launch rack with an orderly grid of holes holding many parallel slender bamboo rocket arrows with small dark iron points, sturdy wooden braces and long plain shafts. Three-quarter view, entire cart visible, projecting arrows aimed diagonally toward the lower left. Show the cart, spoked wheels, upright launch rack and dense arrow array clearly as the defining silhouette. Style: polished restrained 16-bit pixel-art item sprite, visibly deliberate pixel clusters and dark outline, readable at 48 to 64 pixels, simplified small details rather than photographic texture. Natural wood browns, charcoal iron points, tan bamboo arrows. Centered complete isolated object, roughly 76 percent canvas occupancy, 12 percent transparent padding around all projecting shafts/arrows and wheels. Genuine transparent alpha background. No ground or cast shadow, no museum setting, no text or letters, no label, no frame, no glow, no explosive flame, no soldier, no Chinese-style ornaments, no dragon, no modern cannon or missile, no extra wheels. Preserve the recognizable Korean wooden rocket-arrow cart structure from the two reference photos.",
+  "correctionPrompt": "Use case: precise-object-edit. Edit target: the supplied pixel-art Korean hwacha inventory icon. Keep the entire wooden cart, exactly two spoked wheels, launch rack, perspective, brown colors, pixel style and transparent background unchanged. Correct ONLY the rocket-arrow orientation: ALL iron arrowheads must point the SAME direction toward the LOWER LEFT. The shafts projecting from the UPPER RIGHT side of the rack are the TAIL ENDS of those very same arrows: replace EVERY pointed dark/steel tip on that upper-right side with a blunt narrow tan wooden tail end and small plain dark-brown feather fletching. No arrowheads whatsoever on the upper-right side. Retain the lower-left iron arrowheads. The long parallel arrows must visually pass through the launch grid in one consistent direction, not look like double-ended spears. Keep all tails within the frame with clean transparent padding. No new objects, no text, no flames, no glow, no background, no cast shadow.",
+  "generatedOriginal": "C:/Users/nkehd/.codex/generated_images/01a0e809-a14e-7291-8dd9-5cf32c8dae18/exec-18714ff1-f921-483e-86a5-308aaf6a46f7.png",
+  "visualReview": [
+    "Two spoked wooden wheels, wooden shafts and upright rectangular launch rack are visible.",
+    "Iron arrowheads point lower-left and feather tails point upper-right after a targeted correction.",
+    "Restrained wood, bamboo and iron colors; no text, invented talisman or extra ornament.",
+    "Complete isolated silhouette and transparent background. Final small-size UI inspection is recorded in Reports/Hwacha_20261024."
+  ],
+  "scope": "Display name, UI icon, collection fallback and cosmetic template references only; same ID, evolution recipe and combat values."
+}

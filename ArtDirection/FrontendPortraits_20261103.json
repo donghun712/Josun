@@ -1,0 +1,38 @@
+{
+  "scope": "New frontend-only selection illustrations. Combat movement and attack sheets keep their existing sources.",
+  "method": "Built-in image_gen, one asset per request; one framing edit for the mounted hero.",
+  "prompts": "ArtDirection/FrontendPortraits_20261103_Prompts.json",
+  "assets": [
+    "Assets/_Project/Resources/Frontend/Portraits/Sword_v1.png",
+    "Assets/_Project/Resources/Frontend/Portraits/Spear_v1.png",
+    "Assets/_Project/Resources/Frontend/Portraits/Bow_v1.png",
+    "Assets/_Project/Resources/Frontend/Portraits/Rifle_v1.png",
+    "Assets/_Project/Resources/Frontend/Portraits/YiSeongGye_Mounted_v1.png",
+    "Assets/_Project/Resources/Frontend/Portraits/Panokseon_Side_v1.png"
+  ],
+  "references": {
+    "primaryVisualSources": "Existing user-approved sword/spear/bow/matchlock illustrations, mounted Yi Seong-gye atlas, single Ssangryonggeom reference and top-row Panokseon atlas.",
+    "contextSources": [
+      "https://www.gugak.go.kr/ency/topic/view/520",
+      "https://www.gugak.go.kr/ency/topic/view/1282",
+      "https://medcmd.mil.kr/user/imhc/upload/pblictn/PBLICTNEBOOK_202508041007432180.pdf"
+    ],
+    "limits": "The approved fictionalized game appearance is retained; the illustrations are not presented as exact period reconstructions or surviving likenesses. No third-party photograph is redistributed."
+  },
+  "visualReview": [
+    "Four soldiers use a consistent navy coat, red sleeves, black/brown armor and low black Jeonrip family; visible faces and readable equipment; no new talismans or invented lettering.",
+    "Hwando has one blade; its red tassel attaches at the handle butt, not the tip or scabbard.",
+    "Spear has a small iron head and one wooden shaft; bow has one string, a simple quiver and natural arrows; matchlock retains wood/iron construction and side-mounted match mechanism.",
+    "Mounted Yi Seong-gye: clear face and armor, one sword outside the horse silhouette, one horse with four legs/hooves, sensible saddle/reins. The clipped helmet finial was corrected in a second generation.",
+    "Panokseon: right-facing broadside silhouette, dark wood planks, raised fighting deck and low blue-gray cabin roof; no oars, dragon head, turtle shell or added pagoda.",
+    "PNG alpha was measured directly and preserved during Unity import. Final backgrounds are transparent; source RGB fringe colors are not treated as background artwork."
+  ],
+  "presentation": [
+    "Use waist-up framing in small normal-character selection/training cards so faces remain readable.",
+    "Use full-body images in deployment and appearance previews; retain complete plume, weapon tip, horse hooves and ship hull.",
+    "Record alpha-based UV framing only; original generated PNGs are not cropped or resaved.",
+    "Selected custom body/weapon skins use their actual composited source portrait instead of the unrelated default illustration. Custom Panokseon hull previews keep the side orientation."
+  ],
+  "reports": "Reports/FrontendPortraits_20261103/Validation.json",
+  "remaining": "User preference review of the new portrait style and displayed scale; previously deferred chapter-final stages and special-weapon balance."
+}

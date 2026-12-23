@@ -1,0 +1,360 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12335172b7a019044b0e28e8158180c5, type: 3}
+  m_Name: weapon_coins
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Player.MotionSkinTemplate
+  id: weapon.coins
+  displayName: "\uB3C4\uAE68\uBE44\uBD88"
+  kind: 4
+  sharedMotionId: 
+  playbackDriver: OrbitCoinWeapon
+  applicationNote: "\uC678\uD615\uACFC \uC774\uD399\uD2B8\uC758 \uC0C9\uC0C1 \uBC0F
+    \uD14D\uC2A4\uCC98\uB9CC \uAD50\uCCB4\uD569\uB2C8\uB2E4. \uACF5\uACA9 \uBC94\uC704,
+    \uD0C4\uB3C4, \uD53C\uD574, \uBC1C\uC0AC \uC218, \uC9C0\uC18D\uC2DC\uAC04, \uC9C4\uD654
+    \uC870\uAC74\uC740 \uC6D0\uBCF8 \uBB34\uAE30 \uB370\uC774\uD130\uC5D0\uC11C \uACB0\uC815\uB429\uB2C8\uB2E4.
+    \uBCF4\uC870 \uBB34\uAE30\uB294 \uC2DC\uC791 \uBB34\uAE30\uC758 \uBAB8\uCCB4
+    \uACF5\uACA9 \uBAA8\uC158\uC744 \uBC14\uAFB8\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4."
+  clips:
+  - id: attack.front
+    state: 2
+    direction: front
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackfront_0
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 688
+        width: 157
+        height: 316
+      pivotPixels: {x: 83, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_1
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 688
+        width: 160
+        height: 316
+      pivotPixels: {x: 83.5, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_2
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 688
+        width: 182
+        height: 316
+      pivotPixels: {x: 104.16669, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_3
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 688
+        width: 164
+        height: 316
+      pivotPixels: {x: 86, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_4
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 688
+        width: 159
+        height: 316
+      pivotPixels: {x: 84, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackfront_5
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 688
+        width: 158
+        height: 316
+      pivotPixels: {x: 82, y: 156.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 307
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: attack.side
+    state: 2
+    direction: side
+    mirrorForLeft: 1
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackside_0
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 364
+        width: 148
+        height: 303
+      pivotPixels: {x: 80.83333, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_1
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 364
+        width: 155
+        height: 303
+      pivotPixels: {x: 85.83334, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_2
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 364
+        width: 168
+        height: 303
+      pivotPixels: {x: 86.83331, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_3
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 364
+        width: 206
+        height: 303
+      pivotPixels: {x: 87.83331, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_4
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 364
+        width: 216
+        height: 303
+      pivotPixels: {x: 89, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackside_5
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 364
+        width: 152
+        height: 303
+      pivotPixels: {x: 80.83338, y: 150}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 294
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: attack.back
+    state: 2
+    direction: back
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 0.36
+    phaseLayout: 0..2 anticipation; 3 contact pose; remaining recovery. Preview only;
+      actual combat events stay in the existing runtime.
+    frames:
+    - name: attackback_0
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 43
+        width: 166
+        height: 305
+      pivotPixels: {x: 83.5, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_1
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 43
+        width: 171
+        height: 305
+      pivotPixels: {x: 83.5, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.111111104
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_2
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 43
+        width: 179
+        height: 305
+      pivotPixels: {x: 82.16669, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.22222221
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_3
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 43
+        width: 204
+        height: 305
+      pivotPixels: {x: 84.83331, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.3333333
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_4
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 43
+        width: 210
+        height: 305
+      pivotPixels: {x: 85, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.5555555
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+    - name: attackback_5
+      texture: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 43
+        width: 167
+        height: 305
+      pivotPixels: {x: 85.5, y: 150.5}
+      pixelsPerUnit: 256.52176
+      normalizedTime: 0.7777778
+      bodyHeightPixels: 295
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  textureSlots:
+  - source: {fileID: 2800000, guid: 779c522cd4547d74b9afab439ed20f9e, type: 3}
+    runtimeTextureName: Attack_Coins_v5
+    role: motion.atlas
+  - source: {fileID: 2800000, guid: 60fdf6a4a4c9ef04c8580b87934f9d06, type: 3}
+    runtimeTextureName: SpiritFlame
+    role: icon.reference
+  - source: {fileID: 2800000, guid: b198b5a04d6b9954fb94547dda0e2251, type: 3}
+    runtimeTextureName: Weapon_SpiritFlame_v1
+    role: effect.sprite
+  tintRendererPrefixes:
+  - 'Temporary Spirit Flame '
+  - Spirit Flame Glow
+  effectTracks:
+  - name: weapon.visual
+    states: appear -> orbit -> disappear; evolved projectile interception keeps the
+      same geometry
+    reuseRule: Reuse existing driver and event timing. RGB/texture substitutions
+      only; visual geometry and gameplay are not reauthored by skins.

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_EoboLuck
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.eobo.luck
+  nameLocalizationKey: evolution.eobo.luck.name
+  descriptionLocalizationKey: evolution.eobo.luck.description
+  sourceWeapon: {fileID: 11400000, guid: 745495f8953634c4d84830b5025ce21d, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: 3fd56c2151edabb4094e2ed4ebe03243, type: 2}
+  requiredPassiveLevel: 3
+  additionalRequiredPassive: {fileID: 0}
+  additionalRequiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: 7be560838ac760d409e25d700b1974c4, type: 2}
+  debugDisplayName: "\uC655\uBA85"
+  debugDescription: "\uC5B4\uBCF4 Lv5 + \uD589\uC6B4 Lv3"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-19",
+  "mode": "Built-in image_gen edit; original game icons preserved. Two new UI files.",
+  "policy": "ArtDirection/KoreanVisualReview.json",
+  "reference": {
+    "title": "국립중앙박물관 조총, 신수8552",
+    "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=8201&schM=view&searchId=search",
+    "photo": "https://www.museum.go.kr/relic_image/PS01001001/ssu008/2016/1016172710665/ssu008552-00.JPG",
+    "localPhoto": "SourceArt/Museum_조총_신수8552_Reference_20261019.jpg",
+    "attribution": "사진: 국립중앙박물관, 조총(신수8552), 공공누리 제1유형 출처표시. 게임 도트 변형 참고.",
+    "notes": "Metadata identifies Korea/Joseon, iron, 104.5cm. Photo inspected directly. Modest reconstruction of missing matchlock fittings; not an exact artifact replica."
+  },
+  "rejected": [
+    {
+      "image": "exec-6ff85d7f-a683-4a54-be6f-bc8282814cf9.png",
+      "reason": "Removed ornament but retained broad European-style butt; not registered."
+    }
+  ],
+  "accepted": [
+    {
+      "id": "weapon.matchlock",
+      "asset": "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2/Matchlock_Joseon_v4.png",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE genuine transparent pixel-art UI icon. Image 1 is the game icon EDIT TARGET. Image 2 is the PRIMARY HISTORICAL STRUCTURE REFERENCE: National Museum of Korea, 조총, 신수8552, Korea/Joseon, KOGL attribution-only. Build a crisp simplified game depiction of THIS artifact's gun structure, not a generic European rifle. CRITICAL replace the broad European rifle butt in image 1: the reference has a narrow continuous wooden body, tapering downward slightly at its SHORT grip end, roughly the same modest thickness as the forestock, with two small plain round metal pins; NO broad triangular shoulder stock. Long straight blackened iron barrel, reddish brown plain wooden bed, several simple grey iron retaining bands. A tiny plain functional lock/pan and beige match cord only. The museum reference is weathered/missing some fittings, so functional lock details may be modestly reconstructed; do not invent embellishments. Preserve pixel-art style, 2-3 tone clustered shading, complete object diagonal lower-left grip to upper-right muzzle, 12% alpha margin all around, square 1024x1024 composition, readable at 48px. No backdrop, no checkerboard pixels, no text, no inscriptions, no watermark, no fantasy motifs, no golden scrollwork, no jade or tassel, no Chinese talismans, no muzzle flame, no bayonet, no modern rifle hardware. Only ONE firearm. This is a game simplification, not a claim of precise reconstruction. Base weapon: compact utilitarian plain dark iron and warm brown wood.",
+      "review": "Narrow continuous wooden body and smaller grip, grey iron barrel/bands, functional lock/cord. No broad triangular shoulder stock, gold scroll ornament, invented writing or talisman. Evolved variant distinguished by barrel/metal highlights, not culture-mixed decoration."
+    },
+    {
+      "id": "weapon.matchlock.evolved",
+      "asset": "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2/LongMatchlock_Joseon_v4.png",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE genuine transparent pixel-art UI icon. Image 1 is the game icon EDIT TARGET. Image 2 is the PRIMARY HISTORICAL STRUCTURE REFERENCE: National Museum of Korea, 조총, 신수8552, Korea/Joseon, KOGL attribution-only. Build a crisp simplified game depiction of THIS artifact's gun structure, not a generic European rifle. CRITICAL replace the broad European rifle butt in image 1: the reference has a narrow continuous wooden body, tapering downward slightly at its SHORT grip end, roughly the same modest thickness as the forestock, with two small plain round metal pins; NO broad triangular shoulder stock. Long straight blackened iron barrel, reddish brown plain wooden bed, several simple grey iron retaining bands. A tiny plain functional lock/pan and beige match cord only. The museum reference is weathered/missing some fittings, so functional lock details may be modestly reconstructed; do not invent embellishments. Preserve pixel-art style, 2-3 tone clustered shading, complete object diagonal lower-left grip to upper-right muzzle, 12% alpha margin all around, square 1024x1024 composition, readable at 48px. No backdrop, no checkerboard pixels, no text, no inscriptions, no watermark, no fantasy motifs, no golden scrollwork, no jade or tassel, no Chinese talismans, no muzzle flame, no bayonet, no modern rifle hardware. Only ONE firearm. This is a game simplification, not a claim of precise reconstruction. Evolved weapon variant: barrel somewhat longer and brighter cool grey metal edges to distinguish it from the base icon, still the same narrow wooden grip and restrained functional construction; no fantasy embellishment.",
+      "review": "Narrow continuous wooden body and smaller grip, grey iron barrel/bands, functional lock/cord. No broad triangular shoulder stock, gold scroll ornament, invented writing or talisman. Evolved variant distinguished by barrel/metal highlights, not culture-mixed decoration."
+    }
+  ],
+  "retainedReview": {
+    "images": [
+      "Reports/Historical_Item_Icons_v2.png",
+      "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2/Gonryongpo_v1.png",
+      "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2/KingsAura_v1.png",
+      "Reports/Campaign_Faction_Enemies_Applied.png",
+      "Reports/Campaign_Maps_Preview_v2.png"
+    ],
+    "findings": "Retained the prior Korean subjects: gwijumeoni instead of bat charm, mokcheok instead of fan, right-bound seonjangbon, jipsin, angbuilgu and sangpyeong coins. User-directed dragon/ghost/fantasy motifs remain distinguished from factual reproductions. Faction palettes remain separate. Existing board review is not a new expert audit of every animation frame or all 353 artifacts."
+  },
+  "limits": [
+    "Game simplification, not historian approval.",
+    "Existing character motions, map collisions and combat art untouched.",
+    "All 353 treasure images not regenerated or claimed to be newly photograph-verified.",
+    "Final physical audio and manual motion feel remain open."
+  ]
+}

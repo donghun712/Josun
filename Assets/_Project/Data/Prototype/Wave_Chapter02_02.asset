@@ -1,0 +1,230 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efe401a9f15237b48b9f6cec32cc505e, type: 3}
+  m_Name: Wave_TenMinutePrototype
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WaveData
+  durationSeconds: 600
+  initialEnemyCount: 10
+  minimumSpawnDistance: 9
+  maximumSpawnDistance: 12.5
+  segments:
+  - debugName: "\uC815\uCC30 \uBCD1\uB825"
+    startSeconds: 0
+    spawnInterval: 1.5744275
+    maximumAliveEnemies: 27
+    healthMultiplier: 0.5324
+    speedMultiplier: 0.9368
+    damageMultiplier: 1.008
+    experienceMultiplier: 1
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 0
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 0
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uC804\uC5F4 \uD615\uC131"
+    startSeconds: 60
+    spawnInterval: 1.4397794
+    maximumAliveEnemies: 35
+    healthMultiplier: 0.6292
+    speedMultiplier: 0.9608
+    damageMultiplier: 1.0696
+    experienceMultiplier: 1.08
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 0
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uC6D0\uAC70\uB9AC \uC9C0\uC6D0"
+    startSeconds: 120
+    spawnInterval: 1.3051314
+    maximumAliveEnemies: 43
+    healthMultiplier: 0.75020003
+    speedMultiplier: 0.98480004
+    damageMultiplier: 1.1312
+    experienceMultiplier: 1.16
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 0
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uCCAB \uC9C0\uD718\uAD00"
+    startSeconds: 180
+    spawnInterval: 1.1704835
+    maximumAliveEnemies: 51
+    healthMultiplier: 0.8954
+    speedMultiplier: 1.0088
+    damageMultiplier: 1.1927999
+    experienceMultiplier: 1.24
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uC99D\uC6D0 \uC9C4\uACA9"
+    startSeconds: 240
+    spawnInterval: 1.0358355
+    maximumAliveEnemies: 59
+    healthMultiplier: 1.0648
+    speedMultiplier: 1.0328
+    damageMultiplier: 1.2544
+    experienceMultiplier: 1.3199999
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uAE30\uB3D9 \uC555\uBC15"
+    startSeconds: 300
+    spawnInterval: 0.9011874
+    maximumAliveEnemies: 67
+    healthMultiplier: 1.2584
+    speedMultiplier: 1.0568
+    damageMultiplier: 1.316
+    experienceMultiplier: 1.4
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 0
+  - debugName: "\uB450 \uBC88\uC9F8 \uC9C0\uD718\uAD00"
+    startSeconds: 360
+    spawnInterval: 0.7665394
+    maximumAliveEnemies: 75
+    healthMultiplier: 1.452
+    speedMultiplier: 1.0808
+    damageMultiplier: 1.3776
+    experienceMultiplier: 1.48
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 8
+  - debugName: "\uD63C\uC131 \uACF5\uC138"
+    startSeconds: 420
+    spawnInterval: 0.6318914
+    maximumAliveEnemies: 83
+    healthMultiplier: 1.6456
+    speedMultiplier: 1.1048
+    damageMultiplier: 1.4391999
+    experienceMultiplier: 1.56
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 8
+  - debugName: "\uCD1D\uACF5\uC138"
+    startSeconds: 480
+    spawnInterval: 0.49724337
+    maximumAliveEnemies: 91
+    healthMultiplier: 1.8392
+    speedMultiplier: 1.1288
+    damageMultiplier: 1.5008
+    experienceMultiplier: 1.64
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 8
+  - debugName: "\uB9C8\uC9C0\uB9C9 \uC800\uD56D"
+    startSeconds: 540
+    spawnInterval: 0.3625954
+    maximumAliveEnemies: 99
+    healthMultiplier: 2.0328
+    speedMultiplier: 1.1528
+    damageMultiplier: 1.5624
+    experienceMultiplier: 1.72
+    enemyWeights:
+    - enemy: {fileID: 11400000, guid: 18b6597f5f7dd804a9eee161bb8919b9, type: 2}
+      weight: 45
+    - enemy: {fileID: 11400000, guid: e78f2daa0be89974d9d67ddf50ce3416, type: 2}
+      weight: 25
+    - enemy: {fileID: 11400000, guid: 8adb0248ebe2c6245a6f082328692a48, type: 2}
+      weight: 15
+    - enemy: {fileID: 11400000, guid: 9636d8d1dc998d047b062907a356b6b1, type: 2}
+      weight: 42
+    - enemy: {fileID: 11400000, guid: d06ae9c7a03154f4d94edd12a3c6a5dd, type: 2}
+      weight: 8
+  miniBossEvent:
+    debugName: Enemy_Campaign02_02_Officer1
+    triggerSeconds: 180
+    enemy: {fileID: 11400000, guid: eb7c84bde1eca6e4e85701448e9be61c, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.35, y: 1.35}
+    prototypeColor: {r: 0.62, g: 0.2, b: 0.85, a: 1}
+  secondMiniBossEvent:
+    debugName: Enemy_Campaign02_02_Officer2
+    triggerSeconds: 360
+    enemy: {fileID: 11400000, guid: 8a54258dffb7a2c4e9857318ffd661b4, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.35, y: 1.35}
+    prototypeColor: {r: 0.62, g: 0.2, b: 0.85, a: 1}
+  mainBossEvent:
+    debugName: Enemy_Campaign02_02_Boss
+    triggerSeconds: 600
+    enemy: {fileID: 11400000, guid: 112f0a5cf59c3d148b0ee7f49c54333f, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.5, y: 1.5}
+    prototypeColor: {r: 0.82, g: 0.12, b: 0.24, a: 1}

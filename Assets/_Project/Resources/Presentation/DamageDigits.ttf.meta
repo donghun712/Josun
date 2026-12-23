@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 70ab6424ed47443e82a46a34d8c705e1
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 48
+  forceTextureCase: 3
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 0
+  fontName: Roboto Mono
+  fontNames: []
+  fallbackFontReferences: []
+  customCharacters: '0123456789.'
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

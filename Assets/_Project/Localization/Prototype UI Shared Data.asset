@@ -1,0 +1,4500 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Prototype UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Prototype UI
+  m_TableCollectionNameGuidString: 35b4cc38e548ce94385f566a70041def
+  m_Entries:
+  - m_Id: 1349001216
+    m_Key: hud.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1416110080
+    m_Key: hud.controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304384
+    m_Key: hud.stats_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304385
+    m_Key: hud.defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304386
+    m_Key: hud.clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304387
+    m_Key: hud.timer_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304388
+    m_Key: hud.boss_health_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304389
+    m_Key: hud.level_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304390
+    m_Key: hud.evolution_replace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304391
+    m_Key: hud.new_item_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304392
+    m_Key: hud.level_change_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304393
+    m_Key: hud.pending_choices_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304394
+    m_Key: hud.loadout_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304395
+    m_Key: hud.weapon_slot_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304396
+    m_Key: hud.passive_slot_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304397
+    m_Key: character.swordsman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304398
+    m_Key: character.swordsman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304399
+    m_Key: weapon.sword.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304400
+    m_Key: weapon.sword.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304401
+    m_Key: weapon.spear.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304402
+    m_Key: weapon.spear.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304403
+    m_Key: weapon.bow.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304404
+    m_Key: weapon.bow.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304405
+    m_Key: weapon.sword.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304406
+    m_Key: weapon.sword.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304407
+    m_Key: passive.attack_power.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304408
+    m_Key: passive.attack_power.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304409
+    m_Key: passive.attack_speed.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304410
+    m_Key: passive.attack_speed.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304411
+    m_Key: passive.area.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304412
+    m_Key: passive.area.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304413
+    m_Key: passive.move_speed.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304414
+    m_Key: passive.move_speed.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304415
+    m_Key: passive.vitality.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304416
+    m_Key: passive.vitality.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304417
+    m_Key: evolution.sword.attack_power.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304418
+    m_Key: evolution.sword.attack_power.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304419
+    m_Key: enemy.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304420
+    m_Key: enemy.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304421
+    m_Key: enemy.miniboss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304422
+    m_Key: enemy.miniboss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304423
+    m_Key: stage.prototype.combat.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304424
+    m_Key: stage.prototype.combat.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304425
+    m_Key: wave.segment.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304426
+    m_Key: wave.segment.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304427
+    m_Key: wave.segment.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304428
+    m_Key: wave.segment.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304429
+    m_Key: wave.segment.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021578543104
+    m_Key: enemy.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651968
+    m_Key: enemy.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651969
+    m_Key: enemy.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651970
+    m_Key: enemy.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48228060372992
+    m_Key: hud.chest_reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750383009792
+    m_Key: wave.segment.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924352
+    m_Key: wave.segment.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924353
+    m_Key: wave.segment.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924354
+    m_Key: wave.segment.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924355
+    m_Key: wave.segment.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658036355072
+    m_Key: hud.main_boss_health_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658145406976
+    m_Key: enemy.main_boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658145406977
+    m_Key: enemy.main_boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491743457280
+    m_Key: frontend.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509184
+    m_Key: frontend.subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509185
+    m_Key: frontend.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509186
+    m_Key: frontend.controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509187
+    m_Key: result.clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509188
+    m_Key: result.defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509189
+    m_Key: result.stats_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509190
+    m_Key: result.restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509191
+    m_Key: result.menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509192
+    m_Key: result.gamepad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64153505505280
+    m_Key: frontend.profile_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64153618751488
+    m_Key: result.currency_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161641582592
+    m_Key: frontend.account_upgrades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771840
+    m_Key: frontend.upgrade_health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771841
+    m_Key: frontend.upgrade_move_speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771842
+    m_Key: frontend.upgrade_attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161805160448
+    m_Key: frontend.upgrade_cost_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161805160449
+    m_Key: frontend.upgrade_max_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199161171968
+    m_Key: hud.revive_available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199278612480
+    m_Key: hud.revive_used
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199278612481
+    m_Key: hud.revive_notice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 405728643260416
+    m_Key: result.collectible_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442090314539008
+    m_Key: weapon.matchlock.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442090436173824
+    m_Key: weapon.matchlock.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861172637696
+    m_Key: passive.defense.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135168
+    m_Key: passive.defense.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135169
+    m_Key: passive.experience_gain.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135170
+    m_Key: passive.experience_gain.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135171
+    m_Key: passive.magnetism.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135172
+    m_Key: passive.magnetism.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135173
+    m_Key: passive.currency_gain.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135174
+    m_Key: passive.currency_gain.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756773093376
+    m_Key: stage.prototype.tutorial.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619328
+    m_Key: stage.prototype.tutorial.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619329
+    m_Key: wave.tutorial.segment.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619330
+    m_Key: wave.tutorial.segment.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619331
+    m_Key: wave.tutorial.segment.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883470110720
+    m_Key: hud.field_status_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660096
+    m_Key: hud.pause_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660097
+    m_Key: hud.pause_weapon_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660098
+    m_Key: hud.resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660099
+    m_Key: hud.fullscreen_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660100
+    m_Key: hud.on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660101
+    m_Key: hud.off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660102
+    m_Key: hud.volume_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660103
+    m_Key: hud.volume_down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660104
+    m_Key: hud.volume_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854400
+    m_Key: hud.return_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854401
+    m_Key: frontend.tabs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854402
+    m_Key: frontend.controls_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854403
+    m_Key: frontend.selection_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854404
+    m_Key: frontend.stage_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854405
+    m_Key: frontend.stage_state_selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854406
+    m_Key: frontend.stage_state_select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854407
+    m_Key: frontend.stage_card_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854408
+    m_Key: frontend.character_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854409
+    m_Key: frontend.character_names
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854410
+    m_Key: frontend.character_selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854411
+    m_Key: frontend.character_unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854412
+    m_Key: frontend.character_cost_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854413
+    m_Key: frontend.character_card_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854414
+    m_Key: frontend.upgrade_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854415
+    m_Key: frontend.currency_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854416
+    m_Key: frontend.collection_header_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854417
+    m_Key: frontend.collectible_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854418
+    m_Key: frontend.not_acquired
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854419
+    m_Key: frontend.effect_attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854420
+    m_Key: frontend.effect_health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854421
+    m_Key: frontend.effect_move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854422
+    m_Key: frontend.resolution_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854423
+    m_Key: frontend.fullscreen_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854424
+    m_Key: frontend.volume_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854425
+    m_Key: frontend.language_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854426
+    m_Key: frontend.status_stage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854427
+    m_Key: frontend.status_resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854428
+    m_Key: frontend.status_screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854429
+    m_Key: frontend.status_volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854430
+    m_Key: frontend.status_language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854431
+    m_Key: result.field_currency_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854432
+    m_Key: tutorial.move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854433
+    m_Key: tutorial.attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854434
+    m_Key: tutorial.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854435
+    m_Key: tutorial.miniboss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854436
+    m_Key: tutorial.survive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626469896724480
+    m_Key: frontend.status_upgrade_purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970688
+    m_Key: frontend.status_insufficient_currency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970689
+    m_Key: frontend.status_upgrade_max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970690
+    m_Key: frontend.status_upgrade_invalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970691
+    m_Key: frontend.status_upgrade_save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970692
+    m_Key: frontend.status_character_selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970693
+    m_Key: frontend.status_character_unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970694
+    m_Key: frontend.status_character_invalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970695
+    m_Key: frontend.status_character_save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970696
+    m_Key: frontend.status_stage_save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634510922752000
+    m_Key: result.performance_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639546495082496
+    m_Key: frontend.reduced_effects_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639546562191360
+    m_Key: frontend.status_effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630639656960
+    m_Key: weapon.spear.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543040
+    m_Key: weapon.spear.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543041
+    m_Key: weapon.bow.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543042
+    m_Key: weapon.bow.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543043
+    m_Key: weapon.matchlock.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543044
+    m_Key: weapon.matchlock.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543045
+    m_Key: evolution.spear.area.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543046
+    m_Key: evolution.spear.area.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543047
+    m_Key: evolution.bow.attack_speed.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543048
+    m_Key: evolution.bow.attack_speed.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543049
+    m_Key: evolution.matchlock.magnetism.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543050
+    m_Key: evolution.matchlock.magnetism.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499469103104
+    m_Key: frontend.collection_page_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292352
+    m_Key: frontend.collection_reference_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292353
+    m_Key: frontend.acquired
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292354
+    m_Key: frontend.collectible_effect_pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409763307520
+    m_Key: hud.luck_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662592
+    m_Key: reward.new_collectible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662593
+    m_Key: reward.duplicate_collectible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662594
+    m_Key: reward.field_save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662595
+    m_Key: result.collection_summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662596
+    m_Key: result.save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662597
+    m_Key: result.retry_save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662598
+    m_Key: frontend.collection_owned_only
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662599
+    m_Key: frontend.collection_empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662600
+    m_Key: passive.luck.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662601
+    m_Key: passive.luck.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181843263488
+    m_Key: account.header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566656
+    m_Key: account.0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566657
+    m_Key: account.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566658
+    m_Key: account.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566659
+    m_Key: account.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566660
+    m_Key: account.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566661
+    m_Key: account.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566662
+    m_Key: account.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566663
+    m_Key: account.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566664
+    m_Key: character.gunner_lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566665
+    m_Key: character.growth_help
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566666
+    m_Key: character.growth_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566667
+    m_Key: revive.available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566668
+    m_Key: revive.insufficient
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566669
+    m_Key: revive.save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566670
+    m_Key: revive.prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566671
+    m_Key: revive.buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566672
+    m_Key: revive.decline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566673
+    m_Key: stage.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566674
+    m_Key: stage.locked_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566675
+    m_Key: stage.cleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566676
+    m_Key: stage.header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566677
+    m_Key: stage.campaign_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566678
+    m_Key: stage.campaign_description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566679
+    m_Key: stage.intro_placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566680
+    m_Key: stage.begin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566681
+    m_Key: stage.clear_notice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566682
+    m_Key: settings.save_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777025155072
+    m_Key: enemy.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458240
+    m_Key: enemy.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458241
+    m_Key: enemy.burst_archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458242
+    m_Key: enemy.burst_archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047558668288
+    m_Key: weapon.coins.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189184
+    m_Key: weapon.coins.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189185
+    m_Key: weapon.coins.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189186
+    m_Key: weapon.coins.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189187
+    m_Key: evolution.coins.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189188
+    m_Key: evolution.coins.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189189
+    m_Key: weapon.fire.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189190
+    m_Key: weapon.fire.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189191
+    m_Key: weapon.fire.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189192
+    m_Key: weapon.fire.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189193
+    m_Key: evolution.fire.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189194
+    m_Key: evolution.fire.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189195
+    m_Key: weapon.explosive.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189196
+    m_Key: weapon.explosive.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189197
+    m_Key: weapon.explosive.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189198
+    m_Key: weapon.explosive.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189199
+    m_Key: evolution.explosive.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189200
+    m_Key: evolution.explosive.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189207
+    m_Key: tutorial.preview
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354803130368
+    m_Key: environment.theme.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239232
+    m_Key: environment.theme.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239233
+    m_Key: environment.theme.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239234
+    m_Key: environment.theme.1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239235
+    m_Key: environment.theme.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239236
+    m_Key: environment.theme.2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239237
+    m_Key: environment.theme.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239238
+    m_Key: environment.theme.3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239239
+    m_Key: environment.theme.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239240
+    m_Key: environment.theme.4.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239241
+    m_Key: environment.theme.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239242
+    m_Key: environment.theme.5.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239243
+    m_Key: presentation.arrival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239244
+    m_Key: presentation.miniboss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239245
+    m_Key: presentation.mainboss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239246
+    m_Key: presentation.evolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239247
+    m_Key: presentation.cleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239248
+    m_Key: presentation.defeated
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239249
+    m_Key: environment.prototype_notice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239250
+    m_Key: environment.objective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239251
+    m_Key: environment.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1513738400702464
+    m_Key: environment.mode.repeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1513738476199936
+    m_Key: environment.mode.bounded
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579110289408
+    m_Key: passive.duration.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810304
+    m_Key: passive.duration.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810305
+    m_Key: weapon.jujakung.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810306
+    m_Key: weapon.jujakung.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810307
+    m_Key: evolution.jujakung.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810308
+    m_Key: evolution.jujakung.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736818802688
+    m_Key: weapon.sword.saingeom.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020416
+    m_Key: stage.imjin_prefix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020417
+    m_Key: weapon.shield.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020418
+    m_Key: weapon.shield.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020419
+    m_Key: frontend.character_gunner_campaign_lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2928920335228928
+    m_Key: passive.move_speed.mounted.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2963380619452416
+    m_Key: passive.move_speed.mounted.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2963380711727104
+    m_Key: hud.passive_evolution_replace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860216905728
+    m_Key: frontend.collection_art_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151936
+    m_Key: frontend.collection_art_detail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151937
+    m_Key: frontend.art_pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151938
+    m_Key: frontend.art_credit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151939
+    m_Key: frontend.art_source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751115210752
+    m_Key: collectible.stat.attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708224
+    m_Key: collectible.stat.health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708225
+    m_Key: collectible.stat.defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708226
+    m_Key: collectible.stat.move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708227
+    m_Key: collectible.stat.luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708228
+    m_Key: collectible.stat.experience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708229
+    m_Key: collectible.special
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708230
+    m_Key: frontend.collection_totals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708231
+    m_Key: frontend.upgrade_current
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199984101498880
+    m_Key: frontend.art_substitute
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199984223133696
+    m_Key: frontend.art_factual_source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089619496960
+    m_Key: weapon.sword.long.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383040
+    m_Key: weapon.sword.long.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383041
+    m_Key: evolution.sword.long.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383042
+    m_Key: evolution.sword.long.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920036503552
+    m_Key: character.yi_seong_gye.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806720
+    m_Key: tutorial.wihwado.narration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806721
+    m_Key: tutorial.wihwado.fiction_notice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806722
+    m_Key: tutorial.wihwado.loadout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806723
+    m_Key: tutorial.wihwado.frontend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806724
+    m_Key: tutorial.wihwado.hero_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806725
+    m_Key: tutorial.wihwado.selection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806726
+    m_Key: tutorial.wihwado.begin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806727
+    m_Key: tutorial.wihwado.timer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806728
+    m_Key: tutorial.wihwado.muster_ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806729
+    m_Key: tutorial.wihwado.distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806730
+    m_Key: tutorial.wihwado.step.0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806731
+    m_Key: tutorial.wihwado.step.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806732
+    m_Key: tutorial.wihwado.step.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806733
+    m_Key: tutorial.wihwado.step.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806734
+    m_Key: tutorial.wihwado.step.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806735
+    m_Key: tutorial.wihwado.step.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806736
+    m_Key: tutorial.wihwado.step.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806737
+    m_Key: enemy.wihwado.pursuer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806738
+    m_Key: enemy.wihwado.pursuer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806739
+    m_Key: enemy.wihwado.blocker.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806740
+    m_Key: enemy.wihwado.blocker.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362496487424
+    m_Key: tutorial.wihwado.kill_count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984896
+    m_Key: tutorial.wihwado.phase_change
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984897
+    m_Key: tutorial.wihwado.pursuit_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984898
+    m_Key: tutorial.wihwado.battle_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984899
+    m_Key: hud.minimap.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984900
+    m_Key: hud.minimap.legend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984901
+    m_Key: hud.minimap.empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984902
+    m_Key: hud.minimap.distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3937843309715456
+    m_Key: weapon.shield.dokkaebi.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099590516736
+    m_Key: weapon.shield.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208512
+    m_Key: weapon.shield.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208513
+    m_Key: evolution.shield.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208514
+    m_Key: evolution.shield.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124073107456
+    m_Key: frontend.collection_weapons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742272
+    m_Key: frontend.collection_treasures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742273
+    m_Key: frontend.weapon_collection_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742274
+    m_Key: frontend.weapon_collection_base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742275
+    m_Key: frontend.weapon_collection_evolved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742276
+    m_Key: frontend.weapon_collection_effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742277
+    m_Key: frontend.weapon_collection_inactive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742278
+    m_Key: frontend.weapon_collection_active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742279
+    m_Key: frontend.weapon_collection_pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742280
+    m_Key: collectible.stat.attack_speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742281
+    m_Key: collectible.stat.area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742282
+    m_Key: collectible.stat.duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742283
+    m_Key: collectible.stat.magnetism
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742284
+    m_Key: collectible.stat.currency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500583321600
+    m_Key: campaign.chapter01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500679790592
+    m_Key: campaign.chapter01.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500679790593
+    m_Key: campaign.chapter01.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501233438720
+    m_Key: enemy.campaign01.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501233438721
+    m_Key: enemy.campaign01.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501493485568
+    m_Key: enemy.campaign01.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501493485569
+    m_Key: enemy.campaign01.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501715783680
+    m_Key: enemy.campaign01.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501715783681
+    m_Key: enemy.campaign01.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501942276096
+    m_Key: enemy.campaign01.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501942276097
+    m_Key: enemy.campaign01.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502185545728
+    m_Key: enemy.campaign01.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502185545729
+    m_Key: enemy.campaign01.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502667890688
+    m_Key: enemy.campaign01.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502667890689
+    m_Key: enemy.campaign01.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502923743232
+    m_Key: enemy.campaign01.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502923743233
+    m_Key: enemy.campaign01.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503137652736
+    m_Key: enemy.campaign01.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503137652737
+    m_Key: enemy.campaign01.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818560
+    m_Key: stage.chapter01.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818561
+    m_Key: stage.chapter01.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818562
+    m_Key: stage.chapter01.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012864
+    m_Key: stage.chapter01.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012865
+    m_Key: stage.chapter01.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012866
+    m_Key: stage.chapter01.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012867
+    m_Key: stage.chapter01.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012868
+    m_Key: stage.chapter01.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503171207168
+    m_Key: stage.chapter01.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503171207169
+    m_Key: stage.chapter01.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503196372992
+    m_Key: environment.stage.chapter01.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503196372993
+    m_Key: environment.stage.chapter01.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503200567296
+    m_Key: stage.chapter01.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503200567297
+    m_Key: stage.chapter01.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503733243904
+    m_Key: enemy.campaign01.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503733243905
+    m_Key: enemy.campaign01.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503938764800
+    m_Key: enemy.campaign01.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503938764801
+    m_Key: enemy.campaign01.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504152674304
+    m_Key: enemy.campaign01.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504152674305
+    m_Key: enemy.campaign01.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868608
+    m_Key: stage.chapter01.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868609
+    m_Key: stage.chapter01.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868610
+    m_Key: stage.chapter01.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868611
+    m_Key: stage.chapter01.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062912
+    m_Key: stage.chapter01.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062913
+    m_Key: stage.chapter01.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062914
+    m_Key: stage.chapter01.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062915
+    m_Key: stage.chapter01.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257216
+    m_Key: stage.chapter01.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257217
+    m_Key: stage.chapter01.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257218
+    m_Key: environment.stage.chapter01.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257219
+    m_Key: environment.stage.chapter01.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257220
+    m_Key: stage.chapter01.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257221
+    m_Key: stage.chapter01.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504475635712
+    m_Key: enemy.campaign01.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504475635713
+    m_Key: enemy.campaign01.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504689545216
+    m_Key: enemy.campaign01.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504689545217
+    m_Key: enemy.campaign01.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231936
+    m_Key: enemy.campaign01.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231937
+    m_Key: enemy.campaign01.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231938
+    m_Key: stage.chapter01.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231939
+    m_Key: stage.chapter01.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231940
+    m_Key: stage.chapter01.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426240
+    m_Key: stage.chapter01.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426241
+    m_Key: stage.chapter01.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426242
+    m_Key: stage.chapter01.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426243
+    m_Key: stage.chapter01.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426244
+    m_Key: stage.chapter01.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426245
+    m_Key: stage.chapter01.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620544
+    m_Key: stage.chapter01.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620545
+    m_Key: environment.stage.chapter01.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620546
+    m_Key: environment.stage.chapter01.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620547
+    m_Key: stage.chapter01.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620548
+    m_Key: stage.chapter01.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505255776256
+    m_Key: enemy.campaign01.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505255776257
+    m_Key: enemy.campaign01.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505482268672
+    m_Key: enemy.campaign01.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505482268673
+    m_Key: enemy.campaign01.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505696178176
+    m_Key: enemy.campaign01.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505696178177
+    m_Key: enemy.campaign01.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372480
+    m_Key: stage.chapter01.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372481
+    m_Key: stage.chapter01.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372482
+    m_Key: stage.chapter01.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372483
+    m_Key: stage.chapter01.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372484
+    m_Key: stage.chapter01.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372485
+    m_Key: stage.chapter01.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505704566784
+    m_Key: stage.chapter01.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505704566785
+    m_Key: stage.chapter01.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761088
+    m_Key: stage.chapter01.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761089
+    m_Key: stage.chapter01.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761090
+    m_Key: environment.stage.chapter01.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149696
+    m_Key: environment.stage.chapter01.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149697
+    m_Key: stage.chapter01.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149698
+    m_Key: stage.chapter01.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506165940224
+    m_Key: enemy.campaign01.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506165940225
+    m_Key: enemy.campaign01.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506358878208
+    m_Key: enemy.campaign01.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506358878209
+    m_Key: enemy.campaign01.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982016
+    m_Key: enemy.campaign01.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982017
+    m_Key: enemy.campaign01.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982018
+    m_Key: stage.chapter01.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982019
+    m_Key: stage.chapter01.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982020
+    m_Key: stage.chapter01.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982021
+    m_Key: stage.chapter01.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982022
+    m_Key: stage.chapter01.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982023
+    m_Key: stage.chapter01.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176320
+    m_Key: stage.chapter01.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176321
+    m_Key: stage.chapter01.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176322
+    m_Key: stage.chapter01.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176323
+    m_Key: stage.chapter01.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370624
+    m_Key: environment.stage.chapter01.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370625
+    m_Key: environment.stage.chapter01.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370626
+    m_Key: stage.chapter01.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370627
+    m_Key: stage.chapter01.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564928
+    m_Key: campaign.chapter02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564929
+    m_Key: campaign.chapter02.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564930
+    m_Key: campaign.chapter02.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506828640256
+    m_Key: enemy.campaign02.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506828640257
+    m_Key: enemy.campaign02.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507071909888
+    m_Key: enemy.campaign02.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507071909889
+    m_Key: enemy.campaign02.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507298402304
+    m_Key: enemy.campaign02.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507298402305
+    m_Key: enemy.campaign02.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507499728896
+    m_Key: enemy.campaign02.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507499728897
+    m_Key: enemy.campaign02.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507701055488
+    m_Key: enemy.campaign02.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507701055489
+    m_Key: enemy.campaign02.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508195983360
+    m_Key: enemy.campaign02.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508195983361
+    m_Key: enemy.campaign02.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508456030208
+    m_Key: enemy.campaign02.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508456030209
+    m_Key: enemy.campaign02.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299840
+    m_Key: enemy.campaign02.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299841
+    m_Key: enemy.campaign02.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299842
+    m_Key: stage.chapter02.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299843
+    m_Key: stage.chapter02.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299844
+    m_Key: stage.chapter02.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494144
+    m_Key: stage.chapter02.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494145
+    m_Key: stage.chapter02.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494146
+    m_Key: stage.chapter02.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494147
+    m_Key: stage.chapter02.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688448
+    m_Key: stage.chapter02.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688449
+    m_Key: stage.chapter02.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688450
+    m_Key: stage.chapter02.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882752
+    m_Key: environment.stage.chapter02.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882753
+    m_Key: environment.stage.chapter02.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882754
+    m_Key: stage.chapter02.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882755
+    m_Key: stage.chapter02.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509043232768
+    m_Key: enemy.campaign02.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509043232769
+    m_Key: enemy.campaign02.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509236170752
+    m_Key: enemy.campaign02.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509236170753
+    m_Key: enemy.campaign02.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303040
+    m_Key: enemy.campaign02.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303041
+    m_Key: enemy.campaign02.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303042
+    m_Key: stage.chapter02.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303043
+    m_Key: stage.chapter02.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303044
+    m_Key: stage.chapter02.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303045
+    m_Key: stage.chapter02.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303046
+    m_Key: stage.chapter02.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497344
+    m_Key: stage.chapter02.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497345
+    m_Key: stage.chapter02.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497346
+    m_Key: stage.chapter02.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497347
+    m_Key: stage.chapter02.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497348
+    m_Key: stage.chapter02.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691648
+    m_Key: environment.stage.chapter02.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691649
+    m_Key: environment.stage.chapter02.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691650
+    m_Key: stage.chapter02.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691651
+    m_Key: stage.chapter02.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509756264448
+    m_Key: enemy.campaign02.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509756264449
+    m_Key: enemy.campaign02.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509940813824
+    m_Key: enemy.campaign02.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509940813825
+    m_Key: enemy.campaign02.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391680
+    m_Key: enemy.campaign02.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391681
+    m_Key: enemy.campaign02.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391682
+    m_Key: stage.chapter02.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585984
+    m_Key: stage.chapter02.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585985
+    m_Key: stage.chapter02.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585986
+    m_Key: stage.chapter02.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585987
+    m_Key: stage.chapter02.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585988
+    m_Key: stage.chapter02.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585989
+    m_Key: stage.chapter02.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585990
+    m_Key: stage.chapter02.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585991
+    m_Key: stage.chapter02.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585992
+    m_Key: stage.chapter02.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974592
+    m_Key: environment.stage.chapter02.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974593
+    m_Key: environment.stage.chapter02.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974594
+    m_Key: stage.chapter02.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974595
+    m_Key: stage.chapter02.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510435741696
+    m_Key: enemy.campaign02.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510435741697
+    m_Key: enemy.campaign02.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510658039808
+    m_Key: enemy.campaign02.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510658039809
+    m_Key: enemy.campaign02.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977792
+    m_Key: enemy.campaign02.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977793
+    m_Key: enemy.campaign02.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977794
+    m_Key: stage.chapter02.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977795
+    m_Key: stage.chapter02.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977796
+    m_Key: stage.chapter02.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172096
+    m_Key: stage.chapter02.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172097
+    m_Key: stage.chapter02.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172098
+    m_Key: stage.chapter02.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172099
+    m_Key: stage.chapter02.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172100
+    m_Key: stage.chapter02.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510859366400
+    m_Key: stage.chapter02.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510859366401
+    m_Key: stage.chapter02.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560704
+    m_Key: environment.stage.chapter02.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560705
+    m_Key: environment.stage.chapter02.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560706
+    m_Key: stage.chapter02.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560707
+    m_Key: stage.chapter02.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511182327808
+    m_Key: enemy.campaign02.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511182327809
+    m_Key: enemy.campaign02.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511379460096
+    m_Key: enemy.campaign02.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511379460097
+    m_Key: enemy.campaign02.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786688
+    m_Key: enemy.campaign02.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786689
+    m_Key: enemy.campaign02.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786690
+    m_Key: stage.chapter02.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786691
+    m_Key: stage.chapter02.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786692
+    m_Key: stage.chapter02.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786693
+    m_Key: stage.chapter02.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786694
+    m_Key: stage.chapter02.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786695
+    m_Key: stage.chapter02.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786696
+    m_Key: stage.chapter02.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980992
+    m_Key: stage.chapter02.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980993
+    m_Key: stage.chapter02.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980994
+    m_Key: stage.chapter02.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980995
+    m_Key: environment.stage.chapter02.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980996
+    m_Key: environment.stage.chapter02.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980997
+    m_Key: stage.chapter02.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980998
+    m_Key: stage.chapter02.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980999
+    m_Key: campaign.chapter03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584981000
+    m_Key: campaign.chapter03.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584981001
+    m_Key: campaign.chapter03.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511773724672
+    m_Key: enemy.campaign03.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511773724673
+    m_Key: enemy.campaign03.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511962468352
+    m_Key: enemy.campaign03.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511966662656
+    m_Key: enemy.campaign03.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512201543680
+    m_Key: enemy.campaign03.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512201543681
+    m_Key: enemy.campaign03.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512369315840
+    m_Key: enemy.campaign03.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512369315841
+    m_Key: enemy.campaign03.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512574836736
+    m_Key: enemy.campaign03.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512574836737
+    m_Key: enemy.campaign03.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512897798144
+    m_Key: enemy.campaign03.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512897798145
+    m_Key: enemy.campaign03.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513107513344
+    m_Key: enemy.campaign03.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513107513345
+    m_Key: enemy.campaign03.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645632
+    m_Key: enemy.campaign03.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645633
+    m_Key: enemy.campaign03.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645634
+    m_Key: stage.chapter03.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645635
+    m_Key: stage.chapter03.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645636
+    m_Key: stage.chapter03.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645637
+    m_Key: stage.chapter03.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839936
+    m_Key: stage.chapter03.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839937
+    m_Key: stage.chapter03.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839938
+    m_Key: stage.chapter03.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034240
+    m_Key: stage.chapter03.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034241
+    m_Key: stage.chapter03.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034242
+    m_Key: stage.chapter03.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228544
+    m_Key: environment.stage.chapter03.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228545
+    m_Key: environment.stage.chapter03.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228546
+    m_Key: stage.chapter03.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228547
+    m_Key: stage.chapter03.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513619218432
+    m_Key: enemy.campaign03.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513623412736
+    m_Key: enemy.campaign03.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513816350720
+    m_Key: enemy.campaign03.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513816350721
+    m_Key: enemy.campaign03.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094400
+    m_Key: enemy.campaign03.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094401
+    m_Key: enemy.campaign03.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094402
+    m_Key: stage.chapter03.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288704
+    m_Key: stage.chapter03.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288705
+    m_Key: stage.chapter03.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288706
+    m_Key: stage.chapter03.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288707
+    m_Key: stage.chapter03.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288708
+    m_Key: stage.chapter03.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288709
+    m_Key: stage.chapter03.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483008
+    m_Key: stage.chapter03.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483009
+    m_Key: stage.chapter03.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483010
+    m_Key: stage.chapter03.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677312
+    m_Key: environment.stage.chapter03.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677313
+    m_Key: environment.stage.chapter03.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677314
+    m_Key: stage.chapter03.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677315
+    m_Key: stage.chapter03.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514281918464
+    m_Key: enemy.campaign03.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514281918465
+    m_Key: enemy.campaign03.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514479050752
+    m_Key: enemy.campaign03.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514479050753
+    m_Key: enemy.campaign03.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988736
+    m_Key: enemy.campaign03.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988737
+    m_Key: enemy.campaign03.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988738
+    m_Key: stage.chapter03.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183040
+    m_Key: stage.chapter03.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183041
+    m_Key: stage.chapter03.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183042
+    m_Key: stage.chapter03.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183043
+    m_Key: stage.chapter03.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377344
+    m_Key: stage.chapter03.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377345
+    m_Key: stage.chapter03.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377346
+    m_Key: stage.chapter03.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377347
+    m_Key: stage.chapter03.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514684571648
+    m_Key: stage.chapter03.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765952
+    m_Key: environment.stage.chapter03.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765953
+    m_Key: environment.stage.chapter03.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765954
+    m_Key: stage.chapter03.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765955
+    m_Key: stage.chapter03.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515062059008
+    m_Key: enemy.campaign03.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515062059009
+    m_Key: enemy.campaign03.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515259191296
+    m_Key: enemy.campaign03.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515259191297
+    m_Key: enemy.campaign03.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655232
+    m_Key: enemy.campaign03.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655233
+    m_Key: enemy.campaign03.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655234
+    m_Key: stage.chapter03.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849536
+    m_Key: stage.chapter03.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849537
+    m_Key: stage.chapter03.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849538
+    m_Key: stage.chapter03.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849539
+    m_Key: stage.chapter03.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043840
+    m_Key: stage.chapter03.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043841
+    m_Key: stage.chapter03.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043842
+    m_Key: stage.chapter03.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043843
+    m_Key: stage.chapter03.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515519238144
+    m_Key: stage.chapter03.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432448
+    m_Key: environment.stage.chapter03.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432449
+    m_Key: environment.stage.chapter03.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432450
+    m_Key: stage.chapter03.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432451
+    m_Key: stage.chapter03.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515850588160
+    m_Key: enemy.campaign03.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515850588161
+    m_Key: enemy.campaign03.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516106440704
+    m_Key: enemy.campaign03.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516106440705
+    m_Key: enemy.campaign03.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904640
+    m_Key: enemy.campaign03.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904641
+    m_Key: enemy.campaign03.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904642
+    m_Key: stage.chapter03.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904643
+    m_Key: stage.chapter03.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904644
+    m_Key: stage.chapter03.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904645
+    m_Key: stage.chapter03.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293248
+    m_Key: stage.chapter03.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293249
+    m_Key: stage.chapter03.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293250
+    m_Key: stage.chapter03.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293251
+    m_Key: stage.chapter03.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516366487552
+    m_Key: stage.chapter03.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516366487553
+    m_Key: stage.chapter03.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681856
+    m_Key: environment.stage.chapter03.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681857
+    m_Key: environment.stage.chapter03.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681858
+    m_Key: stage.chapter03.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681859
+    m_Key: stage.chapter03.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681860
+    m_Key: campaign.chapter04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681861
+    m_Key: campaign.chapter04.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681862
+    m_Key: campaign.chapter04.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516613951488
+    m_Key: enemy.campaign04.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516613951489
+    m_Key: enemy.campaign04.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516853026816
+    m_Key: enemy.campaign04.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516853026817
+    m_Key: enemy.campaign04.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517138239488
+    m_Key: enemy.campaign04.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517138239489
+    m_Key: enemy.campaign04.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517314400256
+    m_Key: enemy.campaign04.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517314400257
+    m_Key: enemy.campaign04.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517494755328
+    m_Key: enemy.campaign04.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517494755329
+    m_Key: enemy.campaign04.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517851271168
+    m_Key: enemy.campaign04.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517851271169
+    m_Key: enemy.campaign04.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518023237632
+    m_Key: enemy.campaign04.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518023237633
+    m_Key: enemy.campaign04.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175616
+    m_Key: enemy.campaign04.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175617
+    m_Key: enemy.campaign04.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175618
+    m_Key: stage.chapter04.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175619
+    m_Key: stage.chapter04.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175620
+    m_Key: stage.chapter04.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175621
+    m_Key: stage.chapter04.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175622
+    m_Key: stage.chapter04.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369920
+    m_Key: stage.chapter04.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369921
+    m_Key: stage.chapter04.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369922
+    m_Key: stage.chapter04.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564224
+    m_Key: stage.chapter04.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564225
+    m_Key: stage.chapter04.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564226
+    m_Key: environment.stage.chapter04.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564227
+    m_Key: environment.stage.chapter04.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564228
+    m_Key: stage.chapter04.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564229
+    m_Key: stage.chapter04.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518480416768
+    m_Key: enemy.campaign04.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518480416769
+    m_Key: enemy.campaign04.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518660771840
+    m_Key: enemy.campaign04.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518660771841
+    m_Key: enemy.campaign04.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904128
+    m_Key: enemy.campaign04.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904129
+    m_Key: enemy.campaign04.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904130
+    m_Key: stage.chapter04.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904131
+    m_Key: stage.chapter04.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098432
+    m_Key: stage.chapter04.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098433
+    m_Key: stage.chapter04.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098434
+    m_Key: stage.chapter04.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292736
+    m_Key: stage.chapter04.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292737
+    m_Key: stage.chapter04.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292738
+    m_Key: stage.chapter04.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292739
+    m_Key: stage.chapter04.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292740
+    m_Key: stage.chapter04.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292741
+    m_Key: environment.stage.chapter04.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292742
+    m_Key: environment.stage.chapter04.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292743
+    m_Key: stage.chapter04.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292744
+    m_Key: stage.chapter04.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519176671232
+    m_Key: enemy.campaign04.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519176671233
+    m_Key: enemy.campaign04.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519390580736
+    m_Key: enemy.campaign04.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519390580737
+    m_Key: enemy.campaign04.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461760
+    m_Key: enemy.campaign04.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461761
+    m_Key: enemy.campaign04.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461762
+    m_Key: stage.chapter04.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656064
+    m_Key: stage.chapter04.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656065
+    m_Key: stage.chapter04.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656066
+    m_Key: stage.chapter04.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656067
+    m_Key: stage.chapter04.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656068
+    m_Key: stage.chapter04.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656069
+    m_Key: stage.chapter04.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850368
+    m_Key: stage.chapter04.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850369
+    m_Key: stage.chapter04.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850370
+    m_Key: stage.chapter04.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044672
+    m_Key: environment.stage.chapter04.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044673
+    m_Key: environment.stage.chapter04.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044674
+    m_Key: stage.chapter04.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044675
+    m_Key: stage.chapter04.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519931645952
+    m_Key: enemy.campaign04.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519931645953
+    m_Key: enemy.campaign04.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520132972544
+    m_Key: enemy.campaign04.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520132972545
+    m_Key: enemy.campaign04.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520338493440
+    m_Key: enemy.campaign04.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520338493441
+    m_Key: enemy.campaign04.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687744
+    m_Key: stage.chapter04.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687745
+    m_Key: stage.chapter04.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687746
+    m_Key: stage.chapter04.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687747
+    m_Key: stage.chapter04.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687748
+    m_Key: stage.chapter04.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882048
+    m_Key: stage.chapter04.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882049
+    m_Key: stage.chapter04.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882050
+    m_Key: stage.chapter04.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882051
+    m_Key: stage.chapter04.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882052
+    m_Key: stage.chapter04.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076352
+    m_Key: environment.stage.chapter04.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076353
+    m_Key: environment.stage.chapter04.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076354
+    m_Key: stage.chapter04.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076355
+    m_Key: stage.chapter04.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520711786496
+    m_Key: enemy.campaign04.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520711786497
+    m_Key: enemy.campaign04.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520892141568
+    m_Key: enemy.campaign04.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520892141569
+    m_Key: enemy.campaign04.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521093468160
+    m_Key: enemy.campaign04.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521093468161
+    m_Key: enemy.campaign04.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662464
+    m_Key: stage.chapter04.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662465
+    m_Key: stage.chapter04.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662466
+    m_Key: stage.chapter04.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662467
+    m_Key: stage.chapter04.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662468
+    m_Key: stage.chapter04.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662469
+    m_Key: stage.chapter04.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521101856768
+    m_Key: stage.chapter04.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521101856769
+    m_Key: stage.chapter04.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051072
+    m_Key: stage.chapter04.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051073
+    m_Key: stage.chapter04.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051074
+    m_Key: environment.stage.chapter04.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051075
+    m_Key: environment.stage.chapter04.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051076
+    m_Key: stage.chapter04.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051077
+    m_Key: stage.chapter04.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051078
+    m_Key: campaign.chapter05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051079
+    m_Key: campaign.chapter05.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051080
+    m_Key: campaign.chapter05.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521345126400
+    m_Key: enemy.campaign05.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521345126401
+    m_Key: enemy.campaign05.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521567424512
+    m_Key: enemy.campaign05.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521567424513
+    m_Key: enemy.campaign05.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521772945408
+    m_Key: enemy.campaign05.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521772945409
+    m_Key: enemy.campaign05.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521957494784
+    m_Key: enemy.campaign05.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521957494785
+    m_Key: enemy.campaign05.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522146238464
+    m_Key: enemy.campaign05.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522146238465
+    m_Key: enemy.campaign05.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522477588480
+    m_Key: enemy.campaign05.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522477588481
+    m_Key: enemy.campaign05.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522699886592
+    m_Key: enemy.campaign05.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522699886593
+    m_Key: enemy.campaign05.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379008
+    m_Key: enemy.campaign05.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379009
+    m_Key: enemy.campaign05.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379010
+    m_Key: stage.chapter05.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379011
+    m_Key: stage.chapter05.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379012
+    m_Key: stage.chapter05.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379013
+    m_Key: stage.chapter05.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379014
+    m_Key: stage.chapter05.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379015
+    m_Key: stage.chapter05.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767616
+    m_Key: stage.chapter05.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767617
+    m_Key: stage.chapter05.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767618
+    m_Key: stage.chapter05.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767619
+    m_Key: stage.chapter05.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961920
+    m_Key: environment.stage.chapter05.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961921
+    m_Key: environment.stage.chapter05.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961922
+    m_Key: stage.chapter05.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961923
+    m_Key: stage.chapter05.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523266117632
+    m_Key: enemy.campaign05.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523266117633
+    m_Key: enemy.campaign05.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523480027136
+    m_Key: enemy.campaign05.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523480027137
+    m_Key: enemy.campaign05.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713856
+    m_Key: enemy.campaign05.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713857
+    m_Key: enemy.campaign05.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713858
+    m_Key: stage.chapter05.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713859
+    m_Key: stage.chapter05.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713860
+    m_Key: stage.chapter05.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713861
+    m_Key: stage.chapter05.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908160
+    m_Key: stage.chapter05.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908161
+    m_Key: stage.chapter05.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908162
+    m_Key: stage.chapter05.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908163
+    m_Key: stage.chapter05.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908164
+    m_Key: stage.chapter05.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102464
+    m_Key: stage.chapter05.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102465
+    m_Key: environment.stage.chapter05.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102466
+    m_Key: environment.stage.chapter05.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102467
+    m_Key: stage.chapter05.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102468
+    m_Key: stage.chapter05.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524079812608
+    m_Key: enemy.campaign05.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524079812609
+    m_Key: enemy.campaign05.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524293722112
+    m_Key: enemy.campaign05.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524293722113
+    m_Key: enemy.campaign05.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524545380352
+    m_Key: enemy.campaign05.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524545380353
+    m_Key: enemy.campaign05.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574656
+    m_Key: stage.chapter05.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574657
+    m_Key: stage.chapter05.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574658
+    m_Key: stage.chapter05.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574659
+    m_Key: stage.chapter05.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574660
+    m_Key: stage.chapter05.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574661
+    m_Key: stage.chapter05.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768960
+    m_Key: stage.chapter05.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768961
+    m_Key: stage.chapter05.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768962
+    m_Key: stage.chapter05.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768963
+    m_Key: stage.chapter05.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963264
+    m_Key: environment.stage.chapter05.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963265
+    m_Key: environment.stage.chapter05.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963266
+    m_Key: stage.chapter05.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963267
+    m_Key: stage.chapter05.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524868341760
+    m_Key: enemy.campaign05.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524868341761
+    m_Key: enemy.campaign05.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525078056960
+    m_Key: enemy.campaign05.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525078056961
+    m_Key: enemy.campaign05.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577856
+    m_Key: enemy.campaign05.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577857
+    m_Key: enemy.campaign05.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577858
+    m_Key: stage.chapter05.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577859
+    m_Key: stage.chapter05.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577860
+    m_Key: stage.chapter05.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772160
+    m_Key: stage.chapter05.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772161
+    m_Key: stage.chapter05.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772162
+    m_Key: stage.chapter05.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772163
+    m_Key: stage.chapter05.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772164
+    m_Key: stage.chapter05.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772165
+    m_Key: stage.chapter05.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966464
+    m_Key: stage.chapter05.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966465
+    m_Key: environment.stage.chapter05.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966466
+    m_Key: environment.stage.chapter05.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966467
+    m_Key: stage.chapter05.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966468
+    m_Key: stage.chapter05.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525715591168
+    m_Key: enemy.campaign05.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525715591169
+    m_Key: enemy.campaign05.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525950472192
+    m_Key: enemy.campaign05.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525950472193
+    m_Key: enemy.campaign05.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741824
+    m_Key: enemy.campaign05.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741825
+    m_Key: enemy.campaign05.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741826
+    m_Key: stage.chapter05.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741827
+    m_Key: stage.chapter05.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741828
+    m_Key: stage.chapter05.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741829
+    m_Key: stage.chapter05.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130432
+    m_Key: stage.chapter05.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130433
+    m_Key: stage.chapter05.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130434
+    m_Key: stage.chapter05.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130435
+    m_Key: stage.chapter05.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130436
+    m_Key: stage.chapter05.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130437
+    m_Key: stage.chapter05.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130438
+    m_Key: environment.stage.chapter05.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130439
+    m_Key: environment.stage.chapter05.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324736
+    m_Key: stage.chapter05.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324737
+    m_Key: stage.chapter05.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324738
+    m_Key: campaign.chapter06.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324739
+    m_Key: campaign.chapter06.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324740
+    m_Key: campaign.chapter06.outro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526441205760
+    m_Key: enemy.campaign06.infantry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526441205761
+    m_Key: enemy.campaign06.infantry.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526692864000
+    m_Key: enemy.campaign06.spearman.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526692864001
+    m_Key: enemy.campaign06.spearman.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526889996288
+    m_Key: enemy.campaign06.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526889996289
+    m_Key: enemy.campaign06.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527074545664
+    m_Key: enemy.campaign06.charger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527074545665
+    m_Key: enemy.campaign06.charger.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527322009600
+    m_Key: enemy.campaign06.burstarcher.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527322009601
+    m_Key: enemy.campaign06.burstarcher.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527766605824
+    m_Key: enemy.campaign06.01.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527766605825
+    m_Key: enemy.campaign06.01.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527976321024
+    m_Key: enemy.campaign06.01.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527976321025
+    m_Key: enemy.campaign06.01.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481792
+    m_Key: enemy.campaign06.01.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481793
+    m_Key: enemy.campaign06.01.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481794
+    m_Key: stage.chapter06.01.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870400
+    m_Key: stage.chapter06.01.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870401
+    m_Key: stage.chapter06.01.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870402
+    m_Key: stage.chapter06.01.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870403
+    m_Key: stage.chapter06.01.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870404
+    m_Key: stage.chapter06.01.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870405
+    m_Key: stage.chapter06.01.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064704
+    m_Key: stage.chapter06.01.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064705
+    m_Key: stage.chapter06.01.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064706
+    m_Key: stage.chapter06.01.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259008
+    m_Key: environment.stage.chapter06.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259009
+    m_Key: environment.stage.chapter06.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259010
+    m_Key: stage.chapter06.01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259011
+    m_Key: stage.chapter06.01.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528492220416
+    m_Key: enemy.campaign06.02.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528492220417
+    m_Key: enemy.campaign06.02.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528706129920
+    m_Key: enemy.campaign06.02.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528706129921
+    m_Key: enemy.campaign06.02.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528920039424
+    m_Key: enemy.campaign06.02.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528920039425
+    m_Key: enemy.campaign06.02.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233728
+    m_Key: stage.chapter06.02.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233729
+    m_Key: stage.chapter06.02.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233730
+    m_Key: stage.chapter06.02.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233731
+    m_Key: stage.chapter06.02.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233732
+    m_Key: stage.chapter06.02.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233733
+    m_Key: stage.chapter06.02.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428032
+    m_Key: stage.chapter06.02.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428033
+    m_Key: stage.chapter06.02.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428034
+    m_Key: stage.chapter06.02.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428035
+    m_Key: stage.chapter06.02.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428036
+    m_Key: environment.stage.chapter06.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428037
+    m_Key: environment.stage.chapter06.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428038
+    m_Key: stage.chapter06.02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428039
+    m_Key: stage.chapter06.02.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529255583744
+    m_Key: enemy.campaign06.03.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529255583745
+    m_Key: enemy.campaign06.03.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529469493248
+    m_Key: enemy.campaign06.03.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529469493249
+    m_Key: enemy.campaign06.03.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791360
+    m_Key: enemy.campaign06.03.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791361
+    m_Key: enemy.campaign06.03.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791362
+    m_Key: stage.chapter06.03.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791363
+    m_Key: stage.chapter06.03.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791364
+    m_Key: stage.chapter06.03.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985664
+    m_Key: stage.chapter06.03.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985665
+    m_Key: stage.chapter06.03.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985666
+    m_Key: stage.chapter06.03.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985667
+    m_Key: stage.chapter06.03.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985668
+    m_Key: stage.chapter06.03.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985669
+    m_Key: stage.chapter06.03.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179968
+    m_Key: stage.chapter06.03.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179969
+    m_Key: environment.stage.chapter06.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179970
+    m_Key: environment.stage.chapter06.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179971
+    m_Key: stage.chapter06.03.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179972
+    m_Key: stage.chapter06.03.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529997975552
+    m_Key: enemy.campaign06.04.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529997975553
+    m_Key: enemy.campaign06.04.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530199302144
+    m_Key: enemy.campaign06.04.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530199302145
+    m_Key: enemy.campaign06.04.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211648
+    m_Key: enemy.campaign06.04.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211649
+    m_Key: enemy.campaign06.04.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211650
+    m_Key: stage.chapter06.04.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211651
+    m_Key: stage.chapter06.04.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211652
+    m_Key: stage.chapter06.04.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405952
+    m_Key: stage.chapter06.04.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405953
+    m_Key: stage.chapter06.04.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405954
+    m_Key: stage.chapter06.04.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405955
+    m_Key: stage.chapter06.04.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405956
+    m_Key: stage.chapter06.04.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405957
+    m_Key: stage.chapter06.04.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530421600256
+    m_Key: stage.chapter06.04.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794560
+    m_Key: environment.stage.chapter06.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794561
+    m_Key: environment.stage.chapter06.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794562
+    m_Key: stage.chapter06.04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794563
+    m_Key: stage.chapter06.04.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530849419264
+    m_Key: enemy.campaign06.05.boss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530849419265
+    m_Key: enemy.campaign06.05.boss.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531134631936
+    m_Key: enemy.campaign06.05.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531134631937
+    m_Key: enemy.campaign06.05.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531432427520
+    m_Key: enemy.campaign06.05.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531432427521
+    m_Key: enemy.campaign06.05.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621824
+    m_Key: stage.chapter06.05.wave.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621825
+    m_Key: stage.chapter06.05.wave.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621826
+    m_Key: stage.chapter06.05.wave.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621827
+    m_Key: stage.chapter06.05.wave.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621828
+    m_Key: stage.chapter06.05.wave.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621829
+    m_Key: stage.chapter06.05.wave.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816128
+    m_Key: stage.chapter06.05.wave.7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816129
+    m_Key: stage.chapter06.05.wave.8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816130
+    m_Key: stage.chapter06.05.wave.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816131
+    m_Key: stage.chapter06.05.wave.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010432
+    m_Key: environment.stage.chapter06.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010433
+    m_Key: environment.stage.chapter06.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010434
+    m_Key: stage.chapter06.05.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010435
+    m_Key: stage.chapter06.05.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010436
+    m_Key: campaign.fiction_notice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596171579392
+    m_Key: cold.exposure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991424
+    m_Key: cold.warming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991425
+    m_Key: cold.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991426
+    m_Key: cold.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991427
+    m_Key: cold.minimap.legend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991428
+    m_Key: cold.minimap.distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493663428608
+    m_Key: character.naval.yisunsin.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493806034944
+    m_Key: character.naval.yisunsin.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493814423552
+    m_Key: weapon.naval.cannon.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493814423553
+    m_Key: weapon.naval.cannon.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494145773568
+    m_Key: weapon.naval.archers.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494145773569
+    m_Key: weapon.naval.archers.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494506483712
+    m_Key: weapon.naval.scatter.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494506483713
+    m_Key: weapon.naval.scatter.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494846222336
+    m_Key: weapon.naval.flame.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494846222337
+    m_Key: weapon.naval.flame.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495127240704
+    m_Key: passive.naval.hull.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495127240705
+    m_Key: passive.naval.hull.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495437619200
+    m_Key: passive.naval.firepower.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495437619201
+    m_Key: passive.naval.firepower.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495727026176
+    m_Key: passive.naval.reload.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495727026177
+    m_Key: passive.naval.reload.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496016433152
+    m_Key: passive.naval.oars.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496016433153
+    m_Key: passive.naval.oars.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496255508480
+    m_Key: passive.naval.range.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496255508481
+    m_Key: passive.naval.range.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496637190144
+    m_Key: enemy.naval.small.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496637190145
+    m_Key: enemy.naval.small.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496901431296
+    m_Key: enemy.naval.medium.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496901431297
+    m_Key: enemy.naval.medium.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497148895232
+    m_Key: enemy.naval.archer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497148895233
+    m_Key: enemy.naval.archer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497404747776
+    m_Key: enemy.naval.musket.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497404747777
+    m_Key: enemy.naval.musket.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497656406016
+    m_Key: enemy.naval.assault.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497656406017
+    m_Key: enemy.naval.assault.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497912258560
+    m_Key: enemy.campaign04.05.naval.officer1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497912258561
+    m_Key: enemy.campaign04.05.naval.officer1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498151333888
+    m_Key: enemy.campaign04.05.naval.officer2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498151333889
+    m_Key: enemy.campaign04.05.naval.officer2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498415575040
+    m_Key: enemy.campaign04.05.naval.flagship.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498415575041
+    m_Key: enemy.campaign04.05.naval.flagship.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256704
+    m_Key: hero.yisunsin.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256705
+    m_Key: naval.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256706
+    m_Key: naval.controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256707
+    m_Key: naval.evolution_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256708
+    m_Key: naval.fiction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256709
+    m_Key: naval.begin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675417387008
+    m_Key: balance.menu_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073728
+    m_Key: balance.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073729
+    m_Key: balance.quick_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073730
+    m_Key: balance.hud
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073731
+    m_Key: balance.extra_level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073732
+    m_Key: balance.restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073733
+    m_Key: balance.no_rewards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073734
+    m_Key: balance.missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073735
+    m_Key: balance.pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073736
+    m_Key: stage.test.balance.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219256803328
+    m_Key: balance.revive_prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603968
+    m_Key: balance.revive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603969
+    m_Key: stage.test.balance.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603970
+    m_Key: environment.balance_test.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603971
+    m_Key: environment.balance_test.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844707221504
+    m_Key: balance.start_naval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844820467712
+    m_Key: balance.choose_mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844820467713
+    m_Key: stage.test.balance.naval.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094206446510080
+    m_Key: naval.refitting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094206534590464
+    m_Key: hud.preparing_choices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890978982928384
+    m_Key: weapon.gonryongpo.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980288
+    m_Key: weapon.gonryongpo.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980289
+    m_Key: weapon.gonryongpo.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980290
+    m_Key: weapon.gonryongpo.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980291
+    m_Key: evolution.gonryongpo.defense.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980292
+    m_Key: evolution.gonryongpo.defense.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023731064832
+    m_Key: frontend.weapon_collection_progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562304
+    m_Key: frontend.weapon_collection_character_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562305
+    m_Key: frontend.weapon_collection_character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562306
+    m_Key: reward.weapon_collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745623669030912
+    m_Key: passive.projectile_speed.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745623778082816
+    m_Key: passive.projectile_speed.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624012963840
+    m_Key: passive.phoenix.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624012963841
+    m_Key: passive.phoenix.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624268816384
+    m_Key: passive.regeneration.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624268816385
+    m_Key: passive.regeneration.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624562417664
+    m_Key: weapon.singijeon.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624562417665
+    m_Key: weapon.singijeon.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624818270208
+    m_Key: weapon.singijeon.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624818270209
+    m_Key: weapon.singijeon.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625048956928
+    m_Key: weapon.eobo.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625048956929
+    m_Key: weapon.eobo.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625334169600
+    m_Key: weapon.eobo.evolved.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625334169601
+    m_Key: weapon.eobo.evolved.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626089144320
+    m_Key: evolution.singijeon.mapae.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626089144321
+    m_Key: evolution.singijeon.mapae.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626487603200
+    m_Key: evolution.eobo.luck.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626487603201
+    m_Key: evolution.eobo.luck.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745631344607232
+    m_Key: collectible.stat.projectile_speed
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3434913474922151960
+  references:
+    version: 2
+    RefIds:
+    - rid: 3434913474922151960
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1790678206112

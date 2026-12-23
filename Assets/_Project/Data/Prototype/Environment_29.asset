@@ -1,0 +1,187 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ef8d27617d42641b7cc3746f52a2ab, type: 3}
+  m_Name: Environment_29
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.StageEnvironmentData
+  id: environment.stage.chapter06.03
+  nameLocalizationKey: environment.stage.chapter06.03.name
+  descriptionLocalizationKey: environment.stage.chapter06.03.description
+  theme: 5
+  layout: 2
+  decorationSeed: 5430
+  worldMode: 1
+  obstaclePlacements:
+  - center: {x: -12, y: 12}
+    size: {x: 10, y: 1}
+    kind: 3
+  - center: {x: 12, y: 12}
+    size: {x: 10, y: 1}
+    kind: 3
+  - center: {x: -12, y: -12}
+    size: {x: 10, y: 1}
+    kind: 3
+  - center: {x: 12, y: -12}
+    size: {x: 10, y: 1}
+    kind: 3
+  - center: {x: -6.9999995, y: 8}
+    size: {x: 2.8, y: 2.2}
+    kind: 10
+  - center: {x: 7, y: -8}
+    size: {x: 2.8, y: 2.2}
+    kind: 10
+  - center: {x: 12, y: 18}
+    size: {x: 7, y: 3}
+    kind: 17
+  - center: {x: -12, y: -18}
+    size: {x: 7, y: 3}
+    kind: 17
+  - center: {x: -12, y: 6}
+    size: {x: 3, y: 2}
+    kind: 14
+  - center: {x: 15, y: -18}
+    size: {x: 4, y: 2.5}
+    kind: 16
+  - center: {x: -19, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -19, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -18, y: 5.55}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -18, y: -6.55}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 18, y: 5.55}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 18, y: -6.55}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: 15}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -19, y: 9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: -9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -8, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 8, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -17, y: 2.7}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  mapIdentity: "\uC0B0\uC131 \uC678\uACFD \xB7 \uB3CC \uC131\uBCBD \uAD6C\uAC04\uACFC
+    \uB208 \uB36E\uC778 \uBCF4\uAE09 \uCD08\uC18C"
+  surfacePlacements:
+  - center: {x: 0, y: 0}
+    size: {x: 48.6, y: 4.7}
+    kind: 0
+    rotation: 90
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 0, y: 0}
+    size: {x: 48.6, y: 3.4}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: -17, y: -15}
+    size: {x: 9, y: 11}
+    kind: 6
+    rotation: -12
+    tint: {r: 0.95, g: 0.96, b: 1, a: 0.92}
+  - center: {x: 15, y: 16}
+    size: {x: 10, y: 10}
+    kind: 6
+    rotation: 15
+    tint: {r: 0.95, g: 0.96, b: 1, a: 0.92}
+  - center: {x: -23, y: 0}
+    size: {x: 2, y: 3.3}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 23, y: 0}
+    size: {x: 2, y: 3.3}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 0, y: -23}
+    size: {x: 3.3, y: 2}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 0, y: 23}
+    size: {x: 3.3, y: 2}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  sceneryPlacements:
+  - center: {x: -18, y: -12}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: 18, y: 7}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: -7, y: 20}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: 8, y: -20}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: -4, y: 6}
+    size: {x: 0.8, y: 2.2}
+    kind: 0
+    rotation: 0
+  - center: {x: 4, y: -7}
+    size: {x: 0.8, y: 2.2}
+    kind: 0
+    rotation: 0
+  weather: 2
+  coldExposure:
+    accumulationPerSecond: 0.6
+    warmingPerSecond: 7
+    graceSeconds: 30
+    slowThreshold: 50
+    dangerThreshold: 80
+    maximumSlowdown: 0.15
+    damageIntervalSeconds: 3
+    damageHealthFraction: 0.01
+  warmthSources:
+  - center: {x: 0, y: 3}
+    radius: 4
+  - center: {x: -12, y: 0}
+    radius: 4
+  - center: {x: 12, y: 0}
+    radius: 4
+  - center: {x: 0, y: -12}
+    radius: 4
+  - center: {x: 0, y: 12}
+    radius: 4
+  groundColor: {r: 0.54, g: 0.61, b: 0.63, a: 1}
+  pathColor: {r: 0.39, g: 0.46, b: 0.47, a: 1}
+  architectureColor: {r: 0.26, g: 0.34, b: 0.37, a: 1}
+  accentColor: {r: 0.22, g: 0.34, b: 0.44, a: 1}

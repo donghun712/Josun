@@ -1,0 +1,13 @@
+{
+  "actorSaturation": 0.94,
+  "actorContrast": 1.055,
+  "actorBrightness": 1.065,
+  "innerInk": 0.21,
+  "scenerySaturation": 0.81,
+  "sceneryContrast": 1.015,
+  "sceneryBrightness": 0.99,
+  "footShadowOpacity": 0.25,
+  "contactCorrectionLimit": 0.055,
+  "maximumDecorativeFlames": 48,
+  "maximumAreaParticles": 72
+}

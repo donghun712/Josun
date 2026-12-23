@@ -1,0 +1,229 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12335172b7a019044b0e28e8158180c5, type: 3}
+  m_Name: character_yisunsin_turtle
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Player.MotionSkinTemplate
+  id: character.yisunsin.turtle
+  displayName: "\uC774\uC21C\uC2E0 \uAC70\uBD81\uC120"
+  kind: 2
+  sharedMotionId: 
+  playbackDriver: NavalShipVisual
+  applicationNote: "4\uBC29\uD5A5 \uC120\uCCB4. \uB178\uB294 \uC5C6\uC2B5\uB2C8\uB2E4.
+    \uC120\uCCB4 \uBC29\uD5A5 \uC804\uD658\uACFC \uD56D\uC801\uC740 \uAE30\uC874
+    \uB4DC\uB77C\uC774\uBC84\uB97C \uACF5\uC720\uD558\uBA70 \uC120\uCCB4 \uAE38\uC774\uC640
+    \uCDA9\uB3CC \uBC18\uACBD\uC740 \uBCC0\uACBD\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4."
+  clips:
+  - id: idle.front
+    state: 0
+    direction: front
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/4
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 87
+        width: 233
+        height: 290
+      pivotPixels: {x: 116.5, y: 145}
+      pixelsPerUnit: 290
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: move.front
+    state: 1
+    direction: front
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/4
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 87
+        width: 233
+        height: 290
+      pivotPixels: {x: 116.5, y: 145}
+      pixelsPerUnit: 290
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: idle.right
+    state: 0
+    direction: right
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/5
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 132
+        width: 419
+        height: 170
+      pivotPixels: {x: 209.5, y: 85}
+      pixelsPerUnit: 419
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: move.right
+    state: 1
+    direction: right
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/5
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 132
+        width: 419
+        height: 170
+      pivotPixels: {x: 209.5, y: 85}
+      pixelsPerUnit: 419
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: idle.back
+    state: 0
+    direction: back
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/6
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 87
+        width: 235
+        height: 285
+      pivotPixels: {x: 117.5, y: 142.5}
+      pixelsPerUnit: 285
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: move.back
+    state: 1
+    direction: back
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/6
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 87
+        width: 235
+        height: 285
+      pivotPixels: {x: 117.5, y: 142.5}
+      pixelsPerUnit: 285
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: idle.left
+    state: 0
+    direction: left
+    mirrorForLeft: 0
+    loop: 0
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/7
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 132
+        width: 419
+        height: 170
+      pivotPixels: {x: 209.5, y: 85}
+      pixelsPerUnit: 419
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  - id: move.left
+    state: 1
+    direction: left
+    mirrorForLeft: 0
+    loop: 1
+    previewSeconds: 1
+    phaseLayout: Original distance-driven gait / fixed directional pose
+    frames:
+    - name: Ships_v1/7
+      texture: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 132
+        width: 419
+        height: 170
+      pivotPixels: {x: 209.5, y: 85}
+      pixelsPerUnit: 419
+      normalizedTime: 0
+      bodyHeightPixels: 0
+      hasWeaponSocket: 0
+      weaponGripPixels: {x: 0, y: 0}
+      weaponForward: {x: 0, y: 0}
+      weaponLengthPixels: 0
+  textureSlots:
+  - source: {fileID: 2800000, guid: f9a6d63768ef7584eb8873728d22e6a0, type: 3}
+    runtimeTextureName: Ships_v1
+    role: motion.atlas
+  tintRendererPrefixes:
+  - Player Motion Silhouette
+  - Player Moving Attack Legs
+  - Mounted rider
+  - Mounted continuous horse gait
+  - Ship hull
+  - Ship turn blend
+  - Enemy Motion Silhouette
+  effectTracks: []

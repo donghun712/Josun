@@ -1,0 +1,238 @@
+{
+  "stages": [
+    {
+      "id": "stage.chapter01.01",
+      "arrival": "장맛비에 둔영의 깃발이 처졌다. 강가로 난 수레길만 아직 단단하다.",
+      "arrivalEn": "Rain weighs down the camp banners. The cart track by the river still holds.",
+      "aftermath": "마지막 수레가 진창을 벗어났다.",
+      "aftermathEn": "The last cart rolls clear of the mud."
+    },
+    {
+      "id": "stage.chapter01.02",
+      "arrival": "비탈에 발자국이 반씩 잠긴다. 앞선 창병들이 길을 좁힌다.",
+      "arrivalEn": "Footprints fill with water. Spearmen close ranks on the slope.",
+      "aftermath": "끊겼던 행렬이 고갯길에서 다시 이어졌다.",
+      "aftermathEn": "The column forms again on the pass."
+    },
+    {
+      "id": "stage.chapter01.03",
+      "arrival": "우물가에 빈 물동이가 놓였다. 담 너머에서 활시위 소리가 난다.",
+      "arrivalEn": "An empty pail rests by the well. Bowstrings creak across the wall.",
+      "aftermath": "닫혔던 대문 사이로 회군의 길이 열렸다.",
+      "aftermathEn": "A lane opens between the shuttered houses."
+    },
+    {
+      "id": "stage.chapter01.04",
+      "arrival": "개경 성벽이 눈앞이다. 두 갈래 길에 따로 선 말발굽 소리가 겹친다.",
+      "arrivalEn": "The walls of Gaegyeong rise ahead. Hooves echo down two separate lanes.",
+      "aftermath": "성 밖의 척후가 물러가고 문루가 드러났다.",
+      "aftermathEn": "The scouts fall back. The gatehouse comes into view."
+    },
+    {
+      "id": "stage.chapter01.05",
+      "arrival": "돌길 끝 성문에 빗장이 걸렸다. 문루 앞 빈터로 수비대가 모여든다.",
+      "arrivalEn": "The gate is barred. Defenders gather on the stone approach.",
+      "aftermath": "성문을 두드리던 북소리가 멎었다.",
+      "aftermathEn": "The drums before Gaegyeong Gate fall silent.",
+      "bossPattern": "부채꼴 사격",
+      "bossPatternEn": "Fan volley",
+      "bossHint": "화살 사이로 피하세요.",
+      "bossHintEn": "Move through the widening gaps between arrows."
+    },
+    {
+      "id": "stage.chapter02.01",
+      "arrival": "궁 밖에 모인 군사들이 불빛을 가렸다. 창끝만 담 위로 보인다.",
+      "arrivalEn": "Soldiers outside the palace blot out the lamps. Spearheads show above the wall.",
+      "aftermath": "집결지의 횃불이 골목 쪽으로 옮겨 갔다.",
+      "aftermathEn": "The muster torches move toward the lanes."
+    },
+    {
+      "id": "stage.chapter02.02",
+      "arrival": "저택의 곁문들이 닫힌다. 담장을 따라 사병들이 빠르게 움직인다.",
+      "arrivalEn": "Side doors close along the manor wall. Private soldiers hurry past.",
+      "aftermath": "담 밖에 흩어졌던 사람들이 마당으로 들어섰다.",
+      "aftermathEn": "Those scattered along the wall reach the courtyard."
+    },
+    {
+      "id": "stage.chapter02.03",
+      "arrival": "넓은 전각 마당에 발소리가 차오른다. 월대 아래가 마지막 빈자리다.",
+      "arrivalEn": "Bootsteps fill the forecourt. There is still room below the stone terrace.",
+      "aftermath": "돌계단에서 바라본 궁문 길이 한산해졌다.",
+      "aftermathEn": "From the steps, the road to the gate lies clear."
+    },
+    {
+      "id": "stage.chapter02.04",
+      "arrival": "두 길을 굽어보는 처마 아래 궁수들이 화살을 메겼다.",
+      "arrivalEn": "Archers under the eaves nock arrows over both approaches.",
+      "aftermath": "문 앞 좌우 행랑까지 파발이 닿았다.",
+      "aftermathEn": "A runner reaches the guardrooms on either side of the gate."
+    },
+    {
+      "id": "stage.chapter02.05",
+      "arrival": "닫힌 궁문 앞, 양옆 행랑 사이로 방금 꺼진 등불 냄새가 돈다.",
+      "arrivalEn": "Smoke from a snuffed lamp hangs between the guardrooms at the gate.",
+      "aftermath": "궁문 앞 월대에 다시 등불이 걸렸다.",
+      "aftermathEn": "A lamp burns again above the palace terrace.",
+      "bossPattern": "교차 사격",
+      "bossPatternEn": "Crossfire",
+      "bossHint": "매번 십자 방향이 바뀝니다.",
+      "bossHintEn": "The cross turns on the next volley."
+    },
+    {
+      "id": "stage.chapter03.01",
+      "arrival": "잠든 저택의 문고리가 흔들렸다. 골목 안쪽에서 횃불 하나가 꺼진다.",
+      "arrivalEn": "A latch stirs in the sleeping manor. A torch goes dark in the alley.",
+      "aftermath": "돌담 아래 남은 불씨가 동쪽 골목을 비춘다.",
+      "aftermathEn": "The last embers light the eastern lane."
+    },
+    {
+      "id": "stage.chapter03.02",
+      "arrival": "달빛이 담 모서리에서 끊긴다. 매복한 궁수의 첫 화살이 기와를 친다.",
+      "arrivalEn": "Moonlight ends at the wall. An arrow strikes a roof tile.",
+      "aftermath": "담장 그늘에서 관아로 이어지는 샛길이 드러났다.",
+      "aftermathEn": "A passage in the shadow leads to the government court."
+    },
+    {
+      "id": "stage.chapter03.03",
+      "arrival": "관아의 장부가 마루에 펼쳐진 채다. 창병들이 마당을 가로지른다.",
+      "arrivalEn": "Registers lie open on the porch. Spearmen cross the courtyard.",
+      "aftermath": "바람에 날리던 장부 위로 동쪽 하늘이 밝아진다.",
+      "aftermathEn": "Dawn catches the pages lifting in the wind."
+    },
+    {
+      "id": "stage.chapter03.04",
+      "arrival": "돌아 나가는 길과 곧은 길이 궁문 앞에서 만난다. 양쪽에서 말이 달려온다.",
+      "arrivalEn": "Two roads meet before the palace. Riders approach from both.",
+      "aftermath": "먼저 닿은 전령이 문루의 등불을 확인했다.",
+      "aftermathEn": "A runner sights the lamps on the gatehouse."
+    },
+    {
+      "id": "stage.chapter03.05",
+      "arrival": "새벽빛이 푸른 기와에 닿았다. 문루까지 등불 네 점이 길을 잇는다.",
+      "arrivalEn": "First light catches the tiles. Four lamps trace the approach to the gatehouse.",
+      "aftermath": "밤새 타던 종이등이 밝아진 하늘에 묻혔다.",
+      "aftermathEn": "The paper lamps fade into daylight.",
+      "bossPattern": "좌우 교대 사격",
+      "bossPatternEn": "Sweeping volley",
+      "bossHint": "좌우로 번갈아 쏩니다.",
+      "bossHintEn": "The fan sweeps to alternating sides."
+    },
+    {
+      "id": "stage.chapter04.01",
+      "arrival": "해풍에 망루의 깃발이 뒤집힌다. 갯가에서 창병의 발이 한 줄로 올라온다.",
+      "arrivalEn": "Wind snaps the watchtower flag. Spearmen climb from the tidal flats.",
+      "aftermath": "망루에 오른 파수가 다음 포구에 신호를 보냈다.",
+      "aftermathEn": "The watch sends word to the next inlet."
+    },
+    {
+      "id": "stage.chapter04.02",
+      "arrival": "젖은 모래 위로 끌어 올린 배 자국이 남았다. 상륙지 막사 사이가 소란하다.",
+      "arrivalEn": "Hull marks score the wet sand. Shouts rise between the landing tents.",
+      "aftermath": "포구를 빠져나온 전령이 내륙으로 달렸다.",
+      "aftermathEn": "A messenger leaves the inlet for the interior."
+    },
+    {
+      "id": "stage.chapter04.03",
+      "arrival": "집결지 우물 옆에 짚신이 가지런하다. 의병들은 벌써 깃발 아래 섰다.",
+      "arrivalEn": "Straw shoes line the muster well. The volunteers stand under their banner.",
+      "aftermath": "집결지의 곡식 수레가 수군 진영으로 향했다.",
+      "aftermathEn": "Grain carts leave for the naval camp."
+    },
+    {
+      "id": "stage.chapter04.04",
+      "arrival": "나룻가 창고에 곡식과 화약이 쌓였다. 보급 수레가 빠져나갈 길을 지켜야 한다.",
+      "arrivalEn": "Grain and powder fill the quay stores. The supply carts need a clear road.",
+      "aftermath": "포구에서 마지막 군량 자루가 판옥선에 올랐다.",
+      "aftermathEn": "The last sack of grain goes aboard a panokseon."
+    },
+    {
+      "id": "stage.chapter04.05",
+      "arrival": "소나무가 기운 바위섬 곁으로 물살이 갈린다. 적 지휘선의 깃발이 섬 사이에 보인다.",
+      "arrivalEn": "The current parts at a pine-crowned rock. An enemy standard appears between the islands.",
+      "aftermath": "바위섬 너머로 보급선의 돛이 다시 보인다.",
+      "aftermathEn": "Supply sails reappear beyond the pine rock.",
+      "bossPattern": "회전 포격",
+      "bossPatternEn": "Rotating broadside",
+      "bossHint": "포탄 틈을 따라 도세요.",
+      "bossHintEn": "The gaps between shells rotate with each volley."
+    },
+    {
+      "id": "stage.chapter05.01",
+      "arrival": "버려진 막사의 밧줄이 바람에 운다. 남쪽 길에서 선봉의 말발굽이 들린다.",
+      "arrivalEn": "Ropes hum in the abandoned camp. The vanguard rides up the southern road.",
+      "aftermath": "길가의 잿자국이 다음 마을까지 이어진다.",
+      "aftermathEn": "A trail of ash leads to the next village."
+    },
+    {
+      "id": "stage.chapter05.02",
+      "arrival": "불탄 처마 아래 우물만 남았다. 재를 밟는 군화 소리가 골목을 돌아온다.",
+      "arrivalEn": "A well survives beneath charred eaves. Boots crunch through ash in the lanes.",
+      "aftermath": "우물가에 다시 물 긷는 소리가 들린다.",
+      "aftermathEn": "A pail drops into the well again."
+    },
+    {
+      "id": "stage.chapter05.03",
+      "arrival": "부러진 바퀴가 길 가운데 누웠다. 남은 수레는 창고 옆을 돌아야 한다.",
+      "arrivalEn": "A broken wheel blocks the road. The carts must swing around the storehouse.",
+      "aftermath": "수레 한 줄이 끊겼던 보급로를 이었다.",
+      "aftermathEn": "A line of carts crosses the broken supply road."
+    },
+    {
+      "id": "stage.chapter05.04",
+      "arrival": "흩어진 군사들이 갯가에 모였다. 포구를 내려다보는 곳에서 화살이 날아든다.",
+      "arrivalEn": "The scattered troops gather at the shore. Arrows come from above the inlet.",
+      "aftermath": "포구를 지키던 병력은 철수로로 자리를 옮겼다.",
+      "aftermathEn": "The guard leaves the inlet for the withdrawal road."
+    },
+    {
+      "id": "stage.chapter05.05",
+      "arrival": "그을린 창고 앞에서 수레바퀴 자국이 갈라진다. 후위 깃발이 그 사이에 섰다.",
+      "arrivalEn": "Ruts fork before a charred storehouse. A rear-guard banner stands between them.",
+      "aftermath": "수레가 떠난 길에 잿가루만 가라앉는다.",
+      "aftermathEn": "Ash settles in the empty wheel ruts.",
+      "bossPattern": "원형 일제 사격",
+      "bossPatternEn": "Ring volley",
+      "bossHint": "탄 사이의 틈을 통과하세요.",
+      "bossHintEn": "Watch for gaps in the expanding ring."
+    },
+    {
+      "id": "stage.chapter06.01",
+      "arrival": "초소의 화톳불이 눈에 파묻힌다. 바람을 등진 보병들이 다가온다.",
+      "arrivalEn": "Snow gathers at the watch fire. Infantry approach with the wind behind them.",
+      "aftermath": "꺼져 가던 초소의 불이 다시 살아났다.",
+      "aftermathEn": "The watch fire burns steadily again."
+    },
+    {
+      "id": "stage.chapter06.02",
+      "arrival": "밤사이 눈이 길을 덮었다. 돌무더기 사이로 추격대의 말자국이 이어진다.",
+      "arrivalEn": "Overnight snow hides the road. Hoofprints thread between the rocks.",
+      "aftermath": "먼저 고개를 넘은 이들이 산성 쪽에 불을 밝혔다.",
+      "aftermathEn": "A light appears on the fortress side of the pass."
+    },
+    {
+      "id": "stage.chapter06.03",
+      "arrival": "산성 바깥 비탈에서 궁수들이 눈을 털고 선다. 망루 아래는 바람이 덜하다.",
+      "arrivalEn": "Archers shake snow from their coats. The air is still beneath the tower.",
+      "aftermath": "망루와 행궁 사이에 연락이 다시 닿았다.",
+      "aftermathEn": "Messages pass between the tower and the lodge again."
+    },
+    {
+      "id": "stage.chapter06.04",
+      "arrival": "행궁 쪽 두 갈래 길이 모두 얼었다. 창병들이 좁은 쪽부터 메워 온다.",
+      "arrivalEn": "Both paths to the lodge are frozen. Spearmen fill the narrower lane.",
+      "aftermath": "어둡던 행궁 창에 호롱불 하나가 켜졌다.",
+      "aftermathEn": "A small lamp appears in the lodge window."
+    },
+    {
+      "id": "stage.chapter06.05",
+      "arrival": "눈이 치성의 돌 틈을 메웠다. 성 아래에서 포위군 깃발이 멈춰 선다.",
+      "arrivalEn": "Snow fills the joints in the rampart. A siege standard halts below the wall.",
+      "aftermath": "잠시 열린 성길로 부상병과 군량이 안으로 옮겨졌다.",
+      "aftermathEn": "The wounded and a little grain pass through the opening.",
+      "bossPattern": "혼합 사격",
+      "bossPatternEn": "Mixed volleys",
+      "bossHint": "보스 체력이 줄면\n원형 사격도 시작됩니다.",
+      "bossHintEn": "As the commander weakens, watch for rings between fans."
+    }
+  ]
+}

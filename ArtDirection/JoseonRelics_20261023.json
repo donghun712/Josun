@@ -1,0 +1,51 @@
+{
+  "status": "provisional",
+  "generator": "built-in imagegen",
+  "prompts": [
+    {
+      "name": "Mapae",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game. Crisp hand-clustered 16-bit pixels, restrained natural colors, dark outline, centered full object with 12% empty margin, readable at 64px. No text, letters, frame, floor, background, watermark, Chinese talisman, Chinese knot or bat decoration. Real transparent alpha. Subject: a round worn bronze Joseon official horse-pass medal, front view, small plain eyelet on top, three tiny embossed running horse silhouettes horizontally across the face. Based on Korean National Museum Mapae collection, not a rectangular jade amulet."
+    },
+    {
+      "name": "Bonghwang",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game. Crisp hand-clustered 16-bit pixels, restrained natural colors, dark outline, centered full object with 12% empty margin, readable at 64px. No text, letters, frame, floor, background, watermark, Chinese talisman, Chinese knot or bat decoration. Real transparent alpha. Subject: a Korean bonghwang bird motif from Joseon royal decorative art, stylized elegant long neck, small crest, layered wings and long curved tail feathers, subdued red, green and gold; a self-contained bird emblem, no pendant, no dragon head. Game revival symbol."
+    },
+    {
+      "name": "Yakcheop",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game. Crisp hand-clustered 16-bit pixels, restrained natural colors, dark outline, centered full object with 12% empty margin, readable at 64px. No text, letters, frame, floor, background, watermark, Chinese talisman, Chinese knot or bat decoration. Real transparent alpha. Subject: a small folded off-white Korean hanji herbal medicine packet tied with a simple brown string cross, a few small dried herbal slices beside it, humble Joseon medicine shop object, no calligraphy, no pouch or charms."
+    },
+    {
+      "name": "Singijeon",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game. Crisp hand-clustered 16-bit pixels, restrained natural colors, dark outline, centered full object with 12% empty margin, readable at 64px. No text, letters, frame, floor, background, watermark, Chinese talisman, Chinese knot or bat decoration. Real transparent alpha. Subject: one Joseon singijeon rocket arrow, diagonal lower-left to upper-right, very long slim brown bamboo guide shaft, small narrow iron point, short kraft-brown cylindrical paper gunpowder tube lashed parallel to shaft near the point, tiny orange exhaust at tube rear. Historical rocket arrow, NOT a modern missile, NOT a bow, NOT a launcher cart."
+    },
+    {
+      "name": "Eobo",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent pixel-art inventory icon for a Korean Joseon historical-fantasy game. Crisp hand-clustered 16-bit pixels, restrained natural colors, dark outline, centered full object with 12% empty margin, readable at 64px. No text, letters, frame, floor, background, watermark, Chinese talisman, Chinese knot or bat decoration. Real transparent alpha. Subject: a Joseon royal ceremonial seal, three-quarter view, squat square golden-bronze seal base topped by a small sculpted turtle handle with rounded shell, restrained worn gold, small red sealing surface barely visible below. Korean royal seal, NOT a Chinese dragon seal or lion, no text or tassels."
+    }
+  ],
+  "goldBonghwangPrompt": "Use case: stylized-concept. Asset type: transparent pixel-art passive icon for Joseon Korean historical fantasy game. Create ONE flat GOLD EMBROIDERY BONGHWANG motif, inspired by golden phoenix embroidery on traditional Korean royal hanbok and hwarot textiles. NOT a realistic bird, NOT a multicolored bird. Entire motif only warm gold thread in 3-4 gold shades with a thin dark gold outline. Elegant stylized curved slender neck, small crest, ornamental wings drawn as geometric curling feather bands, flowing ribbon-like tail curling into a balanced near-circular textile pattern. A flat 2D decorative embroidered emblem, simplified negative-space openings, NO volumetric feathers or realistic anatomy or fur. Crisp pixel clusters, readable at 64x64; centered complete design with 12 percent transparent padding. Transparent alpha background, no cloth patch or disc or frame, no text, no flames, no jewelry, no Chinese knot, no bat, no dragon, no watermark. This is a Korean clothing embroidery motif transformed into a game icon.",
+  "review": {
+    "mapae": "Bronze circular badge, three horse reliefs, simple eyelet; no jade knot or talisman.",
+    "phoenix": "Gold thread Korean clothing-style decorative motif. Replaces rejected multicolour naturalistic draft. Fantasy revival, not a historical claim.",
+    "seal": "Square bronze seal with turtle handle, no dragon/lion embellishment.",
+    "herbs": "Folded paper packet and herb slices, no invented script.",
+    "rocket": "Slim wooden guide shaft and paper rocket tube. Stylized game art, not an engineering reconstruction."
+  },
+  "sources": [
+    "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=871&schM=view&searchId=search",
+    "https://online.gogung.go.kr/onlinemuseum/pgm/royalMng/royalMain.do",
+    "https://encykorea.aks.ac.kr/Article/E0024064",
+    "https://encykorea.aks.ac.kr/Article/E0032719"
+  ],
+  "installedFiles": ["Mapae_v1.png", "Bonghwang_Gold_v2.png", "Yakcheop_v1.png", "Singijeon_v1.png", "Eobo_v1.png"],
+  "installedDirectory": "Assets/_Project/Resources/PrototypeArt/ItemIcons_v2",
+  "generatedDirectory": "C:/Users/nkehd/.codex/generated_images/01a0e809-a14e-7291-8dd9-5cf32c8dae18",
+  "generatedFiles": {
+    "Mapae_v1.png": "exec-bc5c3255-fce2-4ec1-8906-960a9821ba16.png",
+    "Bonghwang_Gold_v2.png": "exec-75922215-c143-4d0b-b7de-8a07039e1cc9.png",
+    "Yakcheop_v1.png": "exec-2b9b4aa2-c7ef-4d79-ab94-cc9e0b7b99bf.png",
+    "Singijeon_v1.png": "exec-e2576de1-91db-4847-9e7c-5ceacc8ea718.png",
+    "Eobo_v1.png": "exec-706580d2-30bd-4975-87ea-1d7f9a817040.png"
+  },
+  "evolutionArt": "2026-10-24: Great Singijeon display name changed to Hwacha, using its own Hwacha_v1 cart icon. Royal Decree still shares the Eobo family icon."
+}

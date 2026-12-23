@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_coins
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.coins
+  nameLocalizationKey: evolution.coins.name
+  descriptionLocalizationKey: evolution.coins.description
+  sourceWeapon: {fileID: 11400000, guid: 7c1976f89a666b14e8d286b09d39c389, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: 8519cf731dcbae6469d088b4b77004d5, type: 2}
+  requiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: ad1c0d498ebdc4345820c7374be18e6a, type: 2}
+  debugDisplayName: "\uC9C4\uD654 \uB3C4\uAE68\uBE44\uBD88"
+  debugDescription: "\uB3C4\uAE68\uBE44\uBD88 Lv5 + \uACBD\uD5D8\uCE58 \uD68D\uB4DD
+    Lv3 \xB7 \uC9C4\uD654 \uD6C4 \uC801 \uD0C4\uB9C9 \uC0C1\uC1C4"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

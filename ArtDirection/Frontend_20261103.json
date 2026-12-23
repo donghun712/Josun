@@ -1,0 +1,35 @@
+{
+  "scope": "Non-combat frontend: deployment, stage selection, character selection, account upgrades, weapon/treasure collection, appearance, settings, training, and frontend quit confirmation.",
+  "visualDirection": "Restrained ink landscape, dark pine-green panels, warm ivory typography, muted brass selected outlines, vermilion primary action. Existing pixel-art characters and equipment retain their source art and proportions.",
+  "background": {
+    "path": "Assets/_Project/Resources/Frontend/InkLandscape_v1.png",
+    "method": "Built-in image_gen",
+    "prompt": "ArtDirection/Frontend_20261103_Prompt.txt",
+    "review": "Landscape only: mountains, river mist, pine, sun and paper texture. No buildings, invented inscriptions, cultural ornaments, clothing or weapon designs were generated. This is original atmospheric art, not an archaeological reconstruction."
+  },
+  "stagePreviews": {
+    "count": 32,
+    "path": "Assets/_Project/Resources/Frontend/Stages/Stage_00.png through Stage_31.png",
+    "method": "Unity camera rendering of each existing authored stage environment, without HUD or actors.",
+    "rebuild": "Joseon.Editor.FrontendPreviewBuilder.BakeFromCommandLine",
+    "import": "Preserve non-power-of-two aspect ratio; no stretching; no mipmaps; clamp sampling."
+  },
+  "layout": {
+    "canvas": "1280 x 720, uniformly scaled and centered to fit the window",
+    "navigation": "Persistent left navigation, separate training entry, fixed exit button",
+    "deploy": "Large current character or ship, real stage preview, account counters, one primary deployment action",
+    "stages": "Eight previews per page with a persistent terrain/objective detail panel",
+    "characters": "Four portraits, explicit preview/selection, starting weapon/passive and growth trait; fixed tutorial/naval heroes",
+    "collection": "Twelve entries per page, search and owned filter, independent scrollable detail/source area",
+    "upgrades": "Eight icon cards with current-to-next values and explicit purchase buttons, separate collection bonus summary",
+    "appearance": "Scrollable groups and appearance choices beside a large matching portrait",
+    "settings": "Separate display/language and sound/effects panels"
+  },
+  "interaction": [
+    "Previewing a character or stage does not purchase, unlock or save it.",
+    "Enter/Space/A only performs the relevant deployment or selection action; collection/settings/appearance/training do not accidentally launch a normal run.",
+    "Search input keeps its typing focus; Escape releases it before returning to deployment.",
+    "Frontend confirmation uses the same visual style and preserves existing save/cancel semantics."
+  ],
+  "verification": "Reports/Frontend_20261103/Validation.json"
+}

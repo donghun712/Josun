@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ef8d27617d42641b7cc3746f52a2ab, type: 3}
+  m_Name: Environment_01
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.StageEnvironmentData
+  id: environment.stage.prototype.tutorial
+  nameLocalizationKey: environment.theme.0.name
+  descriptionLocalizationKey: environment.theme.0.description
+  theme: 0
+  layout: 0
+  decorationSeed: 1388
+  worldMode: 1
+  groundColor: {r: 0.19, g: 0.23, b: 0.19, a: 1}
+  pathColor: {r: 0.29, g: 0.28, b: 0.23, a: 1}
+  architectureColor: {r: 0.22, g: 0.23, b: 0.19, a: 1}
+  accentColor: {r: 0.5, g: 0.17, b: 0.13, a: 1}

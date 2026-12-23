@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae30412bbfdecd548877a94a76f9d6ed, type: 3}
+  m_Name: Enemy_Campaign06_04_Officer2
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.EnemyData
+  id: enemy.campaign06.04.officer2
+  nameLocalizationKey: enemy.campaign06.04.officer2.name
+  descriptionLocalizationKey: enemy.campaign06.04.officer2.description
+  maxHealth: 1547
+  moveSpeed: 1.35
+  contactDamage: 18.534
+  experienceValue: 45
+  behaviour: 5
+  bossPatternStyle: 1
+  attackRange: 6.5
+  attackCooldown: 1.6
+  attackWindup: 0.85
+  attackWidth: 0.2
+  projectileSpeed: 7
+  projectileLifetime: 2.2
+  prototypeColor: {r: 0.62, g: 0.2, b: 0.85, a: 1}
+  prototypeSize: {x: 1.35, y: 1.35}
+  animationResource: EnemyMotion/Enemy_Qing_Archer_v1
+  spriteTint: {r: 0.94, g: 0.98, b: 1, a: 1}

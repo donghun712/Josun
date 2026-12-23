@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ef8d27617d42641b7cc3746f52a2ab, type: 3}
+  m_Name: Environment_05
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.StageEnvironmentData
+  id: environment.stage.chapter01.04
+  nameLocalizationKey: environment.stage.chapter01.04.name
+  descriptionLocalizationKey: environment.stage.chapter01.04.description
+  theme: 0
+  layout: 3
+  decorationSeed: 3006
+  worldMode: 1
+  obstaclePlacements:
+  - center: {x: -12, y: 12}
+    size: {x: 6, y: 2.8}
+    kind: 7
+  - center: {x: -11, y: 6}
+    size: {x: 5, y: 2.5}
+    kind: 0
+  - center: {x: -8.5, y: 9}
+    size: {x: 1.3, y: 1.2}
+    kind: 13
+  - center: {x: 12, y: -9}
+    size: {x: 6, y: 2.8}
+    kind: 7
+  - center: {x: 11, y: -15}
+    size: {x: 5, y: 2.5}
+    kind: 0
+  - center: {x: 8.5, y: -12}
+    size: {x: 1.3, y: 1.2}
+    kind: 13
+  - center: {x: 11, y: 11}
+    size: {x: 7, y: 3}
+    kind: 0
+  - center: {x: 10, y: 5}
+    size: {x: 7, y: 0.7}
+    kind: 11
+  - center: {x: -11, y: -8}
+    size: {x: 9, y: 0.7}
+    kind: 11
+  - center: {x: -12, y: -15}
+    size: {x: 6, y: 3}
+    kind: 7
+  - center: {x: -19, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -19, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -18, y: 5.9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -18, y: -6.9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 18, y: 5.9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 18, y: -6.9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: 15}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -19, y: 9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 19, y: -9}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -8, y: 19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: 8, y: -19}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  - center: {x: -17, y: 2.7}
+    size: {x: 0.6, y: 0.5}
+    kind: 5
+  mapIdentity: "\uAC1C\uACBD \uC678\uACFD \xB7 \uCD08\uAC00 \uB9C8\uC744\uACFC \uB3CC\uB2F4
+    \uC0DB\uAE38"
+  surfacePlacements:
+  - center: {x: -12, y: 9.5}
+    size: {x: 9, y: 10}
+    kind: 1
+    rotation: 0
+    tint: {r: 0.74, g: 0.7, b: 0.58, a: 0.58}
+  - center: {x: 12, y: -11.5}
+    size: {x: 9, y: 10}
+    kind: 1
+    rotation: 0
+    tint: {r: 0.74, g: 0.7, b: 0.58, a: 0.58}
+  - center: {x: -14.5, y: 1}
+    size: {x: 19.704973, y: 3.4}
+    kind: 0
+    rotation: 6.009006
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: -2.5, y: 1}
+    size: {x: 5.9851646, y: 3.4}
+    kind: 0
+    rotation: -21.801409
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 12, y: 0}
+    size: {x: 24.6, y: 3.4}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: -1.5, y: -17}
+    size: {x: 14.917822, y: 3.2}
+    kind: 0
+    rotation: 102.09476
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: -1.5, y: -5}
+    size: {x: 11.040307, y: 3.2}
+    kind: 0
+    rotation: 73.30076
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 1.5, y: 7}
+    size: {x: 14.917822, y: 3.2}
+    kind: 0
+    rotation: 77.90524
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 1.5, y: 19}
+    size: {x: 11.040307, y: 3.2}
+    kind: 0
+    rotation: 106.69924
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: -17, y: -15}
+    size: {x: 9, y: 11}
+    kind: 2
+    rotation: -12
+    tint: {r: 0.73, g: 0.82, b: 0.59, a: 0.4}
+  - center: {x: 15, y: 16}
+    size: {x: 10, y: 10}
+    kind: 2
+    rotation: 15
+    tint: {r: 0.73, g: 0.82, b: 0.59, a: 0.4}
+  - center: {x: -23, y: 0}
+    size: {x: 2, y: 3.3}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 23, y: 0}
+    size: {x: 2, y: 3.3}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 0, y: -23}
+    size: {x: 3.3, y: 2}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - center: {x: 0, y: 23}
+    size: {x: 3.3, y: 2}
+    kind: 0
+    rotation: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  sceneryPlacements:
+  - center: {x: -18, y: -12}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: 18, y: 7}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: -7, y: 20}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: 8, y: -20}
+    size: {x: 2, y: 1.3}
+    kind: 5
+    rotation: 0
+  - center: {x: -4, y: 6}
+    size: {x: 0.8, y: 2.2}
+    kind: 0
+    rotation: 0
+  - center: {x: 4, y: -7}
+    size: {x: 0.8, y: 2.2}
+    kind: 0
+    rotation: 0
+  groundColor: {r: 0.22, g: 0.27, b: 0.19, a: 1}
+  pathColor: {r: 0.4, g: 0.35, b: 0.25, a: 1}
+  architectureColor: {r: 0.22, g: 0.23, b: 0.19, a: 1}
+  accentColor: {r: 0.5, g: 0.17, b: 0.13, a: 1}

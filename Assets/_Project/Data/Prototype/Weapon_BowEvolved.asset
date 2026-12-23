@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_BowEvolved
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.bow.evolved
+  nameLocalizationKey: weapon.bow.evolved.name
+  descriptionLocalizationKey: weapon.bow.evolved.description
+  damage: 27
+  cooldown: 0.65
+  range: 28.800001
+  arcDegrees: 0
+  maxLevel: 1
+  levelUpEffect: 0
+  levelUpEffectValue: 0
+  debugDisplayName: "\uAC01\uAD81"
+  debugLevelUpDescription: "\uD654\uC0B4 3\uBC1C \xB7 \uBD80\uCC44\uAF34 \uBC1C\uC0AC
+    \xB7 \uC0AC\uAC70\uB9AC \uB05D\uAE4C\uC9C0 \uC801 \uAD00\uD1B5"
+  behaviour: 2
+  secondarySize: 0.25
+  projectileSpeed: 12
+  projectileLifetime: 2.4
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 3
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 1
+  fireTrailDamage: 12

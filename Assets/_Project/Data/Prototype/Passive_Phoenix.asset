@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b19850b0bf2b8d043bb4d8d90e1b0b32, type: 3}
+  m_Name: Passive_Phoenix
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.PassiveData
+  id: passive.phoenix
+  nameLocalizationKey: passive.phoenix.name
+  descriptionLocalizationKey: passive.phoenix.description
+  maxLevel: 3
+  effect: 13
+  effectValue: 1
+  debugDisplayName: "\uBD09\uD669"
+  debugDescription: "\uBD80\uD65C +1\uD68C \xB7 \uCCB4\uB825 50% \xB7 2\uCD08 \uBB34\uC801"

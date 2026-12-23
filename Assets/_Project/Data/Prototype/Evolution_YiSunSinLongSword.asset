@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_YiSunSinLongSword
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.sword.long
+  nameLocalizationKey: evolution.sword.long.name
+  descriptionLocalizationKey: evolution.sword.long.description
+  sourceWeapon: {fileID: 11400000, guid: ba13afa179c70f642aaa911877cd5713, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: 4793c9e635ff85b428ea3fc7963dd6bb, type: 2}
+  requiredPassiveLevel: 3
+  additionalRequiredPassive: {fileID: 0}
+  additionalRequiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: 6e0ebc19177aa36428c97d3e5a59946c, type: 2}
+  debugDisplayName: "\uC30D\uB8E1\uAC80"
+  debugDescription: "\uD658\uB3C4 Lv5 + \uACF5\uACA9\uB825 Lv3 \xB7 \uBC94\uC704
+    +50% \xB7 2\uD68C \uC5F0\uC18D \uBCA0\uAE30"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

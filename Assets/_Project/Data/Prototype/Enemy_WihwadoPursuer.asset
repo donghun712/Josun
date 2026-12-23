@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae30412bbfdecd548877a94a76f9d6ed, type: 3}
+  m_Name: Enemy_WihwadoPursuer
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.EnemyData
+  id: enemy.wihwado.pursuer
+  nameLocalizationKey: enemy.wihwado.pursuer.name
+  descriptionLocalizationKey: enemy.wihwado.pursuer.description
+  maxHealth: 48
+  moveSpeed: 2.5
+  contactDamage: 6
+  experienceValue: 4
+  behaviour: 0
+  bossPatternStyle: 0
+  attackRange: 0.72
+  attackCooldown: 1.1
+  attackWindup: 0.25
+  attackWidth: 0.7
+  projectileSpeed: 7.5
+  projectileLifetime: 1.8
+  prototypeColor: {r: 0.88, g: 0.25, b: 0.2, a: 1}
+  prototypeSize: {x: 0.7, y: 0.7}
+  animationResource: EnemyMotion/Enemy_WihwadoPursuer_v1

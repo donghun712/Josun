@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_coins
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.coins.evolved
+  nameLocalizationKey: weapon.coins.evolved.name
+  descriptionLocalizationKey: weapon.coins.evolved.description
+  damage: 22
+  cooldown: 3.8
+  range: 1.6
+  arcDegrees: 48
+  maxLevel: 1
+  levelUpEffect: 10
+  levelUpEffectValue: 1
+  debugDisplayName: "\uC9C4\uD654 \uB3C4\uAE68\uBE44\uBD88"
+  debugLevelUpDescription: "\uB3C4\uAE68\uBE44\uBD88 5\uAC1C \xB7 \uC7A0\uC2DC \uD68C\uC804
+    \xB7 \uC801 \uD22C\uC0AC\uCCB4 \uC0C1\uC1C4"
+  behaviour: 4
+  secondarySize: 0.4
+  projectileSpeed: 10
+  projectileLifetime: 2
+  projectileCount: 5
+  orbitRings: 2
+  orbitSpeed: 2.4
+  effectDuration: 2.3
+  tickInterval: 0.3
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 1
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

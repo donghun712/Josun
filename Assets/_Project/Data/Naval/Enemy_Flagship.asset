@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae30412bbfdecd548877a94a76f9d6ed, type: 3}
+  m_Name: Enemy_Flagship
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.EnemyData
+  id: enemy.campaign04.05.naval.flagship
+  nameLocalizationKey: enemy.campaign04.05.naval.flagship.name
+  descriptionLocalizationKey: enemy.campaign04.05.naval.flagship.description
+  maxHealth: 7000
+  moveSpeed: 1.45
+  contactDamage: 21
+  experienceValue: 150
+  behaviour: 3
+  bossPatternStyle: 5
+  attackRange: 8
+  attackCooldown: 2.6
+  attackWindup: 0.65
+  attackWidth: 0.24
+  projectileSpeed: 7
+  projectileLifetime: 3
+  prototypeColor: {r: 0.88, g: 0.25, b: 0.2, a: 1}
+  prototypeSize: {x: 4.5, y: 2.5}
+  animationResource: NavalArt/EnemyShips_v3
+  spriteTint: {r: 1, g: 1, b: 1, a: 1}

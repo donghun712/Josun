@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_fire
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.fire
+  nameLocalizationKey: weapon.fire.name
+  descriptionLocalizationKey: weapon.fire.description
+  damage: 12
+  cooldown: 3
+  range: 2.8
+  arcDegrees: 36
+  maxLevel: 5
+  levelUpEffect: 0
+  levelUpEffectValue: 0.1
+  debugDisplayName: "\uD654\uC5FC \uC9C0\uB300"
+  debugLevelUpDescription: "\uC124\uCE58\uD615 \uBD88\uC7A5\uD310 \xB7 \uAC19\uC740
+    \uC801\uC5D0\uAC8C \uC911\uCCA9 \uD53C\uD574 \uC5C6\uC74C \xB7 \uAC15\uD654\uB9C8\uB2E4
+    \uD53C\uD574\xB7\uC9C0\uC18D\uC2DC\uAC04\xB7\uBC94\uC704 +10% (\uD569\uC0B0)"
+  behaviour: 5
+  secondarySize: 1.3
+  projectileSpeed: 8
+  projectileLifetime: 2
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 3
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

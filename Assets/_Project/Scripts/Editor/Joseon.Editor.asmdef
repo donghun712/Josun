@@ -1,0 +1,22 @@
+{
+  "name": "Joseon.Editor",
+  "rootNamespace": "Joseon.Editor",
+  "references": [
+    "Joseon.Core",
+    "Joseon.Gameplay",
+    "Unity.Localization",
+    "Unity.Localization.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

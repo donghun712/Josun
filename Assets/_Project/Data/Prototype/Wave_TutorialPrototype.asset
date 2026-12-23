@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efe401a9f15237b48b9f6cec32cc505e, type: 3}
+  m_Name: Wave_TutorialPrototype
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WaveData
+  durationSeconds: 180
+  initialEnemyCount: 6
+  minimumSpawnDistance: 7
+  maximumSpawnDistance: 10
+  segments:
+  - debugName: "\uCD94\uACA9\uBCD1 \uBC84\uD2F0\uAE30"
+    startSeconds: 0
+    spawnInterval: 1.2
+    maximumAliveEnemies: 14
+    healthMultiplier: 0.75
+    speedMultiplier: 0.82
+    damageMultiplier: 0.5
+    experienceMultiplier: 1.2
+  - debugName: "\uD68C\uAD70 \uD589\uB82C"
+    startSeconds: 60
+    spawnInterval: 0.85
+    maximumAliveEnemies: 22
+    healthMultiplier: 0.95
+    speedMultiplier: 0.9
+    damageMultiplier: 0.6
+    experienceMultiplier: 1.3
+  - debugName: "\uACE0\uB824 \uAD70\uC0AC \uACA9\uD30C"
+    startSeconds: 120
+    spawnInterval: 0.62
+    maximumAliveEnemies: 30
+    healthMultiplier: 1.15
+    speedMultiplier: 0.98
+    damageMultiplier: 0.7
+    experienceMultiplier: 1.45
+  miniBossEvent:
+    debugName: "\uC784\uC2DC \uD29C\uD1A0\uB9AC\uC5BC \uC911\uAC04 \uBCF4\uC2A4"
+    triggerSeconds: 90
+    enemy: {fileID: 11400000, guid: 603c8e500575df6479b931a1825fa160, type: 2}
+    spawnDistance: 10
+    prototypeSize: {x: 1.2, y: 1.2}
+    prototypeColor: {r: 0.62, g: 0.2, b: 0.85, a: 1}
+  secondMiniBossEvent:
+    debugName: 
+    triggerSeconds: 0
+    enemy: {fileID: 0}
+    spawnDistance: 0
+    prototypeSize: {x: 0, y: 0}
+    prototypeColor: {r: 0, g: 0, b: 0, a: 0}
+  mainBossEvent:
+    debugName: "\uC784\uC2DC \uD29C\uD1A0\uB9AC\uC5BC \uCD5C\uC885 \uBCF4\uC2A4"
+    triggerSeconds: 180
+    enemy: {fileID: 11400000, guid: a56a8e1811a9f1440a3bb5287e4f0ef0, type: 2}
+    spawnDistance: 8
+    prototypeSize: {x: 1.65, y: 1.65}
+    prototypeColor: {r: 0.82, g: 0.12, b: 0.24, a: 1}

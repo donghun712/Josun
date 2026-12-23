@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_Singijeon
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.singijeon
+  nameLocalizationKey: weapon.singijeon.name
+  descriptionLocalizationKey: weapon.singijeon.description
+  damage: 32
+  cooldown: 2.8
+  range: 7
+  arcDegrees: 90
+  maxLevel: 5
+  levelUpEffect: 0
+  levelUpEffectValue: 0.1
+  debugDisplayName: "\uC2E0\uAE30\uC804"
+  debugLevelUpDescription: "\uB85C\uCF13 \uD654\uC0B4 \uD3ED\uBC1C \xB7 \uAC15\uD654\uB9C8\uB2E4
+    \uD53C\uD574\xB7\uBC94\uC704 +10%"
+  behaviour: 13
+  secondarySize: 0.9
+  projectileSpeed: 8
+  projectileLifetime: 2
+  projectileCount: 1
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 1
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

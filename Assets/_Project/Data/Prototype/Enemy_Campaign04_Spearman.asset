@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae30412bbfdecd548877a94a76f9d6ed, type: 3}
+  m_Name: Enemy_Campaign04_Spearman
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.EnemyData
+  id: enemy.campaign04.spearman
+  nameLocalizationKey: enemy.campaign04.spearman.name
+  descriptionLocalizationKey: enemy.campaign04.spearman.description
+  maxHealth: 70
+  moveSpeed: 1.55
+  contactDamage: 14
+  experienceValue: 3
+  behaviour: 1
+  bossPatternStyle: 0
+  attackRange: 1.35
+  attackCooldown: 1.35
+  attackWindup: 0.55
+  attackWidth: 0.55
+  projectileSpeed: 7.5
+  projectileLifetime: 1.8
+  prototypeColor: {r: 0.95, g: 0.48, b: 0.16, a: 1}
+  prototypeSize: {x: 0.76, y: 0.82}
+  animationResource: EnemyMotion/Enemy_Japanese_Spearman_v1
+  spriteTint: {r: 1, g: 1, b: 1, a: 1}

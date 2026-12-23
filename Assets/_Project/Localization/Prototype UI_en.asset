@@ -1,0 +1,4708 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Prototype UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 35b4cc38e548ce94385f566a70041def, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1349001216
+    m_Localized: "Joseon · Land of the Morning Calm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1416110080
+    m_Localized: "Move: WASD / Arrows / Gamepad \xB7 Pause: Esc/P\nWeapons attack
+      automatically \xB7 Green=EXP"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304384
+    m_Localized: 'HP {0}   Level {1}   EXP {2}
+
+      Kills {3}   Enemies {4}   Pooled
+      enemies/gems {5}/{6}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199161171968
+    m_Localized: 'paid revival: Ready'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199278612480
+    m_Localized: 'paid revival: Used'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 397199278612481
+    m_Localized: "paid revival \xB7 50% HP \xB7 2 sec invulnerability"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304385
+    m_Localized: "Defeated \u2014 press Play again to restart"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304386
+    m_Localized: 'wave complete
+
+      Prototype cleared'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304387
+    m_Localized: "{0:00}:{1:00}   Wave {2}/{3} \xB7 {4}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304388
+    m_Localized: '{0}  {1:0}/{2:0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658036355072
+    m_Localized: '{0}  {1:0}/{2:0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883470110720
+    m_Localized: "currency {0} \xB7 Field drops {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660096
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660097
+    m_Localized: 'Starting weapon: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660098
+    m_Localized: Resume (Esc / P)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660099
+    m_Localized: 'Fullscreen: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660100
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660101
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660102
+    m_Localized: 'Master volume: {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660103
+    m_Localized: Volume -
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883654660104
+    m_Localized: Volume +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854400
+    m_Localized: Return to menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491743457280
+    m_Localized: "Joseon · Land of the Morning Calm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854401
+    m_Localized: Deploy|Stage|Character|Upgrade|Collection|Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854402
+    m_Localized: "Q/E or LB/RB: Change menu \xB7 Enter/Space/A: Start combat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509185
+    m_Localized: Start Combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64153505505280
+    m_Localized: "currency {0} \xB7 Runs {1} \xB7 Clears {2} \xB7 Best kills {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854403
+    m_Localized: "Selected: character {0} \xB7 {1} min \xB7 Collection {2}/{3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854404
+    m_Localized: Select stage (1/2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854405
+    m_Localized: Selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854406
+    m_Localized: Select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854407
+    m_Localized: "{0} \xB7 {1}\n{2}\n{3} min \xB7 {4}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854408
+    m_Localized: characters using supplied images (1/2/3/4)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854409
+    m_Localized: "Swordsman|Spearman|Archer|Gunner"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854410
+    m_Localized: Selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854411
+    m_Localized: Unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854412
+    m_Localized: Cost {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854413
+    m_Localized: "{0} \xB7 {1} Character\n{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854414
+    m_Localized: account upgrades (1/2/3)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771840
+    m_Localized: "1 \xB7 Max HP"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771841
+    m_Localized: "2 \xB7 Move Speed"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161796771842
+    m_Localized: "3 \xB7 Attack Power"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161805160448
+    m_Localized: "Lv {0}/{1} \xB7 Cost {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161805160449
+    m_Localized: "Lv {0}/{1} \xB7 MAX"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854415
+    m_Localized: 'currency: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854416
+    m_Localized: "collection {0}/{1} \xB7 National treasures \xB7 Images pending"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854417
+    m_Localized: '{0}
+
+
+      {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854418
+    m_Localized: Not acquired
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854419
+    m_Localized: Attack +0.1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854420
+    m_Localized: Max HP +0.1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854421
+    m_Localized: Move speed +0.1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854422
+    m_Localized: "Resolution: {0} \xD7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854423
+    m_Localized: 'Fullscreen: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854424
+    m_Localized: 'Master volume: {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854425
+    m_Localized: 'Language: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854426
+    m_Localized: stage selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854427
+    m_Localized: Resolution saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854428
+    m_Localized: Display mode saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854429
+    m_Localized: Volume saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854430
+    m_Localized: Language saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509187
+    m_Localized: "Combat Result \xB7 Clear"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509188
+    m_Localized: "Combat Result \xB7 Defeat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509189
+    m_Localized: 'Survival  {0:00}:{1:00}
+
+      Kills  {2}
+
+      Level  {3}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64153618751488
+    m_Localized: "currency +{0} \xB7 Total {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854431
+    m_Localized: 'field currency collected: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 405728643260416
+    m_Localized: 'New collectible: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509190
+    m_Localized: Restart (R)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509191
+    m_Localized: menu (M / Esc)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509192
+    m_Localized: "Gamepad A: Restart \xB7 B: menu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304389
+    m_Localized: "LEVEL UP \u2014 Choose an upgrade (number keys or arrows + Enter)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48228060372992
+    m_Localized: "reward chest \u2014 Upgrade owned equipment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304390
+    m_Localized: "Evolution \xB7 Replaces source weapon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304391
+    m_Localized: "New \xB7 Lv 1/{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304392
+    m_Localized: "Lv {0} \u2192 {1}/{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304393
+    m_Localized: 'Additional pending choices: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304394
+    m_Localized: "Loadout  Weapons {0}/5 \xB7 Passives {1}/5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304395
+    m_Localized: '[Weapon] {0}  Lv {1}/{2}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304396
+    m_Localized: '[Passive] {0}  Lv {1}/{2}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854432
+    m_Localized: "TEMPORARY GUIDE 1/5 \xB7 Move with WASD, arrow keys, or the left
+      stick."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854433
+    m_Localized: "TEMPORARY GUIDE 2/5 \xB7 Attacks are automatic. Keep moving and
+      collect green EXP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854434
+    m_Localized: "TEMPORARY GUIDE 3/5 \xB7 Level up and choose one of three upgrades."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854435
+    m_Localized: "TEMPORARY GUIDE 4/5 \xB7 A miniboss is coming. Watch its attack
+      warning."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625883658854436
+    m_Localized: "TEMPORARY GUIDE 5/5 \xB7 Survive until the boss and defeat it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304397
+    m_Localized: Player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304398
+    m_Localized: player character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304399
+    m_Localized: Hwando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304400
+    m_Localized: Front 60 degrees, reach 1.35; damage and attack speed +10%, reach
+      +5% per upgrade (additive); evolution is a separate choice after Lv5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304401
+    m_Localized: Spear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304402
+    m_Localized: spear damage +22%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304403
+    m_Localized: Bow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304404
+    m_Localized: "+1 arrow per upgrade \xB7 simultaneous fan spread"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442090314539008
+    m_Localized: Matchlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 442090436173824
+    m_Localized: Damage +10% (additive), +1 penetration target per upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304405
+    m_Localized: Evolved Saingeom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304406
+    m_Localized: Every 2 attacks alternate a 90-degree blue piercing wave and 4 sequential
+      sky strikes; each deals 100% damage at 1.5x reach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304407
+    m_Localized: Attack Power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304408
+    m_Localized: All weapon damage +15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304409
+    m_Localized: Attack Speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304410
+    m_Localized: All weapon attack speed +10% (additive)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304411
+    m_Localized: Area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304412
+    m_Localized: All weapon area +12%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304413
+    m_Localized: Move Speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304414
+    m_Localized: Move speed +10% additive; horse evolution becomes available after
+      maximum upgrade.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304415
+    m_Localized: Vitality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304416
+    m_Localized: Max HP +15 and heal immediately
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861172637696
+    m_Localized: Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135168
+    m_Localized: Damage taken -8%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135169
+    m_Localized: EXP Gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135170
+    m_Localized: EXP gain +12%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135171
+    m_Localized: Magnetism
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135172
+    m_Localized: EXP attraction range +10% (additive)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135173
+    m_Localized: Currency Gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456861248135174
+    m_Localized: Field currency gain +15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304417
+    m_Localized: Evolved Saingeom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304418
+    m_Localized: Hwando Lv5 + Attack Lv3 + Luck Lv3; alternate a 90-degree wave and
+      4 sequential lightning strikes every 2 attacks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304419
+    m_Localized: Enemy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304420
+    m_Localized: melee enemy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021578543104
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651968
+    m_Localized: Telegraphs a long-range thrust
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651969
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43021645651970
+    m_Localized: Keeps distance and fires projectiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304421
+    m_Localized: Miniboss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304422
+    m_Localized: mid-stage boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658145406976
+    m_Localized: Main Boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51658145406977
+    m_Localized: final boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304423
+    m_Localized: "Free Battle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304424
+    m_Localized: "Survive for 10 minutes and defeat the final commander."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756773093376
+    m_Localized: "Wihwado Retreat \xB7 Tutorial"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619328
+    m_Localized: "Stage-only Yi Seong-gye \xB7 survive Ming pursuers for 2 min, then
+      defeat 100 Goryeo soldiers"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304425
+    m_Localized: Wave 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304426
+    m_Localized: Wave 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304427
+    m_Localized: Wave 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304428
+    m_Localized: Wave 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1420304429
+    m_Localized: Wave 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750383009792
+    m_Localized: Wave 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924352
+    m_Localized: Wave 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924353
+    m_Localized: Wave 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924354
+    m_Localized: Wave 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49750445924355
+    m_Localized: Wave 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619329
+    m_Localized: Survive Pursuers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619330
+    m_Localized: Retreat Column
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466756827619331
+    m_Localized: Defeat Goryeo Soldiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509184
+    m_Localized: 10-minute combat vertical slice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55491852509186
+    m_Localized: Enter / Space / Gamepad A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 389161641582592
+    m_Localized: "account upgrades (1/2/3 \xB7 Gamepad Left/Up/Right)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626469896724480
+    m_Localized: upgrade purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970688
+    m_Localized: Not enough currency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970689
+    m_Localized: Already at maximum level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970690
+    m_Localized: This upgrade cannot be purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970691
+    m_Localized: Failed to save upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970692
+    m_Localized: character selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970693
+    m_Localized: character unlocked and selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970694
+    m_Localized: This character cannot be selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970695
+    m_Localized: Failed to save character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 626470009970696
+    m_Localized: Failed to save stage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634510922752000
+    m_Localized: "DEV PERFORMANCE \xB7 Avg {0:0.0} FPS \xB7 p95 {1:0.0} ms \xB7 Peak
+      enemies {2}\nMain-thread GC {3:0.0} KB \xB7 Peak projectiles/drops {4}/{5}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639546495082496
+    m_Localized: 'Reduced effects: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 639546562191360
+    m_Localized: Reduced effects saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630639656960
+    m_Localized: Evolved Spear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543040
+    m_Localized: Uses a wider and faster linear thrust
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543041
+    m_Localized: Gakgung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543042
+    m_Localized: "3 fan-spread arrows \xB7 pierces enemies to maximum range"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543043
+    m_Localized: Evolved Matchlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543044
+    m_Localized: Range 9 to 11; retains upgraded penetration count
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543045
+    m_Localized: Evolved Spear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543046
+    m_Localized: Spear Lv5 + Area Lv3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543047
+    m_Localized: Gakgung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543048
+    m_Localized: "Bow Lv5 + Attack Speed Lv3 \xB7 3 arrows pierce to maximum range"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543049
+    m_Localized: Evolved Matchlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 650630723543050
+    m_Localized: Matchlock Lv5 + Move Speed Lv3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499469103104
+    m_Localized: "Page {0}/{1} \xB7 Left/Right or D-pad"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292352
+    m_Localized: "Reference treasure: {0}\nRegion: {1} \xB7 Source: Korea Heritage
+      Service\n{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292353
+    m_Localized: Acquired
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1143499624292354
+    m_Localized: Effect pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409763307520
+    m_Localized: luck x{0:0.00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662592
+    m_Localized: "{0} acquired \xB7 Saved"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662593
+    m_Localized: "Duplicate {0} \xB7 Currency +{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662594
+    m_Localized: "Collectible save failed \xB7 Retrying shortly"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662595
+    m_Localized: "New {0} \xB7 Duplicates {1} \xB7 Duplicate currency +{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662596
+    m_Localized: "Save failed \xB7 Please retry"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662597
+    m_Localized: Retry save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662598
+    m_Localized: Acquired only
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662599
+    m_Localized: No matching collectibles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662600
+    m_Localized: Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1156409943662601
+    m_Localized: Collectible and multi-upgrade chest chance +10%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181843263488
+    m_Localized: "8 Account Upgrades (1\u20138)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566656
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566657
+    m_Localized: Movement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566658
+    m_Localized: Attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566659
+    m_Localized: Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566660
+    m_Localized: EXP Gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566661
+    m_Localized: Pickup Radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566662
+    m_Localized: Currency Gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566663
+    m_Localized: Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566664
+    m_Localized: Enter Imjin War (Chapter 4) to unlock gunner, matchlock and Bigyeokjincheolloe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566665
+    m_Localized: "One starting passive \xB7 growth every 5 levels\nHwando: damage
+      \xB7 Spear: range \xB7 Bow/Matchlock: attack interval"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566666
+    m_Localized: '5-level growth bonuses: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566667
+    m_Localized: 'paid revival: once per run'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566668
+    m_Localized: Not enough currency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566669
+    m_Localized: "Save failed \xB7 retry or finish the run"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566670
+    m_Localized: "revival \xB7 once per run\nCost {0} \xB7 Balance {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566671
+    m_Localized: Pay and revive (Enter/A)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566672
+    m_Localized: Finish without reviving (Esc/B)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566673
+    m_Localized: Clear the previous stage first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566674
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566675
+    m_Localized: Cleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566676
+    m_Localized: "Stages \xB7 keys 1\u20138 \xB7 left/right: page"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566677
+    m_Localized: Chapter {0}-{1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566678
+    m_Localized: "waves \xB7 sequential unlocks \xB7 bosses"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566679
+    m_Localized: 'Placeholder briefing; historical narration will be verified later.
+
+      Survive
+      10 minutes, then defeat the boss.
+
+      Stage 5 grants a representative collectible.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566680
+    m_Localized: Begin (Enter/A)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566681
+    m_Localized: "Clear saved \xB7 next stage unlocked"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1186181914566682
+    m_Localized: "Settings save failed \xB7 please retry"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777025155072
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458240
+    m_Localized: enemy that charges after a warning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458241
+    m_Localized: Burst Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1187777096458242
+    m_Localized: enemy firing three projectiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047558668288
+    m_Localized: Spirit Flame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189184
+    m_Localized: "Orbits for 2 seconds \xB7 +1 flame per upgrade \xB7 evolution cancels
+      enemy projectiles"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189185
+    m_Localized: Evolved Spirit Flame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189186
+    m_Localized: "Five orbiting spirit flames \xB7 cancels hostile projectiles"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189187
+    m_Localized: Evolved Spirit Flame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189188
+    m_Localized: "Spirit Flame Lv5 + EXP Gain Lv3 \xB7 Five orbiting spirit flames
+      \xB7 cancels hostile projectiles"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189189
+    m_Localized: Fire Area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189190
+    m_Localized: "Placed fire field \xB7 overlapping fields share one damage interval
+      per enemy \xB7 +10% damage/duration/radius per rank"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189191
+    m_Localized: Garlic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189192
+    m_Localized: "Placed garlic fields \xB7 independent damage stacks between fields"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189193
+    m_Localized: Garlic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189194
+    m_Localized: "Fire Area Lv5 + Duration Lv3 \xB7 evolves into a pale purple poison
+      field"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189195
+    m_Localized: Bigyeokjincheolloe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189196
+    m_Localized: Damage and range +10% per upgrade (additive)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189197
+    m_Localized: Evolved Bigyeokjincheolloe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189198
+    m_Localized: Wider and stronger delayed blast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189199
+    m_Localized: Evolved Bigyeokjincheolloe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189200
+    m_Localized: "Bigyeokjincheolloe Lv5 + Attack Lv3 \xB7 Wider and stronger delayed
+      blast"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1495047764189207
+    m_Localized: "strong-build preview \xB7 normal runs reset to Lv1 equipment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354803130368
+    m_Localized: Riverside Field
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239232
+    m_Localized: An open field framed by a riverbank and supply posts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239233
+    m_Localized: Palace Court
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239234
+    m_Localized: A muster court framed by tiled gates and stone paving.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239235
+    m_Localized: Night Court
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239236
+    m_Localized: A dim courtyard framed by quiet lanterns.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239237
+    m_Localized: Coastal Camp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239238
+    m_Localized: A coastal camp framed by tents and moored boats.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239239
+    m_Localized: Charred Village
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239240
+    m_Localized: A village framed by broken roofs and rubble.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239241
+    m_Localized: Winter Fort
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239242
+    m_Localized: A winter court framed by snow and outer fort walls.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239243
+    m_Localized: Battle begins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239244
+    m_Localized: "Miniboss \xB7 Approaching"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239245
+    m_Localized: "Main Boss \xB7 Final Encounter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239246
+    m_Localized: "Weapon \xB7 Evolution"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239247
+    m_Localized: "Field \xB7 Cleared"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239248
+    m_Localized: "Field \xB7 Defeated"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239249
+    m_Localized: Placeholder layout, not a historical reconstruction. Buildings,
+      tents and gate piers block movement and straight projectiles. Use the open
+      connecting lanes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239250
+    m_Localized: "Officers at 3/6 min \u2192 defeat the final boss at 10 min"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504354870239251
+    m_Localized: 'field concluded; historical outcome text will be verified later.
+
+      Rewards
+      and progression follow the result-save status.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1513738400702464
+    m_Localized: "repeating field \xB7 terrain continues in all directions."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1513738476199936
+    m_Localized: "bounded boss arena \xB7 fight inside the marked border."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579110289408
+    m_Localized: Duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810304
+    m_Localized: Fire / poison fields, fire trails and spirit flame duration +10%
+      (additive)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810305
+    m_Localized: Jujakung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810306
+    m_Localized: Three piercing arrows leave burning paths for a base duration of
+      1.5 seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810307
+    m_Localized: Jujakung Fusion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2566579315810308
+    m_Localized: Bow Lv5 + Attack Speed Lv3 + Fire Area Lv5; consumes Fire Area to
+      create Jujakung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736818802688
+    m_Localized: Saingeom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020416
+    m_Localized: "Imjin War \xB7 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020417
+    m_Localized: Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020418
+    m_Localized: "Blocks one hit \xB7 base recharge 12s \xB7 +10% recharge speed
+      per upgrade (additive) \xB7 never stacks\nShield Lv5 + Defense Lv3 unlocks
+      the Dokkaebi Shield evolution choice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2855736953020419
+    m_Localized: Enter Imjin War (Chapter 4) to unlock gunner, matchlock and Bigyeokjincheolloe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2928920335228928
+    m_Localized: Horse (Mounted)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2963380619452416
+    m_Localized: "Max Move Speed \u2192 Horse; choose to mount, retaining the existing
+      movement bonus."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2963380711727104
+    m_Localized: "Evolution \xB7 replaces existing passive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860216905728
+    m_Localized: "National Treasures {0}/{1} \xB7 pixel art {2}/{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151936
+    m_Localized: "{0} \xB7 {1}\n{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151937
+    m_Localized: Reference photo and pixel illustration pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151938
+    m_Localized: "Photo-based pixel reinterpretation \xB7 Original source: "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2989860330151939
+    m_Localized: View original and source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751115210752
+    m_Localized: Attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708224
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708225
+    m_Localized: Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708226
+    m_Localized: Move speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708227
+    m_Localized: Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708228
+    m_Localized: Experience gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708229
+    m_Localized: "Special treasure \xB7 Draw weight 1/100"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708230
+    m_Localized: Weapon + treasure collection bonuses (multiply account upgrades)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3177751190708231
+    m_Localized: Current
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199984101498880
+    m_Localized: "Feature-based substitute pixel art \xB7 May differ from the actual
+      artifact"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199984223133696
+    m_Localized: View artifact information
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3344869467103232
+    m_Localized: Yi Sun-sin's Longsword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3344869576155136
+    m_Localized: Range +50% relative to the attained Hwando; two successive slashes,
+      retaining damage and attack speed bonuses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3344869576155137
+    m_Localized: Yi Sun-sin's Longsword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3344869576155138
+    m_Localized: Hwando Lv5 + Attack Lv3; range +50%, two successive slashes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089619496960
+    m_Localized: Ssangryonggeom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383040
+    m_Localized: "Inherits Lv5 Hwando stats \xB7 +50% reach \xB7 two slashes \xB7
+      minimum double-strike cycle 0.3s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383041
+    m_Localized: Ssangryonggeom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3346089703383042
+    m_Localized: Hwando Lv5 + Attack Lv3; range +50%, two successive slashes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920036503552
+    m_Localized: Yi Seong-gye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806720
+    m_Localized: 'In 1388, the Goryeo army waited at Wihwado on the Yalu River before
+      a Liaodong expedition. Yi Seong-gye opposed the campaign and turned the army
+      toward Gaegyeong.
+
+
+      Survive Ming pursuers for 2 minutes. All pursuers
+      then withdraw; defeat 100 Goryeo soldiers blocking the retreat.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806721
+    m_Localized: Pursuit troops and combat are fictionalized. Pursuers use a Ming-inspired
+      palette; blockers wear Goryeo-inspired armor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806722
+    m_Localized: "Yi Seong-gye \xB7 Mounted \xB7 Ssangryonggeom \xB7 Bow Lv3\nAttack
+      Lv5 \xB7 Attack Speed Lv5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806723
+    m_Localized: Yi Seong-gye is stage-only. Your ordinary character selection and
+      upgrades remain unchanged.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806724
+    m_Localized: "Yi Seong-gye \xB7 Tutorial-only Hero"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806725
+    m_Localized: "Yi Seong-gye \xB7 survive 2 min + defeat 100 \xB7 Collection {0}/{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806726
+    m_Localized: Begin Retreat (Enter / A)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806727
+    m_Localized: Survive pursuers {0:00}:{1:00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806728
+    m_Localized: "Muster point open \xB7 follow the marker"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806729
+    m_Localized: Muster {0} {1:0}m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806730
+    m_Localized: 1. Move with arrows / WASD / left stick (4m)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806731
+    m_Localized: 2. Defeat 3 nearby enemies. Attacks fire automatically.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806732
+    m_Localized: 3. Collect experience drops and level up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806733
+    m_Localized: 4. Choose one level-up upgrade (1 / 2 / 3).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806734
+    m_Localized: 5. Protect the retreat until muster is ready. Esc / P pauses.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806735
+    m_Localized: 6. Follow the arrow into the green muster circle to finish.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806736
+    m_Localized: Retreat Complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806737
+    m_Localized: Ming Pursuer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806738
+    m_Localized: Fictional troops with Ming-inspired brick-red and iron colors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806739
+    m_Localized: Goryeo Soldier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3683920107806740
+    m_Localized: Fictional troops with Goryeo-inspired lamellar armor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362496487424
+    m_Localized: Goryeo soldiers {0}/{1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984896
+    m_Localized: "All pursuers have withdrawn \xB7 defeat 100 Goryeo soldiers"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984897
+    m_Localized: "1. Survive Ming pursuers for 2 minutes\nArrows / WASD: move \xB7
+      Auto attack \xB7 Collect XP to upgrade"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984898
+    m_Localized: '2. Defeat 100 Goryeo soldiers blocking the retreat
+
+      Ming
+      pursuer kills do not count toward this objective'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984899
+    m_Localized: "Minimap \xB7 N \u2191"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984900
+    m_Localized: "M: Mini \xB7 B: Boss \xB7 Cyan: You"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984901
+    m_Localized: No active bosses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3707362571984902
+    m_Localized: Nearest boss {0:0}m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3937843309715456
+    m_Localized: Dokkaebi Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099590516736
+    m_Localized: Dokkaebi Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208512
+    m_Localized: "Blocks one hit \xB7 retains upgraded recharge speed \xB7 faint
+      Dokkaebi motif \xB7 tiny nearby knockback on break \xB7 never stacks"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208513
+    m_Localized: Dokkaebi Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3943099670208514
+    m_Localized: "Shield Lv5 + Defense Lv3 \xB7 choose evolution to obtain Dokkaebi
+      Shield \xB7 tiny nearby knockback on break"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124073107456
+    m_Localized: Weapons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742272
+    m_Localized: National Treasures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742273
+    m_Localized: "Weapons collected {0}/{1} \xB7 base and evolved weapons"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742274
+    m_Localized: Base weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742275
+    m_Localized: Evolved weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742276
+    m_Localized: 'Collection bonus: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742277
+    m_Localized: "Uncollected \xB7 bonus inactive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742278
+    m_Localized: "Collected \xB7 applies from the next run"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742279
+    m_Localized: "Counts once per regular battle, on first acquisition or evolution."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742280
+    m_Localized: Attack speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742281
+    m_Localized: Attack area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742282
+    m_Localized: Duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742283
+    m_Localized: Magnetism
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3948124194742284
+    m_Localized: Currency gain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500583321600
+    m_Localized: Wihwado Retreat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500679790592
+    m_Localized: In 1388, the Goryeo army at Wihwado faced heavy rain and exhausted
+      troops before a Liaodong expedition. Yi Seong-gye and Jo Min-su turned the
+      army toward Gaegyeong.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093500679790593
+    m_Localized: The returning army seized control in Gaegyeong. The retreat marked
+      a major turning point in late Goryeo politics.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501233438720
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501233438721
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501493485568
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501493485569
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501715783680
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501715783681
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501942276096
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093501942276097
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502185545728
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502185545729
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502667890688
+    m_Localized: Camp Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502667890689
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502923743232
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093502923743233
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503137652736
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503137652737
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818560
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818561
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503162818562
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012864
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012865
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012866
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012867
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503167012868
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503171207168
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503171207169
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503196372992
+    m_Localized: "1-1 \xB7 Yalu Encampment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503196372993
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503200567296
+    m_Localized: "1-1 \xB7 Yalu Encampment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503200567297
+    m_Localized: "Wihwado Retreat \xB7 Open crossroads and scattered camps\nSurvive
+      10 min, then defeat the Camp Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503733243904
+    m_Localized: Rank Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503733243905
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503938764800
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093503938764801
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504152674304
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504152674305
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868608
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868609
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868610
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504156868611
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062912
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062913
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062914
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504161062915
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257216
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257217
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257218
+    m_Localized: "1-2 \xB7 March in the Rain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257219
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257220
+    m_Localized: "1-2 \xB7 March in the Rain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504165257221
+    m_Localized: "Wihwado Retreat \xB7 Diagonal roads and spear ranks\nSurvive 10
+      min, then defeat the Rank Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504475635712
+    m_Localized: Road Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504475635713
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504689545216
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504689545217
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231936
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231937
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231938
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231939
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504920231940
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426240
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426241
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426242
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426243
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426244
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504924426245
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620544
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620545
+    m_Localized: "1-3 \xB7 Return Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620546
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620547
+    m_Localized: "1-3 \xB7 Return Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093504928620548
+    m_Localized: "Wihwado Retreat \xB7 Courtyard detours and archers\nSurvive 10
+      min, then defeat the Road Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505255776256
+    m_Localized: Outskirts Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505255776257
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505482268672
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505482268673
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505696178176
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505696178177
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372480
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372481
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372482
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372483
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372484
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505700372485
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505704566784
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505704566785
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761088
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761089
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505708761090
+    m_Localized: "1-4 \xB7 Gaegyeong Outskirts"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149696
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149697
+    m_Localized: "1-4 \xB7 Gaegyeong Outskirts"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093505717149698
+    m_Localized: "Wihwado Retreat \xB7 Twin lanes and charging troops\nSurvive 10
+      min, then defeat the Outskirts Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506165940224
+    m_Localized: Gate Defense Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506165940225
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506358878208
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506358878209
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982016
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982017
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982018
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982019
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982020
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982021
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982022
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506576982023
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176320
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176321
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176322
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506581176323
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370624
+    m_Localized: "1-5 \xB7 Gaegyeong Gate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370625
+    m_Localized: 'Bounded arena and mixed ranks
+
+      Buildings block movement and
+      straight projectiles. Use the open routes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370626
+    m_Localized: "1-5 \xB7 Gaegyeong Gate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506585370627
+    m_Localized: "Wihwado Retreat \xB7 Bounded arena and mixed ranks\nSurvive 10
+      min, then defeat the Gate Defense Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564928
+    m_Localized: First Strife of Princes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564929
+    m_Localized: In 1398, disputes over royal succession and military authority led
+      to the First Strife of Princes. Yi Bang-won's faction eliminated Jeong Do-jeon
+      and other rivals and gained political control.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506589564930
+    m_Localized: The coup changed the succession. This event is distinct from the
+      Second Strife of Princes in 1400.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506828640256
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093506828640257
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507071909888
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507071909889
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507298402304
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507298402305
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507499728896
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507499728897
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507701055488
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093507701055489
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508195983360
+    m_Localized: Muster Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508195983361
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508456030208
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508456030209
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299840
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299841
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299842
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299843
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508699299844
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494144
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494145
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494146
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508703494147
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688448
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688449
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508707688450
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882752
+    m_Localized: "2-1 \xB7 Muster outside the Palace"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882753
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882754
+    m_Localized: "2-1 \xB7 Muster outside the Palace"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093508711882755
+    m_Localized: "First Strife of Princes \xB7 Palace crossroads and spearmen\nSurvive
+      10 min, then defeat the Muster Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509043232768
+    m_Localized: Private Army Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509043232769
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509236170752
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509236170753
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303040
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303041
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303042
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303043
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303044
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303045
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509433303046
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497344
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497345
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497346
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497347
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509437497348
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691648
+    m_Localized: "2-2 \xB7 Clash in the Lanes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691649
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691650
+    m_Localized: "2-2 \xB7 Clash in the Lanes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509441691651
+    m_Localized: "First Strife of Princes \xB7 Manor lanes and mobile troops\nSurvive
+      10 min, then defeat the Private Army Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509756264448
+    m_Localized: Hall Guard Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509756264449
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509940813824
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093509940813825
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391680
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391681
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510104391682
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585984
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585985
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585986
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585987
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585988
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585989
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585990
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585991
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510108585992
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974592
+    m_Localized: "2-3 \xB7 Hall Forecourt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974593
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974594
+    m_Localized: "2-3 \xB7 Hall Forecourt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510116974595
+    m_Localized: "First Strife of Princes \xB7 Open forecourt and infantry ranks\nSurvive
+      10 min, then defeat the Hall Guard Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510435741696
+    m_Localized: Palace Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510435741697
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510658039808
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510658039809
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977792
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977793
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977794
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977795
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510850977796
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172096
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172097
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172098
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172099
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510855172100
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510859366400
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510859366401
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560704
+    m_Localized: "2-4 \xB7 Palace Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560705
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560706
+    m_Localized: "2-4 \xB7 Palace Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093510863560707
+    m_Localized: "First Strife of Princes \xB7 Split paths and archer crossfire\nSurvive
+      10 min, then defeat the Palace Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511182327808
+    m_Localized: Palace Gate Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511182327809
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511379460096
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511379460097
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786688
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786689
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786690
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786691
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786692
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786693
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786694
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786695
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511580786696
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980992
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980993
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980994
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980995
+    m_Localized: "2-5 \xB7 Palace Gate in Turmoil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980996
+    m_Localized: 'Bounded arena and crossing volleys
+
+      Buildings block movement
+      and straight projectiles. Use the open routes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980997
+    m_Localized: "2-5 \xB7 Palace Gate in Turmoil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980998
+    m_Localized: "First Strife of Princes \xB7 Bounded arena and crossing volleys\nSurvive
+      10 min, then defeat the Palace Gate Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584980999
+    m_Localized: Gyeyu Coup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584981000
+    m_Localized: In 1453, Grand Prince Suyang eliminated Kim Jong-seo, Hwangbo In
+      and other officials supporting Danjong. He then consolidated personnel and
+      military authority.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511584981001
+    m_Localized: Danjong's political position weakened after the coup. Suyang became
+      King Sejo in 1455; clearing this battle does not change that historical outcome.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511773724672
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511773724673
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511962468352
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093511966662656
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512201543680
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512201543681
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512369315840
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512369315841
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512574836736
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512574836737
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512897798144
+    m_Localized: Night Raid Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093512897798145
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513107513344
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513107513345
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645632
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645633
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645634
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645635
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645636
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513304645637
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839936
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839937
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513308839938
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034240
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034241
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513313034242
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228544
+    m_Localized: "3-1 \xB7 Manor at Midnight"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228545
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228546
+    m_Localized: "3-1 \xB7 Manor at Midnight"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513317228547
+    m_Localized: "Gyeyu Coup \xB7 Dark crossroads and infantry pressure\nSurvive
+      10 min, then defeat the Night Raid Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513619218432
+    m_Localized: Ambush Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513623412736
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513816350720
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093513816350721
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094400
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094401
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514005094402
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288704
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288705
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288706
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288707
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288708
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514009288709
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483008
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483009
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514013483010
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677312
+    m_Localized: "3-2 \xB7 Shadowed Lanes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677313
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677314
+    m_Localized: "3-2 \xB7 Shadowed Lanes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514017677315
+    m_Localized: "Gyeyu Coup \xB7 Detours and archer ambushes\nSurvive 10 min, then
+      defeat the Ambush Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514281918464
+    m_Localized: Office Guard Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514281918465
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514479050752
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514479050753
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988736
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988737
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514671988738
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183040
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183041
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183042
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514676183043
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377344
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377345
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377346
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514680377347
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514684571648
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765952
+    m_Localized: "3-3 \xB7 Government Forecourt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765953
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765954
+    m_Localized: "3-3 \xB7 Government Forecourt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093514688765955
+    m_Localized: "Gyeyu Coup \xB7 Square court and spear ranks\nSurvive 10 min, then
+      defeat the Office Guard Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515062059008
+    m_Localized: Coup Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515062059009
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515259191296
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515259191297
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655232
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655233
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515506655234
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849536
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849537
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849538
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515510849539
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043840
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043841
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043842
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515515043843
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515519238144
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432448
+    m_Localized: "3-4 \xB7 Road to the Palace"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432449
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432450
+    m_Localized: "3-4 \xB7 Road to the Palace"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515523432451
+    m_Localized: "Gyeyu Coup \xB7 Twin lanes and rapid charges\nSurvive 10 min, then
+      defeat the Coup Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515850588160
+    m_Localized: Dawn Defense Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093515850588161
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516106440704
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516106440705
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904640
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904641
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904642
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904643
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904644
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516353904645
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293248
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293249
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293250
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516362293251
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516366487552
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516366487553
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681856
+    m_Localized: "3-5 \xB7 Palace Gate at Dawn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681857
+    m_Localized: 'Bounded arena and sweeping fans
+
+      Buildings block movement
+      and straight projectiles. Use the open routes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681858
+    m_Localized: "3-5 \xB7 Palace Gate at Dawn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681859
+    m_Localized: "Gyeyu Coup \xB7 Bounded arena and sweeping fans\nSurvive 10 min,
+      then defeat the Dawn Defense Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681860
+    m_Localized: Imjin War
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681861
+    m_Localized: The Japanese invasion of 1592 began the Imjin War. Government forces,
+      volunteer armies and the navy resisted the invaders' advance and supply operations.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516370681862
+    m_Localized: 'Resistance on land and naval operations influenced the war. It
+      did not end here: failed peace negotiations were followed by a renewed invasion
+      in 1597.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516613951488
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516613951489
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516853026816
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093516853026817
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517138239488
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517138239489
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517314400256
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517314400257
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517494755328
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517494755329
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517851271168
+    m_Localized: Coastal Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093517851271169
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518023237632
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518023237633
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175616
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175617
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175618
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175619
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175620
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175621
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518216175622
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369920
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369921
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518220369922
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564224
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564225
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564226
+    m_Localized: "4-1 \xB7 Coastal Watch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564227
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564228
+    m_Localized: "4-1 \xB7 Coastal Watch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518224564229
+    m_Localized: "Imjin War \xB7 Coastal camps and spear advances\nSurvive 10 min,
+      then defeat the Coastal Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518480416768
+    m_Localized: Landing Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518480416769
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518660771840
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518660771841
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904128
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904129
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904130
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518857904131
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098432
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098433
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518862098434
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292736
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292737
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292738
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292739
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292740
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292741
+    m_Localized: "4-2 \xB7 Landing Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292742
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292743
+    m_Localized: "4-2 \xB7 Landing Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093518866292744
+    m_Localized: "Imjin War \xB7 Tent lanes and ranged pressure\nSurvive 10 min,
+      then defeat the Landing Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519176671232
+    m_Localized: Advance Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519176671233
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519390580736
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519390580737
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461760
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461761
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519625461762
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656064
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656065
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656066
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656067
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656068
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519629656069
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850368
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850369
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519633850370
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044672
+    m_Localized: "4-3 \xB7 Volunteer Muster"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044673
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044674
+    m_Localized: "4-3 \xB7 Volunteer Muster"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519638044675
+    m_Localized: "Imjin War \xB7 Open muster ground and infantry\nSurvive 10 min,
+      then defeat the Advance Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519931645952
+    m_Localized: Supply Road Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093519931645953
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520132972544
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520132972545
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520338493440
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520338493441
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687744
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687745
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687746
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687747
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520342687748
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882048
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882049
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882050
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882051
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520346882052
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076352
+    m_Localized: "4-4 \xB7 Naval Supply Camp"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076353
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076354
+    m_Localized: "4-4 \xB7 Naval Supply Camp"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520351076355
+    m_Localized: "Imjin War \xB7 Split supply lanes and chargers\nSurvive 10 min,
+      then defeat the Supply Road Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520711786496
+    m_Localized: Invasion Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520711786497
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520892141568
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093520892141569
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521093468160
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521093468161
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662464
+    m_Localized: Approach Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662465
+    m_Localized: Approach Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662466
+    m_Localized: Approach Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662467
+    m_Localized: Ranged Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662468
+    m_Localized: Ranged Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521097662469
+    m_Localized: Ranged Ships
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521101856768
+    m_Localized: Mixed Fleet Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521101856769
+    m_Localized: Mixed Fleet Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051072
+    m_Localized: Mixed Fleet Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051073
+    m_Localized: Mixed Fleet Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051074
+    m_Localized: Waters off Hansan Island
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051075
+    m_Localized: Open channels with islands and reefs; water is navigable, land blocks
+      ships and fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051076
+    m_Localized: "4-5 \xB7 Hansan Naval Battle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051077
+    m_Localized: "Yi Sun-sin \xB7 Panokseon \xB7 all five naval passives Lv3 \u2192
+      Turtle Ship\nSurvive 10 minutes, then sink the flagship"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051078
+    m_Localized: Jeongyu War
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051079
+    m_Localized: In 1597, Japan invaded again after peace negotiations failed. Southern
+      regions suffered heavily while reorganized Joseon forces continued to resist.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521106051080
+    m_Localized: Japanese withdrawal in 1598 ended the war, but its damage endured.
+      This stage is a fictionalized land-survival battle, not a reconstruction of
+      a naval engagement.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521345126400
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521345126401
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521567424512
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521567424513
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521772945408
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521772945409
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521957494784
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093521957494785
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522146238464
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522146238465
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522477588480
+    m_Localized: Invasion Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522477588481
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522699886592
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522699886593
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379008
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379009
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379010
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379011
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379012
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379013
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379014
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522926379015
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767616
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767617
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767618
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522934767619
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961920
+    m_Localized: "5-1 \xB7 Southern Invasion Front"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961921
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961922
+    m_Localized: "5-1 \xB7 Southern Invasion Front"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093522938961923
+    m_Localized: "Jeongyu War \xB7 Ruined crossroads and mobile troops\nSurvive 10
+      min, then defeat the Invasion Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523266117632
+    m_Localized: Ruins Advance Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523266117633
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523480027136
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523480027137
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713856
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713857
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713858
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713859
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713860
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523710713861
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908160
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908161
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908162
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908163
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523714908164
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102464
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102465
+    m_Localized: "5-2 \xB7 Charred Village"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102466
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102467
+    m_Localized: "5-2 \xB7 Charred Village"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093523719102468
+    m_Localized: "Jeongyu War \xB7 Ruined detours and infantry waves\nSurvive 10
+      min, then defeat the Ruins Advance Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524079812608
+    m_Localized: Supply Road Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524079812609
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524293722112
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524293722113
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524545380352
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524545380353
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574656
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574657
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574658
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574659
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574660
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524549574661
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768960
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768961
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768962
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524553768963
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963264
+    m_Localized: "5-3 \xB7 Severed Supply Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963265
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963266
+    m_Localized: "5-3 \xB7 Severed Supply Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524557963267
+    m_Localized: "Jeongyu War \xB7 Square clearing and spear pressure\nSurvive 10
+      min, then defeat the Supply Road Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524868341760
+    m_Localized: Withdrawal Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093524868341761
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525078056960
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525078056961
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577856
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577857
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577858
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577859
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525283577860
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772160
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772161
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772162
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772163
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772164
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525287772165
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966464
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966465
+    m_Localized: "5-4 \xB7 Coastal Regrouping"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966466
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966467
+    m_Localized: "5-4 \xB7 Coastal Regrouping"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525291966468
+    m_Localized: "Jeongyu War \xB7 Split paths and archer crossfire\nSurvive 10 min,
+      then defeat the Withdrawal Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525715591168
+    m_Localized: Rear Guard Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525715591169
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525950472192
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093525950472193
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741824
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741825
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741826
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741827
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741828
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526193741829
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130432
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130433
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130434
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130435
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130436
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130437
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130438
+    m_Localized: "5-5 \xB7 Clash on the Withdrawal Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526202130439
+    m_Localized: 'Bounded arena and radial volleys
+
+      Buildings block movement
+      and straight projectiles. Use the open routes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324736
+    m_Localized: "5-5 \xB7 Clash on the Withdrawal Route"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324737
+    m_Localized: "Jeongyu War \xB7 Bounded arena and radial volleys\nSurvive 10 min,
+      then defeat the Rear Guard Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324738
+    m_Localized: Byeongja Horan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324739
+    m_Localized: The Qing invasion of 1636 began Byeongja Horan. King Injo and his
+      court resisted at Namhansanseong, struggling under siege and supply shortages.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526206324740
+    m_Localized: In 1637, Injo surrendered at Samjeondo. Survival and defeating this
+      boss are local gameplay goals, not a claim that Joseon won the war.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526441205760
+    m_Localized: Infantry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526441205761
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526692864000
+    m_Localized: Spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526692864001
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526889996288
+    m_Localized: Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093526889996289
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527074545664
+    m_Localized: Charger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527074545665
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527322009600
+    m_Localized: Volley Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527322009601
+    m_Localized: "Faction/period-inspired game artwork \xB7 strikes after a visible
+      windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527766605824
+    m_Localized: Outpost Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527766605825
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527976321024
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093527976321025
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481792
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481793
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528152481794
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870400
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870401
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870402
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870403
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870404
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528160870405
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064704
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064705
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528165064706
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259008
+    m_Localized: "6-1 \xB7 Northern Outpost"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259009
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259010
+    m_Localized: "6-1 \xB7 Northern Outpost"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528169259011
+    m_Localized: "Byeongja Horan \xB7 Snowy crossroads and infantry ranks\nSurvive
+      10 min, then defeat the Outpost Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528492220416
+    m_Localized: Pursuit Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528492220417
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528706129920
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528706129921
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528920039424
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528920039425
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233728
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233729
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233730
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233731
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233732
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528924233733
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428032
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428033
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428034
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428035
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428036
+    m_Localized: "6-2 \xB7 Snowbound Road"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428037
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428038
+    m_Localized: "6-2 \xB7 Snowbound Road"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093528928428039
+    m_Localized: "Byeongja Horan \xB7 Snowy detours and chargers\nSurvive 10 min,
+      then defeat the Pursuit Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529255583744
+    m_Localized: Siege Bow Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529255583745
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529469493248
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529469493249
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791360
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791361
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791362
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791363
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529691791364
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985664
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985665
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985666
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985667
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985668
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529695985669
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179968
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179969
+    m_Localized: "6-3 \xB7 Mountain Fortress Outskirts"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179970
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179971
+    m_Localized: "6-3 \xB7 Mountain Fortress Outskirts"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529700179972
+    m_Localized: "Byeongja Horan \xB7 Square clearing and archer pressure\nSurvive
+      10 min, then defeat the Siege Bow Captain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529997975552
+    m_Localized: Siege Vanguard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093529997975553
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530199302144
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530199302145
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211648
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211649
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211650
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211651
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530413211652
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405952
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405953
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405954
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405955
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405956
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530417405957
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530421600256
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794560
+    m_Localized: "6-4 \xB7 Royal Lodge Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794561
+    m_Localized: Distinct battlefield structures, open looping paths and repeating
+      48m terrain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794562
+    m_Localized: "6-4 \xB7 Royal Lodge Approach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530425794563
+    m_Localized: "Byeongja Horan \xB7 Twin lanes and spear ranks\nSurvive 10 min,
+      then defeat the Siege Vanguard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530849419264
+    m_Localized: Siege Commander
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093530849419265
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531134631936
+    m_Localized: Rank Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531134631937
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531432427520
+    m_Localized: Support Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531432427521
+    m_Localized: "Fictional battlefield officer \xB7 attacks follow a visible windup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621824
+    m_Localized: Scouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621825
+    m_Localized: Forming Ranks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621826
+    m_Localized: Ranged Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621827
+    m_Localized: First Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621828
+    m_Localized: Reinforcements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531436621829
+    m_Localized: Mobile Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816128
+    m_Localized: Second Officer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816129
+    m_Localized: Mixed Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816130
+    m_Localized: Full Assault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531440816131
+    m_Localized: Final Resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010432
+    m_Localized: "6-5 \xB7 Mountain Fortress Siege"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010433
+    m_Localized: 'Bounded arena and mixed volleys
+
+      Buildings block movement
+      and straight projectiles. Use the open routes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010434
+    m_Localized: "6-5 \xB7 Mountain Fortress Siege"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010435
+    m_Localized: "Byeongja Horan \xB7 Bounded arena and mixed volleys\nSurvive 10
+      min, then defeat the Siege Commander"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093531445010436
+    m_Localized: Maps, troops, bosses and combat outcomes are fictionalized gameplay,
+      not a historical reconstruction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596171579392
+    m_Localized: Cold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991424
+    m_Localized: Warming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991425
+    m_Localized: Hypothermia risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991426
+    m_Localized: 'Cold builds up in rain and snow.
+
+      Orange dots mark warming
+      torches.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991427
+    m_Localized: "M/B: boss \xB7 orange: torch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4668596309991428
+    m_Localized: Nearest torch {0:0}m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493663428608
+    m_Localized: Yi Sun-sin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493806034944
+    m_Localized: Yi Sun-sin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493814423552
+    m_Localized: Hyeonja Chongtong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704493814423553
+    m_Localized: Damage +10%, pierce +1 ship. Lv1 forward; Lv2 bow+stern; Turtle
+      all four banks.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494145773568
+    m_Localized: Deck Archers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494145773569
+    m_Localized: Three arrows per bank; +1 per rank, seven at Lv5. Lv2 bow+stern;
+      Turtle all four banks.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494506483712
+    m_Localized: Scatter Shot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494506483713
+    m_Localized: 'Each rank: +10% damage and range. Short-range defense.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494846222336
+    m_Localized: Dragon-Mouth Flame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704494846222337
+    m_Localized: Turtle innate Lv1; breathe a 60-degree flame every 5 seconds with
+      or without enemies; 0.8s burst, up to 4 damage ticks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495127240704
+    m_Localized: Hull Reinforcement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495127240705
+    m_Localized: +10% maximum hull HP; repair only the added amount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495437619200
+    m_Localized: Firepower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495437619201
+    m_Localized: +10% naval weapon damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495727026176
+    m_Localized: Reload
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704495727026177
+    m_Localized: +10% naval attack rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496016433152
+    m_Localized: Rowing Proficiency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496016433153
+    m_Localized: +5% sailing speed; no horse evolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496255508480
+    m_Localized: Range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496255508481
+    m_Localized: +10% naval weapon range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496637190144
+    m_Localized: Japanese Small Archer Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496637190145
+    m_Localized: 'Early arrow fire: range 11m, windup .45s, cooldown 2.2s.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496901431296
+    m_Localized: Japanese Medium Approach Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704496901431297
+    m_Localized: Japanese Medium Approach Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497148895232
+    m_Localized: Japanese Archer Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497148895233
+    m_Localized: Japanese Archer Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497404747776
+    m_Localized: Japanese Musket Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497404747777
+    m_Localized: Japanese Musket Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497656406016
+    m_Localized: Japanese Assault Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497656406017
+    m_Localized: Japanese Assault Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497912258560
+    m_Localized: Vanguard Command Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704497912258561
+    m_Localized: Vanguard Command Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498151333888
+    m_Localized: Reinforcement Command Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498151333889
+    m_Localized: Reinforcement Command Ship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498415575040
+    m_Localized: Japanese Fleet Flagship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498415575041
+    m_Localized: Japanese Fleet Flagship
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256704
+    m_Localized: Yi Sun-sin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256705
+    m_Localized: In 1592, Yi Sun-sin's Joseon fleet faced Japanese ships off Hansan.
+      Sail the Panokseon, secure open channels and sink the enemy flagship.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256706
+    m_Localized: 'Move: arrows / WASD / gamepad; automatic attacks.
+
+      Start
+      with Chongtong, Deck Archers and Scatter Shot at Lv1.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256707
+    m_Localized: "All five naval passives Lv3+ \u2192 Turtle Ship refit\nCommand
+      ships at 3/6 min; flagship at 10 min"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256708
+    m_Localized: Repeating seas, ship evolution and mouth flame are fictional gameplay,
+      not a historical reconstruction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4704498797256709
+    m_Localized: Set sail (Enter / A)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675417387008
+    m_Localized: "Lv30 test \xB7 all characters/weapons \xB7 no account bonuses or
+      saved rewards"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073728
+    m_Localized: Lv30 land weapon test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073729
+    m_Localized: Lv30 test stage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073730
+    m_Localized: "Weapon trial · No account bonuses or rewards"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073731
+    m_Localized: +1 upgrade choice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073732
+    m_Localized: Restart from Lv30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073733
+    m_Localized: "Test ended \xB7 currency, collections and progress are not saved"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073734
+    m_Localized: Test stage data is missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073735
+    m_Localized: "Training phase {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5083675648073736
+    m_Localized: Lv30 weapon / balance test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219256803328
+    m_Localized: "Test revival \xB7 once for free\nNo account currency is used"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603968
+    m_Localized: Free test revival (Enter/A)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603969
+    m_Localized: "14,002 XP \xB7 29 upgrade choices \xB7 10-minute mixed-troop test"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603970
+    m_Localized: Weapon / balance training ground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085219403603971
+    m_Localized: "Open repeating field \xB7 no weather effects"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844707221504
+    m_Localized: Lv30 naval weapon test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844820467712
+    m_Localized: Choose the land or naval test below
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5085844820467713
+    m_Localized: Lv30 naval weapon / balance test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094206446510080
+    m_Localized: "Refitting to Turtle Ship\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094206534590464
+    m_Localized: "Preparing upgrade choices\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890978982928384
+    m_Localized: Gonryongpo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980288
+    m_Localized: "Faint dragon aura \xB7 +10% damage/radius per rank \xB7 Gonryongpo
+      Lv5 + Defense Lv3 -> Royal Dignity"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980289
+    m_Localized: Royal Dignity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980290
+    m_Localized: "Full-range dragon aura \xB7 slightly repels nearby enemies every
+      4 seconds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980291
+    m_Localized: Royal Dignity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5890979091980292
+    m_Localized: "Gonryongpo Lv5 + Defense Lv3 \xB7 Royal Dignity \xB7 periodic slight
+      repulsion"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023731064832
+    m_Localized: Acquired in {0}/{1} runs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562304
+    m_Localized: Unlock its character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562305
+    m_Localized: "Unlock the {0} to add this weapon to the collection."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6967023806562306
+    m_Localized: "Weapon collected: {0} \xB7 bonus applies from the next run"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745623669030912
+    m_Localized: Mapae
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745623778082816
+    m_Localized: "Projectile speed +10% \xB7 unchanged reach"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624012963840
+    m_Localized: Bonghwang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624012963841
+    m_Localized: "+1 revival \xB7 50% HP \xB7 2s immunity"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624268816384
+    m_Localized: Herbal Packet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624268816385
+    m_Localized: +0.2 HP/s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624562417664
+    m_Localized: Singijeon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624562417665
+    m_Localized: Provisional Singijeon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624818270208
+    m_Localized: Hwacha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745624818270209
+    m_Localized: "3 rocket arrows \xB7 larger explosions"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625048956928
+    m_Localized: Royal Seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625048956929
+    m_Localized: Provisional Royal Seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625334169600
+    m_Localized: Royal Decree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745625334169601
+    m_Localized: Provisional Royal Decree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626089144320
+    m_Localized: Hwacha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626089144321
+    m_Localized: Singijeon Lv5 + Mapae Lv3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626487603200
+    m_Localized: "\uC655\uBA85"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745626487603201
+    m_Localized: "\uC5B4\uBCF4 Lv5 + \uD589\uC6B4 Lv3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745631344607232
+    m_Localized: Projectile speed
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

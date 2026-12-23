@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6bc5b46696c06145baa438117cc6801, type: 3}
+  m_Name: Stage_Naval_Lv30
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.PrototypeStageData
+  id: stage.test.balance.naval
+  nameLocalizationKey: stage.test.balance.naval.name
+  descriptionLocalizationKey: stage.test.balance.naval.description
+  character: {fileID: 11400000, guid: 0b78b5ce904edf54398a163e2ddef10a, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 1d83068d03595534c88dadc01443efed, type: 2}
+  weaponPool:
+  - {fileID: 11400000, guid: 1d83068d03595534c88dadc01443efed, type: 2}
+  - {fileID: 11400000, guid: cc3020b0cb66cf5488b3a45c70a84699, type: 2}
+  - {fileID: 11400000, guid: 2ab525df9a491834fa63eeeee9c65541, type: 2}
+  infantry: {fileID: 11400000, guid: 7a4ae2cb7a8059948acb6ec6212c31b0, type: 2}
+  enemyPool:
+  - {fileID: 11400000, guid: 7a4ae2cb7a8059948acb6ec6212c31b0, type: 2}
+  - {fileID: 11400000, guid: b7fcb48098ee31341a3b0652260cec47, type: 2}
+  - {fileID: 11400000, guid: aa7a333b63167b84db27c25d0d44d460, type: 2}
+  - {fileID: 11400000, guid: d09592fa48bf12240870cbaee2ec158d, type: 2}
+  - {fileID: 11400000, guid: bb8ffccb9817cbb40aa4069780c3acc7, type: 2}
+  experienceCurve: {fileID: 11400000, guid: b2ec466c115ddf34c95994603d1291d3, type: 2}
+  passivePool:
+  - {fileID: 11400000, guid: 418c04b005c1c3f45912b65a75c36b46, type: 2}
+  - {fileID: 11400000, guid: d1a089234171c7a4a801fc91d405f000, type: 2}
+  - {fileID: 11400000, guid: 365330e61b6bc994f8348947e3914aee, type: 2}
+  - {fileID: 11400000, guid: 885a058bfe4b6b844a7255c6cfcb9bb5, type: 2}
+  - {fileID: 11400000, guid: 1d6ce6bd75391c14aa90f922b2cc31f2, type: 2}
+  evolutionPool: []
+  wave: {fileID: 11400000, guid: 3128e40da89ede149888c96faab39863, type: 2}
+  environment: {fileID: 11400000, guid: bc7778817a209024ba58030a438aa580, type: 2}
+  chapterBossReward: 0
+  representativeCollectibleId: 
+  historicalScenario: {fileID: 0}
+  navalStage: 1
+  shipInnateWeapon: {fileID: 11400000, guid: 7c3fd4f10a74c6e4e8b7868731f1fb3d, type: 2}
+  balanceTestStage: 1
+  startingLevel: 30

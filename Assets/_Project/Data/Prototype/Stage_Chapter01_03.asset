@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6bc5b46696c06145baa438117cc6801, type: 3}
+  m_Name: Stage_CombatSandbox
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.PrototypeStageData
+  id: stage.chapter01.03
+  nameLocalizationKey: stage.chapter01.03.name
+  descriptionLocalizationKey: stage.chapter01.03.description
+  character: {fileID: 11400000, guid: e654eade68ef6374c97bbcc92b34cafc, type: 2}
+  startingWeapon: {fileID: 11400000, guid: ba13afa179c70f642aaa911877cd5713, type: 2}
+  weaponPool:
+  - {fileID: 11400000, guid: dddd3ee256193434884751a44120386d, type: 2}
+  - {fileID: 11400000, guid: 6b89b85867aa88e4587239efa4d2f17e, type: 2}
+  - {fileID: 11400000, guid: 97c99245fb9be88438e04f7c87561c0e, type: 2}
+  - {fileID: 11400000, guid: 7c1976f89a666b14e8d286b09d39c389, type: 2}
+  - {fileID: 11400000, guid: 175a4274b6024d5418b757ab5d2f5530, type: 2}
+  - {fileID: 11400000, guid: 2ba524cc26d97b546b2c632e11188bf5, type: 2}
+  - {fileID: 11400000, guid: 3d9c23dafe5a8c1419958eab5f3a814b, type: 2}
+  - {fileID: 11400000, guid: 25cb987ad907a6944a2a1d6aa74e7f0c, type: 2}
+  - {fileID: 11400000, guid: e4b999689c8b2a746b02839d3f1e568a, type: 2}
+  - {fileID: 11400000, guid: 745495f8953634c4d84830b5025ce21d, type: 2}
+  infantry: {fileID: 11400000, guid: 9723af3a406076b40b4ee6857ffe5a46, type: 2}
+  enemyPool:
+  - {fileID: 11400000, guid: 9723af3a406076b40b4ee6857ffe5a46, type: 2}
+  - {fileID: 11400000, guid: 8b3b81b873a4e0a47b4439a45aeb818f, type: 2}
+  - {fileID: 11400000, guid: 271507e3908ba704da99a5533db90440, type: 2}
+  - {fileID: 11400000, guid: 1a5509621a34c8148b3e7aec7f02f57b, type: 2}
+  - {fileID: 11400000, guid: 30f5f9bd594446b4085753f7af55bcf7, type: 2}
+  experienceCurve: {fileID: 11400000, guid: 58087abfcf0019149a28bcf6391ec19c, type: 2}
+  passivePool:
+  - {fileID: 11400000, guid: 4793c9e635ff85b428ea3fc7963dd6bb, type: 2}
+  - {fileID: 11400000, guid: 47506f7cc3a05264d90699c13b4d99c8, type: 2}
+  - {fileID: 11400000, guid: 13db1a02ca25a1a4f90337ddcaf491d7, type: 2}
+  - {fileID: 11400000, guid: 6f4fbafcc9434574ba9960644fa0459d, type: 2}
+  - {fileID: 11400000, guid: ed163729014d91e4e82db55300103cec, type: 2}
+  - {fileID: 11400000, guid: cb20efb7e7d66834cab3e3d459ca9883, type: 2}
+  - {fileID: 11400000, guid: 8519cf731dcbae6469d088b4b77004d5, type: 2}
+  - {fileID: 11400000, guid: d5e1c197609297c4598b33abcb4d0bb3, type: 2}
+  - {fileID: 11400000, guid: 2e5ba2ede0aa35f4e869f211e743a6e5, type: 2}
+  - {fileID: 11400000, guid: 3fd56c2151edabb4094e2ed4ebe03243, type: 2}
+  - {fileID: 11400000, guid: 5dac68ceb28336d4b945fce7ccfd0331, type: 2}
+  - {fileID: 11400000, guid: 95f5285bdbb29c840bd2d745a9f84807, type: 2}
+  - {fileID: 11400000, guid: 546c3c62a98e55245986a8e5f893df94, type: 2}
+  - {fileID: 11400000, guid: 0c0ea9b4f4137ec42a7c82b701982591, type: 2}
+  evolutionPool:
+  - {fileID: 11400000, guid: dd4dd6543566dbc46bedde20e793da39, type: 2}
+  - {fileID: 11400000, guid: 245f7a37f433673478beabbfdab90d87, type: 2}
+  - {fileID: 11400000, guid: 684c1ce8aaa599745a45db3bc9ec9035, type: 2}
+  - {fileID: 11400000, guid: 69d60d6dfb05dd04191d6ae5072d940c, type: 2}
+  - {fileID: 11400000, guid: e625d6a622155ca49ac69f951125ddbd, type: 2}
+  - {fileID: 11400000, guid: 519462348e18cc5449766e272af043ce, type: 2}
+  - {fileID: 11400000, guid: 13f570e260b87cb4c837b1829778611e, type: 2}
+  - {fileID: 11400000, guid: a78d0b1d4753eb1488759324f10cc16f, type: 2}
+  - {fileID: 11400000, guid: faebfb52797c6f9418c479a007d381e3, type: 2}
+  - {fileID: 11400000, guid: 89002b2d79c1d794ba51315f6b826a06, type: 2}
+  - {fileID: 11400000, guid: 0daa308e2c5dfbd4c81198290703a9c7, type: 2}
+  - {fileID: 11400000, guid: 2a2036e16bd15d04588fc980f9412b48, type: 2}
+  - {fileID: 11400000, guid: 36875115434999645a666c45fa0a3956, type: 2}
+  wave: {fileID: 11400000, guid: 03a0a735173cb09428853b9c8d92684a, type: 2}
+  environment: {fileID: 11400000, guid: 64e76071c564d674cb32d19f9d95ea45, type: 2}
+  chapterBossReward: 0
+  representativeCollectibleId: 
+  historicalScenario: {fileID: 0}
+  navalStage: 0
+  shipInnateWeapon: {fileID: 0}
+  balanceTestStage: 0
+  startingLevel: 1

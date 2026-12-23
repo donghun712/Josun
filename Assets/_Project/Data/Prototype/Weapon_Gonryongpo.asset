@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_Gonryongpo
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.gonryongpo
+  nameLocalizationKey: weapon.gonryongpo.name
+  descriptionLocalizationKey: weapon.gonryongpo.description
+  damage: 5
+  cooldown: 1
+  range: 1.1
+  arcDegrees: 90
+  maxLevel: 5
+  levelUpEffect: 0
+  levelUpEffectValue: 0.1
+  debugDisplayName: "\uACE4\uB8E1\uD3EC"
+  debugLevelUpDescription: "\uC740\uC740\uD55C \uC6A9 \uBB38\uC591\uC758 \uCD94\uC885\uD615
+    \uD53C\uD574 \uC624\uB77C \xB7 \uAC15\uD654\uB9C8\uB2E4 \uD53C\uD574\xB7\uBC18\uACBD
+    +10% (\uD569\uC0B0) \xB7 \uACE4\uB8E1\uD3EC Lv5 + \uBC29\uC5B4\uB825 Lv3\uC5D0\uC11C
+    \uC655\uC758 \uC704\uC5C4 \uC9C4\uD654"
+  behaviour: 12
+  secondarySize: 0.65
+  projectileSpeed: 9
+  projectileLifetime: 2
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 3
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

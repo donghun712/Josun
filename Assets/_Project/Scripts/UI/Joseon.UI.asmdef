@@ -1,0 +1,19 @@
+{
+  "name": "Joseon.UI",
+  "rootNamespace": "Joseon.UI",
+  "references": [
+    "Joseon.Core",
+    "Joseon.Gameplay",
+    "Joseon.Meta"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

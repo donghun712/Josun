@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_fire
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.fire
+  nameLocalizationKey: evolution.fire.name
+  descriptionLocalizationKey: evolution.fire.description
+  sourceWeapon: {fileID: 11400000, guid: 175a4274b6024d5418b757ab5d2f5530, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: 5dac68ceb28336d4b945fce7ccfd0331, type: 2}
+  requiredPassiveLevel: 3
+  additionalRequiredPassive: {fileID: 0}
+  additionalRequiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: bca8eddcd210cb047b17f15dac9c4d67, type: 2}
+  debugDisplayName: "\uB9C8\uB298"
+  debugDescription: "\uD654\uC5FC \uC9C0\uB300 Lv5 + \uC9C0\uC18D\uC2DC\uAC04 Lv3
+    \xB7 \uC5F0\uD55C \uBCF4\uB77C\uC0C9 \uB3C5 \uC9C0\uB300\uB85C \uC9C4\uD654"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

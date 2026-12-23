@@ -1,0 +1,401 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &399625732
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 399625736}
+  - component: {fileID: 399625735}
+  - component: {fileID: 399625734}
+  - component: {fileID: 399625733}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!81 &399625733
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399625732}
+  m_Enabled: 1
+--- !u!114 &399625734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399625732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0766f75ee278bd4f8cc30f4cc8cb7b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.CameraFollow2D
+--- !u!20 &399625735
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399625732}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.055, g: 0.07, b: 0.08, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 6.5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &399625736
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399625732}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &865424355
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 865424364}
+  - component: {fileID: 865424363}
+  - component: {fileID: 865424362}
+  - component: {fileID: 865424361}
+  - component: {fileID: 865424360}
+  - component: {fileID: 865424359}
+  - component: {fileID: 865424358}
+  - component: {fileID: 865424357}
+  - component: {fileID: 865424356}
+  m_Layer: 0
+  m_Name: Combat Prototype
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &865424356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 223dda4120dbf9b49beb980c4c594b5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeAmbientAudio
+--- !u!114 &865424357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 921cb55115a311842b23c378a540390b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeFeedbackController
+--- !u!114 &865424358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2baf53330d4354b9a2df6cfb0832d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeStageCinematics
+--- !u!114 &865424359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cffcc1c0c7fa1114dacabbb3473f33c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeArenaPresentation
+--- !u!114 &865424360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb6da61f26405e4088866e286c250ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeTutorialGuide
+--- !u!114 &865424361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28680186ac568e54d92cb021e9175a7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.PrototypeRunTelemetry
+--- !u!114 &865424362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd81b8605e8af134ebc2992e0a5a9398, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.CombatPrototypeHud
+--- !u!114 &865424363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b95c6579f9c886745b5fac62e8a509bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Prototype.CombatPrototypeController
+  stageData: {fileID: 11400000, guid: 6555f27d39c99dd409d0c2b7e956c354, type: 2}
+  stageOptions:
+  - {fileID: 11400000, guid: 6555f27d39c99dd409d0c2b7e956c354, type: 2}
+  - {fileID: 11400000, guid: b4e1f5a012ad24c439a43eca1187b953, type: 2}
+  - {fileID: 11400000, guid: a1be73bb5ce29754387b6fdff9bf4e2b, type: 2}
+  - {fileID: 11400000, guid: 6d368416676418d4e9c619e8a629b487, type: 2}
+  - {fileID: 11400000, guid: 25b863de9de3c7f4895f1dadd2fe09ae, type: 2}
+  - {fileID: 11400000, guid: 9910301cac9c63b47aa8b8cafa3008d4, type: 2}
+  - {fileID: 11400000, guid: 6d01bc004bdfadf4e8aa66109dbaf972, type: 2}
+  - {fileID: 11400000, guid: 40ac4d0e833c69846acc5df52f4e6179, type: 2}
+  - {fileID: 11400000, guid: 5f9c1aaeb5060274a8422a66e4b39b41, type: 2}
+  - {fileID: 11400000, guid: e6778cfcf91e8f54a8e2bbc304106c5b, type: 2}
+  - {fileID: 11400000, guid: 28b9fb737ba84884185f4418c00ee39d, type: 2}
+  - {fileID: 11400000, guid: def6168601ddf2b478724464030d3b10, type: 2}
+  - {fileID: 11400000, guid: b6120f75128821945ac4d021f692ccbb, type: 2}
+  - {fileID: 11400000, guid: 301b9fa5825bd764892931584b80128b, type: 2}
+  - {fileID: 11400000, guid: 8d4d12475058e2c42bd0a8fbdf24e60a, type: 2}
+  - {fileID: 11400000, guid: c635001e8e5c20c4c999fcf4dcae3295, type: 2}
+  - {fileID: 11400000, guid: f98742a58fa1974458994b5cd0c31946, type: 2}
+  - {fileID: 11400000, guid: c9f299ab95f61f74e9d112b375b9caed, type: 2}
+  - {fileID: 11400000, guid: 8a2ff126f6531a8488f15cc18bafd276, type: 2}
+  - {fileID: 11400000, guid: 1604c6ce8b6089b4185382960918a033, type: 2}
+  - {fileID: 11400000, guid: 5d94dbbc76aa9554786e6796e87b9cc9, type: 2}
+  - {fileID: 11400000, guid: 682e7d64a51ae2f4facff5937b188b23, type: 2}
+  - {fileID: 11400000, guid: 840793976741d2949bddb7f3b52ec847, type: 2}
+  - {fileID: 11400000, guid: 3ed9ff042ad9c3f4dbed24a2cab8366e, type: 2}
+  - {fileID: 11400000, guid: 51fd695846dc32a418d88ee38743a150, type: 2}
+  - {fileID: 11400000, guid: e1274274944c1f6468279b5b3b54fece, type: 2}
+  - {fileID: 11400000, guid: 0303ea0eca8ad3643a9313dbd902d688, type: 2}
+  - {fileID: 11400000, guid: 7d2086b4de6397e488dd4f05e32c07ba, type: 2}
+  - {fileID: 11400000, guid: d554fe0297861ae4caa0e02d05a67b35, type: 2}
+  - {fileID: 11400000, guid: 0f2d54a32011f834ca8889b68d75a69d, type: 2}
+  - {fileID: 11400000, guid: f8dd72c4d2c5a954a9398516e3bb2e41, type: 2}
+  - {fileID: 11400000, guid: 83f4f830871bfb34ca673b3148190531, type: 2}
+--- !u!4 &865424364
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865424355}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 399625736}
+  - {fileID: 865424364}

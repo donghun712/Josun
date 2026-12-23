@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_KingsAura
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.gonryongpo.evolved
+  nameLocalizationKey: weapon.gonryongpo.evolved.name
+  descriptionLocalizationKey: weapon.gonryongpo.evolved.description
+  damage: 10
+  cooldown: 0.9
+  range: 1.9
+  arcDegrees: 90
+  maxLevel: 1
+  levelUpEffect: 0
+  levelUpEffectValue: 0
+  debugDisplayName: "\uC655\uC758 \uC704\uC5C4"
+  debugLevelUpDescription: "\uBC94\uC704 \uC804\uCCB4\uC5D0 \uC6A9 \uBB38\uC591\uC774
+    \uD3BC\uCCD0\uC9C0\uB294 \uCD94\uC885\uD615 \uD53C\uD574 \uC624\uB77C \xB7 4\uCD08\uB9C8\uB2E4
+    \uBC94\uC704 \uB0B4 \uC801\uC744 \uC57D\uD558\uAC8C \uBC00\uC5B4\uB0C4"
+  behaviour: 12
+  secondarySize: 0.65
+  projectileSpeed: 9
+  projectileLifetime: 2
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 3
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12

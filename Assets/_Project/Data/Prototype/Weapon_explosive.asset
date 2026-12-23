@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_explosive
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.explosive
+  nameLocalizationKey: weapon.explosive.name
+  descriptionLocalizationKey: weapon.explosive.description
+  damage: 45
+  cooldown: 2.6
+  range: 4
+  arcDegrees: 36
+  maxLevel: 5
+  levelUpEffect: 0
+  levelUpEffectValue: 0.1
+  debugDisplayName: "\uBE44\uACA9\uC9C4\uCC9C\uB8B0"
+  debugLevelUpDescription: "\uAC15\uD654\uB9C8\uB2E4 \uD53C\uD574\uB7C9\xB7\uBC94\uC704
+    +10% (\uD569\uC0B0)"
+  behaviour: 6
+  secondarySize: 1.6
+  projectileSpeed: 8
+  projectileLifetime: 2
+  projectileCount: 3
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 0.18
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  fireTrailDamage: 12

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "scope": "Shared presentation for existing playable actors, faction enemies, held equipment, scenery, historical UI icons and all stage themes",
+  "world": {
+    "scale": "Foot player body 1.15 world units; ordinary land enemy 1.0; mounted body follows existing 1.4 ratio. Ship projections retain normalized hull area and no oars.",
+    "sampling": "Point-sampled original sprite atlases; retain source alpha and authored pixel layout for cosmetic skins. Do not pixel-snap the camera or actor roots; this would reintroduce movement stepping.",
+    "actorGrade": "Presentation/Style: saturation 0.90, contrast 1.035, brightness 1.045, subtle source-pixel inner ink 0.16",
+    "sceneryGrade": "Presentation/Style: saturation 0.86, contrast 1.025, brightness 1.02; quiet continuous world shading on terrain",
+    "light": "Neutral ambient actor lighting and low soft ground contact shadows; warm light belongs to existing torch sources",
+    "depth": "Terrain -> contact shadows/marks -> ground damage fields -> depth-sorted buildings/actors -> travelling weapons -> hostile warnings -> small player position ring -> damage numbers/HUD"
+  },
+  "motion": {
+    "feet": "Pose contact measurements plus bounded boot interpolation; mirrored deformation follows mirrored feet. Upper-body/held-weapon anchor offsets are applied once.",
+    "limits": "Contact correction <= 5.5% of body height, boot interpolation <= 6%; no actor-root, collision, range, attack-commit timing or progression edits",
+    "templates": "Existing foot/mounted/ship and weapon templates remain authoritative; skin atlas swaps keep the same pose layout and alpha/metrics contract"
+  },
+  "ui": {
+    "palette": "Ink green/black, warm paper text, restrained brass; blue evolution and green passive accents remain distinguishable",
+    "cards": "Name, actual initial stats for new weapons or before/after stats for owned upgrades, recommended evolution passive names. Passive cards contain numerical change only.",
+    "icons": "Measured alpha bounds with a 3.5% guard margin; preserve complete silhouettes and correct aspect ratio, no raster edits",
+    "hud": "Larger item art, compact level labels and five-or-fewer rank ticks; collected/evolved state remains in the tooltip"
+  },
+  "readability": {
+    "decorativeLimits": "48 flame sprites and 72 area particles near the camera, half on reduced-effects mode. Damage, outlines, projectile bodies and hostile telegraphs are excluded from culling.",
+    "groundFields": "Transparent centers, persistent boundaries, behind actors. Explosion rings and streaks remain visually distinct from fire and pale purple garlic fields.",
+    "response": "Short bounded hit tint, dedicated player-hit cue, very small cannon impulse; reduced-effects option disables the impulse"
+  },
+  "historicalFidelity": "All existing Korean references and KoreanVisualReview.json remain authoritative. This pass adds no new cultural ornament, invented writing or costume/weapon silhouettes. Enemy factions keep their approved distinct clothing.",
+  "audio": "71 CC0-derived authored clips: 26 combat cues with two variants, 15 movement clips, four environmental loops. Shared imported clips, bounded combat mixer, reserved warning voices, independent quiet environment sources; existing stage BGM preserved.",
+  "performance": "Default 60 fps pacing; explicit development-only stress mode runs uncapped with a unique isolated save, 20 s warmup and 60 s real combat samples for 160 land enemies / 56 ships. Report frame distribution, CPU/GPU availability, allocation, memory, geometry and errors. Baseline is controlled same-build presentation, not a claim about an old executable."
+}

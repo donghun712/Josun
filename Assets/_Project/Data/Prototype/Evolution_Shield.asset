@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee9d2381d57b43a4d8b85b76bfb96c41, type: 3}
+  m_Name: Evolution_Shield
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponEvolutionData
+  id: evolution.shield
+  nameLocalizationKey: evolution.shield.name
+  descriptionLocalizationKey: evolution.shield.description
+  sourceWeapon: {fileID: 11400000, guid: 3d9c23dafe5a8c1419958eab5f3a814b, type: 2}
+  requiredWeaponLevel: 5
+  requiredPassive: {fileID: 11400000, guid: cb20efb7e7d66834cab3e3d459ca9883, type: 2}
+  requiredPassiveLevel: 3
+  additionalRequiredPassive: {fileID: 0}
+  additionalRequiredPassiveLevel: 3
+  evolvedWeapon: {fileID: 11400000, guid: a46547097ae642f4193047a7193f0c89, type: 2}
+  debugDisplayName: "\uB3C4\uAE68\uBE44 \uBC29\uD328"
+  debugDescription: "\uBC29\uD328 Lv5 + \uBC29\uC5B4\uB825 Lv3 \xB7 \uC9C4\uD654
+    \uC120\uD0DD \uC2DC \uB3C4\uAE68\uBE44 \uBC29\uD328 \xB7 \uD30C\uAD34 \uC2DC
+    \uC791\uC740 \uC8FC\uBCC0 \uB109\uBC31"
+  consumedWeapon: {fileID: 0}
+  requiredConsumedWeaponLevel: 3

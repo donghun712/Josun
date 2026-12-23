@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b19850b0bf2b8d043bb4d8d90e1b0b32, type: 3}
+  m_Name: Passive_Firepower
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.PassiveData
+  id: passive.naval.firepower
+  nameLocalizationKey: passive.naval.firepower.name
+  descriptionLocalizationKey: passive.naval.firepower.description
+  maxLevel: 5
+  effect: 0
+  effectValue: 0.1
+  debugDisplayName: "\uD654\uB825"
+  debugDescription: "\uD574\uC0C1 \uBB34\uC7A5 \uD53C\uD574 +10%"

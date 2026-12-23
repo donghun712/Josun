@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e24f18168305b488a8764e6051260b, type: 3}
+  m_Name: Weapon_RoyalDecree
+  m_EditorClassIdentifier: Joseon.Gameplay::Joseon.Gameplay.Data.WeaponData
+  id: weapon.eobo.evolved
+  nameLocalizationKey: weapon.eobo.evolved.name
+  descriptionLocalizationKey: weapon.eobo.evolved.description
+  damage: 40
+  cooldown: 2.8
+  range: 5.5
+  arcDegrees: 90
+  maxLevel: 1
+  levelUpEffect: 0
+  levelUpEffectValue: 0
+  debugDisplayName: "\uC655\uBA85"
+  debugLevelUpDescription: "\uC778\uC7A5 \uBC94\uC704 \uD655\uB300 \xB7 45% \uB454\uD654
+    2\uCD08 \xB7 \uBCF4\uC2A4 \uB454\uD654 15%"
+  behaviour: 14
+  secondarySize: 1.8
+  projectileSpeed: 8
+  projectileLifetime: 2
+  projectileCount: 1
+  orbitRings: 1
+  orbitSpeed: 2.4
+  effectDuration: 2
+  tickInterval: 0.5
+  activationDelay: 0.75
+  cancelsEnemyProjectiles: 0
+  penetrationTargetCount: 1
+  knockbackDistance: 0
+  leavesFireTrail: 0
+  piercesToMaximumRange: 0
+  fireTrailDamage: 12
