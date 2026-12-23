@@ -1,0 +1,265 @@
+{
+    "schemaVersion": 1,
+    "entries": [
+        {
+            "id": "weapon.sword",
+            "nameLocalizationKey": "weapon.sword.name",
+            "fallbackName": "환도",
+            "iconId": "weapon.sword",
+            "isEvolved": false,
+            "bonusKinds": [
+                0,
+                4
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_power",
+                "passive.luck"
+            ]
+        },
+        {
+            "id": "weapon.spear",
+            "nameLocalizationKey": "weapon.spear.name",
+            "fallbackName": "창",
+            "iconId": "weapon.spear",
+            "isEvolved": false,
+            "bonusKinds": [
+                7
+            ],
+            "relatedPassiveIds": [
+                "passive.area"
+            ]
+        },
+        {
+            "id": "weapon.bow",
+            "nameLocalizationKey": "weapon.bow.name",
+            "fallbackName": "활",
+            "iconId": "weapon.bow",
+            "isEvolved": false,
+            "bonusKinds": [
+                6
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_speed"
+            ]
+        },
+        {
+            "id": "weapon.matchlock",
+            "nameLocalizationKey": "weapon.matchlock.name",
+            "fallbackName": "조총",
+            "iconId": "weapon.matchlock",
+            "isEvolved": false,
+            "bonusKinds": [
+                2
+            ],
+            "relatedPassiveIds": [
+                "passive.move_speed"
+            ]
+        },
+        {
+            "id": "weapon.coins",
+            "nameLocalizationKey": "weapon.coins.name",
+            "fallbackName": "도깨비불",
+            "iconId": "weapon.coins",
+            "isEvolved": false,
+            "bonusKinds": [
+                5
+            ],
+            "relatedPassiveIds": [
+                "passive.experience_gain"
+            ]
+        },
+        {
+            "id": "weapon.fire",
+            "nameLocalizationKey": "weapon.fire.name",
+            "fallbackName": "화염 지대",
+            "iconId": "weapon.fire",
+            "isEvolved": false,
+            "bonusKinds": [
+                8
+            ],
+            "relatedPassiveIds": [
+                "passive.duration"
+            ]
+        },
+        {
+            "id": "weapon.explosive",
+            "nameLocalizationKey": "weapon.explosive.name",
+            "fallbackName": "비격진천뢰",
+            "iconId": "weapon.explosive",
+            "isEvolved": false,
+            "bonusKinds": [
+                0
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_power"
+            ]
+        },
+        {
+            "id": "weapon.shield",
+            "nameLocalizationKey": "weapon.shield.name",
+            "fallbackName": "방패",
+            "iconId": "weapon.shield",
+            "isEvolved": false,
+            "bonusKinds": [
+                3
+            ],
+            "relatedPassiveIds": [
+                "passive.defense"
+            ]
+        },
+        {
+            "id": "weapon.sword.evolved",
+            "nameLocalizationKey": "weapon.sword.evolved.name",
+            "fallbackName": "진화 사인검",
+            "iconId": "weapon.sword.saingeom",
+            "isEvolved": true,
+            "bonusKinds": [
+                0,
+                4
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_power",
+                "passive.luck"
+            ]
+        },
+        {
+            "id": "weapon.sword.long",
+            "nameLocalizationKey": "weapon.sword.long.name",
+            "fallbackName": "쌍룡검",
+            "iconId": "weapon.sword.long",
+            "isEvolved": true,
+            "bonusKinds": [
+                0
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_power"
+            ]
+        },
+        {
+            "id": "weapon.spear.evolved",
+            "nameLocalizationKey": "weapon.spear.evolved.name",
+            "fallbackName": "진화 창",
+            "iconId": "weapon.spear.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                7
+            ],
+            "relatedPassiveIds": [
+                "passive.area"
+            ]
+        },
+        {
+            "id": "weapon.bow.evolved",
+            "nameLocalizationKey": "weapon.bow.evolved.name",
+            "fallbackName": "각궁",
+            "iconId": "weapon.bow.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                6
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_speed"
+            ]
+        },
+        {
+            "id": "weapon.jujakung",
+            "nameLocalizationKey": "weapon.jujakung.name",
+            "fallbackName": "주작궁",
+            "iconId": "weapon.jujakung",
+            "isEvolved": true,
+            "bonusKinds": [
+                6
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_speed"
+            ]
+        },
+        {
+            "id": "weapon.matchlock.evolved",
+            "nameLocalizationKey": "weapon.matchlock.evolved.name",
+            "fallbackName": "진화 조총",
+            "iconId": "weapon.matchlock.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                2
+            ],
+            "relatedPassiveIds": [
+                "passive.move_speed"
+            ]
+        },
+        {
+            "id": "weapon.coins.evolved",
+            "nameLocalizationKey": "weapon.coins.evolved.name",
+            "fallbackName": "진화 도깨비불",
+            "iconId": "weapon.coins.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                5
+            ],
+            "relatedPassiveIds": [
+                "passive.experience_gain"
+            ]
+        },
+        {
+            "id": "weapon.fire.evolved",
+            "nameLocalizationKey": "weapon.fire.evolved.name",
+            "fallbackName": "마늘",
+            "iconId": "weapon.fire.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                8
+            ],
+            "relatedPassiveIds": [
+                "passive.duration"
+            ]
+        },
+        {
+            "id": "weapon.explosive.evolved",
+            "nameLocalizationKey": "weapon.explosive.evolved.name",
+            "fallbackName": "진화 비격진천뢰",
+            "iconId": "weapon.explosive.evolved",
+            "isEvolved": true,
+            "bonusKinds": [
+                0
+            ],
+            "relatedPassiveIds": [
+                "passive.attack_power"
+            ]
+        },
+        {
+            "id": "weapon.shield.evolved",
+            "nameLocalizationKey": "weapon.shield.evolved.name",
+            "fallbackName": "도깨비 방패",
+            "iconId": "weapon.shield.dokkaebi",
+            "isEvolved": true,
+            "bonusKinds": [
+                3
+            ],
+            "relatedPassiveIds": [
+                "passive.defense"
+            ]
+        },
+        {
+            "id": "weapon.gonryongpo",
+            "nameLocalizationKey": "weapon.gonryongpo.name",
+            "fallbackName": "곤룡포",
+            "iconId": "weapon.gonryongpo",
+            "isEvolved": false,
+            "bonusKinds": [3],
+            "relatedPassiveIds": ["passive.defense"]
+        },
+        {
+            "id": "weapon.gonryongpo.evolved",
+            "nameLocalizationKey": "weapon.gonryongpo.evolved.name",
+            "fallbackName": "왕의 위엄",
+            "iconId": "weapon.gonryongpo.evolved",
+            "isEvolved": true,
+            "bonusKinds": [3],
+            "relatedPassiveIds": ["passive.defense"]
+        }
+        ,{"id":"weapon.singijeon","nameLocalizationKey":"weapon.singijeon.name","fallbackName":"신기전","iconId":"weapon.singijeon","isEvolved":false,"bonusKinds":[11],"relatedPassiveIds":["passive.projectile_speed"]}
+        ,{"id":"weapon.singijeon.evolved","nameLocalizationKey":"weapon.singijeon.evolved.name","fallbackName":"화차","iconId":"weapon.singijeon.evolved","isEvolved":true,"bonusKinds":[11],"relatedPassiveIds":["passive.projectile_speed"]}
+        ,{"id":"weapon.eobo","nameLocalizationKey":"weapon.eobo.name","fallbackName":"어보","iconId":"weapon.eobo","isEvolved":false,"bonusKinds":[4],"relatedPassiveIds":["passive.luck"]}
+        ,{"id":"weapon.eobo.evolved","nameLocalizationKey":"weapon.eobo.evolved.name","fallbackName":"왕명","iconId":"weapon.eobo.evolved","isEvolved":true,"bonusKinds":[4],"relatedPassiveIds":["passive.luck"]}
+    ]
+}

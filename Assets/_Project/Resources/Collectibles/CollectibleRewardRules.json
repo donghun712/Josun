@@ -1,0 +1,12 @@
+{
+  "fieldDropProbability": 0.001,
+  "clearOneProbability": 0.25,
+  "clearTwoProbability": 0.05,
+  "clearThreeProbability": 0.01,
+  "clearMaximumProbability": 0.50,
+  "chestDoubleProbability": 0.20,
+  "chestTripleProbability": 0.05,
+  "maximumLuckMultiplier": 3.0,
+  "duplicateCurrency": 10,
+  "maximumBonusPerStat": 1.0
+}
