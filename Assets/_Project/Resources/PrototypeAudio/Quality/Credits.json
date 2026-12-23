@@ -1,0 +1,32 @@
+{
+  "license": "CC0 1.0",
+  "processing": "Layered, resampled, filtered, faded, peak-limited mono 44.1kHz 16-bit. Designed effects, not authentic historical recordings.",
+  "sources": [
+    {
+      "author": "Kenney",
+      "pages": [
+        "https://kenney.nl/assets/rpg-audio",
+        "https://kenney.nl/assets/impact-sounds",
+        "https://kenney.nl/assets/interface-sounds"
+      ]
+    },
+    {
+      "author": "rubberduck",
+      "pages": [
+        "https://opengameart.org/content/80-cc0-rpg-sfx"
+      ]
+    },
+    {
+      "author": "transitking (submitted by qubodup)",
+      "pages": [
+        "https://opengameart.org/content/water-waves"
+      ]
+    },
+    {
+      "author": "Luke.RUSTLTD",
+      "pages": [
+        "https://opengameart.org/content/wind1"
+      ]
+    }
+  ]
+}
